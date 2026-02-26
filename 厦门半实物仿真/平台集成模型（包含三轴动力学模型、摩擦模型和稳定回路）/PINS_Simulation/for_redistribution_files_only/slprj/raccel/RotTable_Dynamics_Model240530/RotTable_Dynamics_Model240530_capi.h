@@ -1,0 +1,5 @@
+#ifndef RTW_HEADER_RotTable_Dynamics_Model240530_capi_h_
+#define RTW_HEADER_RotTable_Dynamics_Model240530_capi_h_
+#include "RotTable_Dynamics_Model240530.h"
+extern void RotTable_Dynamics_Model240530_InitializeDataMapInfo ( void ) ;
+#endif

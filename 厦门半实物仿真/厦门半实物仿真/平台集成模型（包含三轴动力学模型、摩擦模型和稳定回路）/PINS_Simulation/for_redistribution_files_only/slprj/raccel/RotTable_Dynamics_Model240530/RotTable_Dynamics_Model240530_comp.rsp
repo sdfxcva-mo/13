@@ -1,0 +1,11 @@
+﻿-ID:\研究生资料\实验室\各种材料\厦门半实物仿真\厦门半实物仿真\平台集成模型（包含三轴动力学模型、摩擦模型和稳定回路）
+-ID:\研究生资料\实验室\各种材料\厦门半实物仿真\厦门半实物仿真\平台集成模型（包含三轴动力学模型、摩擦模型和稳定回路）\slprj\raccel\RotTable_Dynamics_Model240530
+-I"D:\Program Files\MATLAB\R2023b\rtw\c\src\rapid"
+-I"D:\Program Files\MATLAB\R2023b\rtw\c\raccel"
+-I"D:\Program Files\MATLAB\R2023b\rtw\c\src\ext_mode\common"
+-I"D:\Program Files\MATLAB\R2023b\toolbox\coder\rtiostream\src"
+-I"D:\Program Files\MATLAB\R2023b\extern\include"
+-I"D:\Program Files\MATLAB\R2023b\simulink\include"
+-I"D:\Program Files\MATLAB\R2023b\rtw\c\src"
+-I"D:\Program Files\MATLAB\R2023b\toolbox\coder\rtiostream\src\rtiostreamtcpip"
+-I"D:\Program Files\MATLAB\R2023b\toolbox\coder\rtiostream\src\utils"

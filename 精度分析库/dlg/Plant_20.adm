@@ -1,0 +1,609 @@
+Adams View model name: MODEL_1
+!
+!-------------------------------- SYSTEM UNITS ---------------------------------
+!
+UNITS/
+, FORCE = NEWTON
+, MASS = KILOGRAM
+, LENGTH = METER
+, TIME = SECOND
+!
+!----------------------------------- PARTS -------------------------------------
+!
+!----------------------------------- Ground ------------------------------------
+!
+!                            adams_view_name='ground'
+PART/1
+, GROUND
+!
+!                          adams_view_name='MARKER_35'
+MARKER/35
+, PART = 1
+, QP = 0.0010000461, -3.36082012E-06, -0.2839899428
+!
+!------------------------------------ Part -------------------------------------
+!
+!                            adams_view_name='outer1'
+PART/4
+, MASS = 3.299886599
+, CM = 13
+, IP = 0.1081477655, 0.0665260091, 0.0469242794
+!
+!                           adams_view_name='MARKER_4'
+MARKER/4
+, PART = 4
+, QP = 9.959546585E-04, 1.968234013E-06, -0.2840001374
+, REULER = 4.71238898, 1.570796327, 1.570796327
+!
+!                           adams_view_name='MARKER_5'
+MARKER/5
+, PART = 4
+, QP = -7.773881963E-06, 4.144420064E-06, -0.284021349
+!
+!                            adams_view_name='PSMAR'
+MARKER/12
+, PART = 4
+!
+!                              adams_view_name='cm'
+MARKER/13
+, PART = 4
+, QP = 5.029641184E-06, 1.005770326E-05, -0.2840139036
+, REULER = 1.570788359, 3.141592654, 0
+!
+!                          adams_view_name='MARKER_30'
+MARKER/30
+, PART = 4
+, QP = -0.0037428836, 0.0050333571, -0.2840918745
+!
+!                          adams_view_name='MARKER_31'
+MARKER/31
+, PART = 4
+, QP = 0, 0, -0.471
+!
+!                          adams_view_name='MARKER_37'
+MARKER/37
+, PART = 4
+, QP = 0, 0, -0.471
+!
+!                          adams_view_name='MARKER_38'
+MARKER/38
+, PART = 4
+, QP = -0.151, -0.044, -0.339
+!
+!------------------------------------ Part -------------------------------------
+!
+!                            adams_view_name='inner1'
+PART/5
+, MASS = 3.254831136
+, CM = 15
+, IP = 0.0742282517, 0.0488826172, 0.0302148113
+!
+!                           adams_view_name='MARKER_2'
+MARKER/2
+, PART = 5
+, QP = 9.99916145E-04, -3.510516621E-06, -0.2839901482
+, REULER = 3.141592654, 1.570796327, 3.141592654
+!
+!                           adams_view_name='MARKER_3'
+MARKER/3
+, PART = 5
+, QP = 9.959546585E-04, 1.968234013E-06, -0.2840001374
+, REULER = 4.71238898, 1.570796327, 1.570796327
+!
+!                            adams_view_name='PSMAR'
+MARKER/14
+, PART = 5
+!
+!                              adams_view_name='cm'
+MARKER/15
+, PART = 5
+, QP = 9.99916145E-04, -3.510516621E-06, -0.2839901482
+, REULER = 4.712210436, 1.570792528, 1.570795568
+!
+!                          adams_view_name='MARKER_28'
+MARKER/28
+, PART = 5
+, QP = 0.0010000461, -3.36082012E-06, -0.2839899428
+, REULER = 4.71238898, 1.570796327, 1.570796327
+!
+!                          adams_view_name='MARKER_29'
+MARKER/29
+, PART = 5
+, QP = 0.0010000461, -3.36082012E-06, -0.2839899428
+, REULER = 4.71238898, 1.570796327, 1.570796327
+!
+!------------------------------------ Part -------------------------------------
+!
+!                             adams_view_name='body'
+PART/6
+, MASS = 1.742269161
+, CM = 18
+, IP = 0.0310826943, 0.0170483389, 0.0164561927
+!
+!                           adams_view_name='MARKER_1'
+MARKER/1
+, PART = 6
+, QP = 9.99916145E-04, -3.510516621E-06, -0.2839901482
+, REULER = 3.141592654, 1.570796327, 3.141592654
+!
+!                            adams_view_name='PSMAR'
+MARKER/16
+, PART = 6
+!
+!                              adams_view_name='cm'
+MARKER/18
+, PART = 6
+, QP = 9.781608968E-04, 2.604531934E-06, -0.2839844493
+, REULER = 1.366056268E-05, 1.571466779, 2.379311019E-04
+!
+!                          adams_view_name='MARKER_26'
+MARKER/26
+, PART = 6
+, QP = -0.0037428836, 0.0050333571, -0.2840918745
+, REULER = 3.141592654, 1.570796327, 3.141592654
+!
+!                          adams_view_name='MARKER_27'
+MARKER/27
+, PART = 6
+, QP = -0.0037428836, 0.0050333571, -0.2840918745
+, REULER = 3.141592654, 1.570796327, 3.141592654
+!
+!------------------------------------ Part -------------------------------------
+!
+!                            adams_view_name='PART_7'
+PART/7
+, MASS = 23.26148111
+, CM = 25
+, IP = 0.9314699009, 0.804547963, 0.7403117074
+!
+!                           adams_view_name='MARKER_6'
+MARKER/6
+, PART = 7
+, QP = -7.773881963E-06, 4.144420064E-06, -0.284021349
+!
+!                            adams_view_name='PSMAR'
+MARKER/9
+, PART = 7
+!
+!                            adams_view_name='PSMAR1'
+MARKER/10
+, PART = 7
+!
+!                          adams_view_name='MARKER_19'
+MARKER/19
+, PART = 7
+, QP = 0, -0.3, -0.25
+, REULER = 3.141592654, 1.570796327, 1.570796327
+!
+!                          adams_view_name='MARKER_20'
+MARKER/20
+, PART = 7
+, QP = 0.45, 0, -0.25
+, REULER = 4.71238898, 1.616219606, 1.570796327
+!
+!                          adams_view_name='MARKER_21'
+MARKER/21
+, PART = 7
+, QP = 0, 0.3, -0.05
+, REULER = 0, 2.15879893, 4.71238898
+!
+!                          adams_view_name='MARKER_22'
+MARKER/22
+, PART = 7
+, QP = 0, 0.2, -0.15
+, REULER = 3.141592654, 0.7853981634, 4.71238898
+!
+!                              adams_view_name='cm'
+MARKER/25
+, PART = 7
+, QP = -3.43262704E-04, 2.631700122E-04, -0.2563981286
+, REULER = 0.3992012588, 0.0150644397, 5.892849708
+!
+!                          adams_view_name='MARKER_34'
+MARKER/34
+, PART = 7
+, QP = 0.0010000461, -3.36082012E-06, -0.2839899428
+!
+!                          adams_view_name='MARKER_36'
+MARKER/36
+, PART = 7
+, QP = 0, 0, -0.327
+!
+!                          adams_view_name='MARKER_39'
+MARKER/39
+, PART = 7
+, QP = -0.15, 0.25, 0
+!
+!                          adams_view_name='MARKER_40'
+MARKER/40
+, PART = 7
+, QP = 0.15, 0.25, 0
+!
+!                         adams_view_name='CYLINDER_13'
+GRAPHICS/13
+, CYLINDER
+, CM = 22
+, RANGLE = 6.283185307
+, LENGTH = 0.015
+, RADIUS = 0.002
+!
+!------------------------------ DYNAMIC GRAPHICS -------------------------------
+!
+!                   adams_view_name='SFORCE_1_force_graphic_1'
+GRAPHICS/14
+, FORCE
+, ETYPE = SFORCE
+, EID = 1
+, EMARKER = 26
+!
+!                   adams_view_name='SFORCE_2_force_graphic_1'
+GRAPHICS/16
+, FORCE
+, ETYPE = SFORCE
+, EID = 2
+, EMARKER = 28
+!
+!                   adams_view_name='SFORCE_3_force_graphic_1'
+GRAPHICS/18
+, FORCE
+, ETYPE = SFORCE
+, EID = 3
+, EMARKER = 30
+!
+!-------------------------------- CONSTRAINTS ----------------------------------
+!
+!                           adams_view_name='JOINT_1'
+JOINT/1
+, REVOLUTE
+, I = 1
+, J = 2
+!
+!                           adams_view_name='JOINT_2'
+JOINT/2
+, REVOLUTE
+, I = 3
+, J = 4
+!
+!                           adams_view_name='JOINT_3'
+JOINT/3
+, REVOLUTE
+, I = 5
+, J = 6
+!
+!                           adams_view_name='JOINT_5'
+JOINT/5
+, REVOLUTE
+, I = 34
+, J = 35
+!
+!                           adams_view_name='MOTION_1'
+MOTION/1
+, ROTATIONAL
+, JOINT = 5
+, FUNCTION = 0.2*time
+!
+!----------------------------------- FORCES ------------------------------------
+!
+!                           adams_view_name='SFORCE_1'
+SFORCE/1
+, ROTATIONAL
+, I = 26
+, J = 27
+, ACTIONONLY
+, FUNCTION = VARVAL(1)
+!
+!                           adams_view_name='SFORCE_2'
+SFORCE/2
+, ROTATIONAL
+, I = 28
+, J = 29
+, ACTIONONLY
+, FUNCTION = VARVAL(2)
+!
+!                           adams_view_name='SFORCE_3'
+SFORCE/3
+, ROTATIONAL
+, I = 30
+, J = 31
+, ACTIONONLY
+, FUNCTION = VARVAL(3)
+!
+!                          adams_view_name='FRICTION_1'
+FRICTION/1
+, JOINT = 3
+, MU_STATIC = 2.0E-09
+, MU_DYNAMIC = 2.0E-09
+, FRICTION_ARM = 0.001
+, BENDING_REACTION_ARM = 0.001
+, PIN_RADIUS = 0.001
+, STICTION_TRANSITION_VELOCITY = 1.0E-04
+, MAX_STICTION_DEFORMATION = 1.0E-05
+, FRICTION_TORQUE_PRELOAD = 0.005
+!
+!                          adams_view_name='FRICTION_2'
+FRICTION/2
+, JOINT = 2
+, MU_STATIC = 2.0E-09
+, MU_DYNAMIC = 2.0E-09
+, FRICTION_ARM = 0.001
+, BENDING_REACTION_ARM = 0.001
+, PIN_RADIUS = 0.001
+, STICTION_TRANSITION_VELOCITY = 0.0015
+, MAX_STICTION_DEFORMATION = 1.0E-05
+, FRICTION_TORQUE_PRELOAD = 0.005
+!
+!                          adams_view_name='FRICTION_3'
+FRICTION/3
+, JOINT = 1
+, MU_STATIC = 2.0E-09
+, MU_DYNAMIC = 2.0E-09
+, FRICTION_ARM = 0.001
+, BENDING_REACTION_ARM = 0.001
+, PIN_RADIUS = 0.001
+, STICTION_TRANSITION_VELOCITY = 1.0E-04
+, MAX_STICTION_DEFORMATION = 2.0E-05
+, FRICTION_TORQUE_PRELOAD = 0.005
+, INACTIVE_DURING = STATIC
+!
+!------------------------------ DATA STRUCTURES --------------------------------
+!
+!                         adams_view_name='TORQUE_body'
+VARIABLE/1
+, IC = 0
+, FUNCTION =   0.00000000000000000e+00
+!
+!                         adams_view_name='TORQUE_inner'
+VARIABLE/2
+, IC = 0
+, FUNCTION =   0.00000000000000000e+00
+!
+!                         adams_view_name='TORQUE_outer'
+VARIABLE/3
+, IC = 0
+, FUNCTION =   0.00000000000000000e+00
+!
+!                         adams_view_name='V_ANGX_body'
+VARIABLE/4
+, IC = 0
+, FUNCTION = varval(10)
+!
+!                         adams_view_name='V_ANGY_body'
+VARIABLE/5
+, IC = 0
+, FUNCTION = varval(11)
+!
+!                         adams_view_name='V_ANGZ_body'
+VARIABLE/6
+, IC = 0
+, FUNCTION = varval(12)
+!
+!                         adams_view_name='ANGLE_inner'
+VARIABLE/7
+, IC = 0
+, FUNCTION = varval(14)
+!
+!                         adams_view_name='ANGLE_outer'
+VARIABLE/8
+, IC = 0
+, FUNCTION = varval(15)
+!
+!                          adams_view_name='ANGLE_base'
+VARIABLE/9
+, IC = 0
+, FUNCTION = varval(16)
+!
+!                       adams_view_name='body_MEA_1_angx'
+VARIABLE/10
+, FUNCTION = WX(18,0,0)
+!
+!                       adams_view_name='body_MEA_1_angy'
+VARIABLE/11
+, FUNCTION = WY(18,0,0)
+!
+!                       adams_view_name='body_MEA_1_angz'
+VARIABLE/12
+, FUNCTION = WZ(18,0,0)
+!
+!                        adams_view_name='JOINT_5_MEA_1'
+VARIABLE/13
+, FUNCTION =  AZ(35,34)
+!
+!                      adams_view_name='JOINT_1_MEA_1bodyy'
+VARIABLE/14
+, FUNCTION =  AZ(2,1)
+!
+!                     adams_view_name='JOINT_2_MEA_1innerx'
+VARIABLE/15
+, FUNCTION =  AZ(4,3)
+!
+!                     adams_view_name='JOINT_3_MEA_1outerz'
+VARIABLE/16
+, FUNCTION =  AZ(6,5)
+!
+!                           adams_view_name='PINPUT_1'
+PINPUT/1
+, VARIABLES = 1
+!
+!                           adams_view_name='PINPUT_2'
+PINPUT/2
+, VARIABLES = 2
+!
+!                           adams_view_name='PINPUT_3'
+PINPUT/3
+, VARIABLES = 3
+!
+!                 adams_view_name='Controls_Plant_1.ctrl_pinput'
+PINPUT/4
+, VARIABLES = 1, 2, 3
+!
+!                 adams_view_name='Controls_Plant_2.ctrl_pinput'
+PINPUT/5
+, VARIABLES = 1, 2, 3
+!
+!                      adams_view_name='plant3.ctrl_pinput'
+PINPUT/6
+, VARIABLES = 1, 2, 3
+!
+!                 adams_view_name='Controls_Plant_3.ctrl_pinput'
+PINPUT/7
+, VARIABLES = 1, 2, 3
+!
+!                 adams_view_name='Controls_Plant_4.ctrl_pinput'
+PINPUT/8
+, VARIABLES = 1, 2, 3
+!
+!                 adams_view_name='Controls_Plant_5.ctrl_pinput'
+PINPUT/9
+, VARIABLES = 1, 2, 3
+!
+!                 adams_view_name='Controls_Plant_6.ctrl_pinput'
+PINPUT/10
+, VARIABLES = 1, 2, 3
+!
+!                 adams_view_name='Controls_Plant_7.ctrl_pinput'
+PINPUT/11
+, VARIABLES = 1, 2, 3
+!
+!                 adams_view_name='Controls_Plant_8.ctrl_pinput'
+PINPUT/12
+, VARIABLES = 1, 2, 3
+!
+!                 adams_view_name='Controls_Plant_9.ctrl_pinput'
+PINPUT/13
+, VARIABLES = 1, 2, 3
+!
+!                adams_view_name='Controls_Plant_10.ctrl_pinput'
+PINPUT/14
+, VARIABLES = 1, 2, 3
+!
+!                adams_view_name='Controls_Plant_11.ctrl_pinput'
+PINPUT/15
+, VARIABLES = 1, 2, 3
+!
+!                adams_view_name='Controls_Plant_12.ctrl_pinput'
+PINPUT/16
+, VARIABLES = 1, 2, 3
+!
+!                adams_view_name='Controls_Plant_13.ctrl_pinput'
+PINPUT/17
+, VARIABLES = 1, 2, 3
+!
+!                adams_view_name='Controls_Plant_15.ctrl_pinput'
+PINPUT/18
+, VARIABLES = 1, 2, 3
+!
+!                adams_view_name='Controls_Plant_16.ctrl_pinput'
+PINPUT/19
+, VARIABLES = 1, 2, 3
+!
+!                adams_view_name='Controls_Plant_20.ctrl_pinput'
+PINPUT/20
+, VARIABLES = 1, 2, 3
+!
+!                          adams_view_name='POUTPUT_1'
+POUTPUT/1
+, VARIABLES = 4
+!
+!                          adams_view_name='POUTPUT_2'
+POUTPUT/2
+, VARIABLES = 5
+!
+!                          adams_view_name='POUTPUT_3'
+POUTPUT/3
+, VARIABLES = 6
+!
+!                          adams_view_name='POUTPUT_4'
+POUTPUT/4
+, VARIABLES = 7
+!
+!                          adams_view_name='POUTPUT_5'
+POUTPUT/5
+, VARIABLES = 8
+!
+!                          adams_view_name='POUTPUT_6'
+POUTPUT/6
+, VARIABLES = 9
+!
+!                adams_view_name='Controls_Plant_1.ctrl_poutput'
+POUTPUT/7
+, VARIABLES = 4
+!
+!                adams_view_name='Controls_Plant_2.ctrl_poutput'
+POUTPUT/8
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                     adams_view_name='plant3.ctrl_poutput'
+POUTPUT/9
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_3.ctrl_poutput'
+POUTPUT/10
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_4.ctrl_poutput'
+POUTPUT/11
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_5.ctrl_poutput'
+POUTPUT/12
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_6.ctrl_poutput'
+POUTPUT/13
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_7.ctrl_poutput'
+POUTPUT/14
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_8.ctrl_poutput'
+POUTPUT/15
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_9.ctrl_poutput'
+POUTPUT/16
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_10.ctrl_poutput'
+POUTPUT/17
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_11.ctrl_poutput'
+POUTPUT/18
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_12.ctrl_poutput'
+POUTPUT/19
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_13.ctrl_poutput'
+POUTPUT/20
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_15.ctrl_poutput'
+POUTPUT/21
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_16.ctrl_poutput'
+POUTPUT/22
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!                adams_view_name='Controls_Plant_20.ctrl_poutput'
+POUTPUT/23
+, VARIABLES = 4, 5, 6, 7, 8, 9
+!
+!------------------------- GRAVITATIONAL ACCELERATION --------------------------
+!
+ACCGRAV/
+, KGRAV = 9.80665
+!
+!----------------------------- ANALYSIS SETTINGS -------------------------------
+!
+OUTPUT/
+, REQSAVE
+, GRSAVE
+!
+RESULTS/
+, XRF
+!
+END

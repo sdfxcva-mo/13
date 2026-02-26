@@ -1,0 +1,7331 @@
+Model {
+  Name			  "System_dd"
+  Version		  9.1
+  SavedCharacterEncoding  "GBK"
+  GraphicalInterface {
+    NumRootInports	    0
+    NumRootOutports	    0
+    ParameterArgumentNames  ""
+    ComputedModelVersion    "1.131"
+    NumModelReferences	    0
+    NumTestPointedSignals   0
+    NumProvidedFunctions    0
+    NumRequiredFunctions    0
+    NumResetEvents	    0
+    HasInitializeEvent	    0
+    HasTerminateEvent	    0
+    IsExportFunctionModel   0
+    NumParameterArguments   0
+    NumExternalFileReferences 0
+    OrderedModelArguments   1
+  }
+  DiagnosticSuppressor	  "on"
+  SuppressorTable	  "22 serialization::archive 11 0 6 0 0 0 8 0"
+  Notes			  ""
+  NotesPlugin		  "on"
+  LogicAnalyzerGraphicalSettings ""
+  LogicAnalyzerPlugin	  "on"
+  LogicAnalyzerSignalOrdering ""
+  CustomCodeFunctionData  ""
+  SLCCPlugin		  "on"
+  ScopeRefreshTime	  0.035000
+  OverrideScopeRefreshTime on
+  DisableAllScopes	  off
+  DataTypeOverride	  "UseLocalSettings"
+  DataTypeOverrideAppliesTo "AllNumericTypes"
+  MinMaxOverflowLogging	  "UseLocalSettings"
+  MinMaxOverflowArchiveMode "Overwrite"
+  FPTRunName		  "Run 1"
+  MaxMDLFileLineLength	  120
+  LastSavedArchitecture	  "win64"
+  Object {
+    $PropName		    "BdWindowsInfo"
+    $ObjectID		    1
+    $ClassName		    "Simulink.BDWindowsInfo"
+    Object {
+      $PropName		      "WindowsInfo"
+      $ObjectID		      2
+      $ClassName	      "Simulink.WindowInfo"
+      IsActive		      [1]
+      Location		      [450.0, 71.0, 885.0, 718.0]
+      Object {
+	$PropName		"ModelBrowserInfo"
+	$ObjectID		3
+	$ClassName		"Simulink.ModelBrowserInfo"
+	Visible			[0]
+	DockPosition		"Left"
+	Width			[50]
+	Height			[50]
+	Filter			[9]
+      }
+      Object {
+	$PropName		"ExplorerBarInfo"
+	$ObjectID		4
+	$ClassName		"Simulink.ExplorerBarInfo"
+	Visible			[1]
+      }
+      Object {
+	$PropName		"EditorsInfo"
+	$ObjectID		5
+	$ClassName		"Simulink.EditorInfo"
+	IsActive		[1]
+	ViewObjType		"SimulinkTopLevel"
+	LoadSaveID		"0"
+	Extents			[831.0, 539.0]
+	ZoomFactor		[1.0]
+	Offset			[-60.391372549019309, 1.4360784313728345]
+      }
+      Object {
+	$PropName		"DockComponentsInfo"
+	$ObjectID		6
+	$ClassName		"Simulink.DockComponentInfo"
+	Type			"GLUE2:PropertyInspector"
+	ID			"Property Inspector"
+	Visible			[0]
+	CreateCallback		""
+	UserData		""
+	Floating		[0]
+	DockPosition		"Right"
+	Width			[640]
+	Height			[480]
+      }
+      WindowState	      "AAAA/wAAAAD9AAAAAgAAAAAAAAC9AAAB+PwCAAAAA/sAAAAWAEQAbwBjAGsAVwBpAGQAZwBlAHQAMwEAAAAxAAAB+AAAA"
+      "AAAAAAA+wAAABYARABvAGMAawBXAGkAZABnAGUAdAA0AAAAAAD/////AAAAAAAAAAD7AAAAUgBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0Ac"
+      "ABvAG4AZQBuAHQALwBHAEwAVQBFADIAIAB0AHIAZQBlACAAYwBvAG0AcABvAG4AZQBuAHQAAAAAAP////8AAABjAP///wAAAAEAAAAAAAAAAPwCA"
+      "AAAAfsAAABUAEcATABVAEUAMgA6AFAAcgBvAHAAZQByAHQAeQBJAG4AcwBwAGUAYwB0AG8AcgAvAFAAcgBvAHAAZQByAHQAeQAgAEkAbgBzAHAAZ"
+      "QBjAHQAbwByAAAAAAD/////AAAALAD///8AAANlAAACVAAAAAEAAAACAAAAAQAAAAL8AAAAAQAAAAIAAAAP/////wAAAAAA/////wAAAAAAAAAA/"
+      "////wEAAAAA/////wAAAAAAAAAA/////wAAAAAA/////wAAAAAAAAAA/////wAAAAAA/////wAAAAAAAAAA/////wAAAAAA/////wAAAAAAAAAA/"
+      "////wEAAAB5/////wAAAAAAAAAA/////wEAAADa/////wAAAAAAAAAA/////wAAAAAA/////wAAAAAAAAAA/////wEAAAFT/////wAAAAAAAAAA/"
+      "////wAAAAAA/////wAAAAAAAAAA/////wAAAAAA/////wAAAAAAAAAA/////wAAAAAA/////wAAAAAAAAAA/////wEAAAMH/////wAAAAAAAAAA/"
+      "////wEAAAM2/////wAAAAAAAAAA/////wAAAAAA/////wAAAAAAAAAA"
+    }
+  }
+  HideAutomaticNames	  on
+  Created		  "Mon May 30 16:21:40 2005"
+  Creator		  "Lenovo"
+  UpdateHistory		  "UpdateHistoryNever"
+  ModifiedByFormat	  "%<Auto>"
+  LastModifiedBy	  "Dr.Yao"
+  ModifiedDateFormat	  "%<Auto>"
+  LastModifiedDate	  "Tue Apr 18 09:54:18 2023"
+  RTWModifiedTimeStamp	  603712440
+  ModelVersionFormat	  "1.%<AutoIncrement:131>"
+  SampleTimeColors	  off
+  SampleTimeAnnotations	  off
+  LibraryLinkDisplay	  "none"
+  WideLines		  off
+  ShowLineDimensions	  off
+  ShowPortDataTypes	  off
+  PortDataTypeDisplayFormat "AliasTypeOnly"
+  ShowEditTimeErrors	  on
+  ShowEditTimeWarnings	  on
+  ShowEditTimeAdvisorChecks off
+  ShowPortUnits		  off
+  ShowDesignRanges	  off
+  ShowLoopsOnError	  on
+  IgnoreBidirectionalLines off
+  ShowStorageClass	  off
+  ShowTestPointIcons	  on
+  ShowSignalResolutionIcons on
+  ShowViewerIcons	  on
+  SortedOrder		  off
+  VariantCondition	  off
+  ShowSubsystemDomainSpec off
+  ExecutionContextIcon	  off
+  ShowLinearizationAnnotations on
+  ShowVisualizeInsertedRTB on
+  ShowMarkup		  on
+  BlockNameDataTip	  off
+  BlockParametersDataTip  off
+  BlockDescriptionStringDataTip	off
+  BlockVariantConditionDataTip off
+  ToolBar		  on
+  StatusBar		  on
+  BrowserShowLibraryLinks off
+  FunctionConnectors	  off
+  BrowserLookUnderMasks	  off
+  MultiThreadCoSim	  on
+  SimulationMode	  "normal"
+  VisualizeLoggedSignalsWhenLoggingToFile off
+  PauseTimes		  "5"
+  NumberOfSteps		  1
+  SnapshotBufferSize	  10
+  SnapshotInterval	  10
+  NumberOfLastSnapshots	  0
+  EnablePacing		  off
+  PacingRate		  1
+  LinearizationMsg	  "none"
+  Profile		  off
+  ParamWorkspaceSource	  "MATLABWorkspace"
+  AccelSystemTargetFile	  "accel.tlc"
+  AccelTemplateMakefile	  "accel_default_tmf"
+  AccelMakeCommand	  "make_rtw"
+  TryForcingSFcnDF	  off
+  Object {
+    $PropName		    "DataLoggingOverride"
+    $ObjectID		    7
+    $ClassName		    "Simulink.SimulationData.ModelLoggingInfo"
+    model_		    "System_dd"
+    Array {
+      Type		      "Cell"
+      Dimension		      1
+      Cell		      "System_dd"
+      PropName		      "logAsSpecifiedByModels_"
+    }
+    Array {
+      Type		      "Cell"
+      Dimension		      1
+      Cell		      ""
+      PropName		      "logAsSpecifiedByModelsSSIDs_"
+    }
+  }
+  ExtModeBatchMode	  off
+  ExtModeEnableFloating	  on
+  ExtModeTrigType	  "manual"
+  ExtModeTrigMode	  "normal"
+  ExtModeTrigPort	  "1"
+  ExtModeTrigElement	  "any"
+  ExtModeTrigDuration	  1000
+  ExtModeTrigDurationFloating "auto"
+  ExtModeTrigHoldOff	  0
+  ExtModeTrigDelay	  0
+  ExtModeTrigDirection	  "rising"
+  ExtModeTrigLevel	  0
+  ExtModeArchiveMode	  "off"
+  ExtModeAutoIncOneShot	  off
+  ExtModeIncDirWhenArm	  off
+  ExtModeAddSuffixToVar	  off
+  ExtModeWriteAllDataToWs off
+  ExtModeArmWhenConnect	  on
+  ExtModeSkipDownloadWhenConnect off
+  ExtModeLogAll		  on
+  ExtModeAutoUpdateStatusClock on
+  ShowModelReferenceBlockVersion off
+  ShowModelReferenceBlockIO off
+  OrderedModelArguments	  on
+  Array {
+    Type		    "Handle"
+    Dimension		    1
+    Simulink.ConfigSet {
+      $ObjectID		      8
+      Version		      "1.18.0"
+      DisabledProps	      []
+      Description	      ""
+      Array {
+	Type			"Handle"
+	Dimension		9
+	Simulink.SolverCC {
+	  $ObjectID		  9
+	  Version		  "1.18.0"
+	  DisabledProps		  []
+	  Description		  ""
+	  StartTime		  "0.0"
+	  StopTime		  "60"
+	  AbsTol		  "auto"
+	  AutoScaleAbsTol	  "on"
+	  FixedStep		  "auto"
+	  InitialStep		  "auto"
+	  MaxOrder		  5
+	  ZcThreshold		  "auto"
+	  ConsecutiveZCsStepRelTol "10*128*eps"
+	  MaxConsecutiveZCs	  "1000"
+	  ExtrapolationOrder	  4
+	  NumberNewtonIterations  1
+	  MaxStep		  "auto"
+	  MinStep		  "auto"
+	  MaxConsecutiveMinStep	  "1"
+	  RelTol		  "1e-2"
+	  EnableMultiTasking	  on
+	  ConcurrentTasks	  off
+	  Solver		  "ode45"
+	  SolverName		  "ode45"
+	  SolverJacobianMethodControl "auto"
+	  ShapePreserveControl	  "DisableAll"
+	  ZeroCrossControl	  "UseLocalSettings"
+	  ZeroCrossAlgorithm	  "Nonadaptive"
+	  AlgebraicLoopSolver	  "TrustRegion"
+	  SolverInfoToggleStatus  off
+	  IsAutoAppliedInSIP	  off
+	  SolverResetMethod	  "Fast"
+	  PositivePriorityOrder	  off
+	  AutoInsertRateTranBlk	  off
+	  SampleTimeConstraint	  "Unconstrained"
+	  InsertRTBMode		  "Whenever possible"
+	  SampleTimeProperty	  []
+	  DecoupledContinuousIntegration off
+	  MinimalZcImpactIntegration off
+	}
+	Simulink.DataIOCC {
+	  $ObjectID		  10
+	  Version		  "1.18.0"
+	  DisabledProps		  []
+	  Description		  ""
+	  Decimation		  "1"
+	  ExternalInput		  "[t, u]"
+	  FinalStateName	  "xFinal"
+	  InitialState		  "xInitial"
+	  LimitDataPoints	  on
+	  MaxDataPoints		  "1000"
+	  LoadExternalInput	  off
+	  LoadInitialState	  off
+	  SaveFinalState	  off
+	  SaveCompleteFinalSimState off
+	  SaveFormat		  "Array"
+	  SignalLoggingSaveFormat "ModelDataLogs"
+	  SaveOutput		  on
+	  SaveState		  off
+	  SignalLogging		  on
+	  DSMLogging		  on
+	  InspectSignalLogs	  off
+	  VisualizeSimOutput	  on
+	  StreamToWorkspace	  off
+	  StreamVariableName	  "streamout"
+	  SaveTime		  on
+	  ReturnWorkspaceOutputs  off
+	  StateSaveName		  "xout"
+	  TimeSaveName		  "tout"
+	  OutputSaveName	  "yout"
+	  SignalLoggingName	  "sigsOut"
+	  DSMLoggingName	  "dsmout"
+	  OutputOption		  "RefineOutputTimes"
+	  OutputTimes		  "[]"
+	  ReturnWorkspaceOutputsName "out"
+	  Refine		  "1"
+	  LoggingToFile		  off
+	  DatasetSignalFormat	  "timeseries"
+	  LoggingFileName	  "out.mat"
+	  LoggingIntervals	  "[-inf, inf]"
+	}
+	Simulink.OptimizationCC {
+	  $ObjectID		  11
+	  Version		  "1.18.0"
+	  Array {
+	    Type		    "Cell"
+	    Dimension		    8
+	    Cell		    "BooleansAsBitfields"
+	    Cell		    "PassReuseOutputArgsAs"
+	    Cell		    "PassReuseOutputArgsThreshold"
+	    Cell		    "ZeroExternalMemoryAtStartup"
+	    Cell		    "ZeroInternalMemoryAtStartup"
+	    Cell		    "OptimizeModelRefInitCode"
+	    Cell		    "NoFixptDivByZeroProtection"
+	    Cell		    "UseSpecifiedMinMax"
+	    PropName		    "DisabledProps"
+	  }
+	  Description		  ""
+	  BlockReduction	  on
+	  BooleanDataType	  on
+	  ConditionallyExecuteInputs on
+	  DefaultParameterBehavior "Tunable"
+	  UseDivisionForNetSlopeComputation "off"
+	  UseFloatMulNetSlope	  off
+	  DefaultUnderspecifiedDataType	"double"
+	  UseSpecifiedMinMax	  off
+	  InlineInvariantSignals  off
+	  OptimizeBlockIOStorage  on
+	  BufferReuse		  on
+	  EnhancedBackFolding	  off
+	  CachingGlobalReferences off
+	  GlobalBufferReuse	  on
+	  StrengthReduction	  off
+	  AdvancedOptControl	  ""
+	  ExpressionFolding	  on
+	  BooleansAsBitfields	  off
+	  BitfieldContainerType	  "uint_T"
+	  EnableMemcpy		  on
+	  MemcpyThreshold	  64
+	  PassReuseOutputArgsAs	  "Structure reference"
+	  PassReuseOutputArgsThreshold 12
+	  ExpressionDepthLimit	  128
+	  LocalBlockOutputs	  on
+	  RollThreshold		  5
+	  StateBitsets		  off
+	  DataBitsets		  off
+	  ActiveStateOutputEnumStorageType "Native Integer"
+	  ZeroExternalMemoryAtStartup on
+	  ZeroInternalMemoryAtStartup on
+	  InitFltsAndDblsToZero	  off
+	  NoFixptDivByZeroProtection off
+	  EfficientFloat2IntCast  off
+	  EfficientMapNaN2IntZero on
+	  LifeSpan		  "auto"
+	  MaxStackSize		  "Inherit from target"
+	  BufferReusableBoundary  on
+	  SimCompilerOptimization "off"
+	  AccelVerboseBuild	  off
+	  OptimizeBlockOrder	  "off"
+	  OptimizeDataStoreBuffers on
+	  BusAssignmentInplaceUpdate on
+	  DifferentSizesBufferReuse off
+	  OptimizationLevel	  "level2"
+	  OptimizationPriority	  "Balanced"
+	  OptimizationCustomize	  on
+	  UseRowMajorAlgorithm	  off
+	  LabelGuidedReuse	  off
+	}
+	Simulink.DebuggingCC {
+	  $ObjectID		  12
+	  Version		  "1.18.0"
+	  Array {
+	    Type		    "Cell"
+	    Dimension		    1
+	    Cell		    "UseOnlyExistingSharedCode"
+	    PropName		    "DisabledProps"
+	  }
+	  Description		  ""
+	  RTPrefix		  "error"
+	  ConsistencyChecking	  "none"
+	  ArrayBoundsChecking	  "none"
+	  SignalInfNanChecking	  "none"
+	  StringTruncationChecking "error"
+	  SignalRangeChecking	  "none"
+	  ReadBeforeWriteMsg	  "UseLocalSettings"
+	  WriteAfterWriteMsg	  "UseLocalSettings"
+	  WriteAfterReadMsg	  "UseLocalSettings"
+	  AlgebraicLoopMsg	  "warning"
+	  ArtificialAlgebraicLoopMsg "warning"
+	  SaveWithDisabledLinksMsg "warning"
+	  SaveWithParameterizedLinksMsg	"none"
+	  CheckSSInitialOutputMsg on
+	  UnderspecifiedInitializationDetection	"Classic"
+	  MergeDetectMultiDrivingBlocksExec "none"
+	  CheckExecutionContextPreStartOutputMsg off
+	  CheckExecutionContextRuntimeOutputMsg	off
+	  SignalResolutionControl "TryResolveAllWithWarning"
+	  BlockPriorityViolationMsg "warning"
+	  MinStepSizeMsg	  "warning"
+	  TimeAdjustmentMsg	  "none"
+	  MaxConsecutiveZCsMsg	  "error"
+	  MaskedZcDiagnostic	  "warning"
+	  IgnoredZcDiagnostic	  "warning"
+	  SolverPrmCheckMsg	  "none"
+	  InheritedTsInSrcMsg	  "warning"
+	  MultiTaskDSMMsg	  "warning"
+	  MultiTaskCondExecSysMsg "none"
+	  MultiTaskRateTransMsg	  "error"
+	  SingleTaskRateTransMsg  "none"
+	  TasksWithSamePriorityMsg "warning"
+	  ExportedTasksRateTransMsg "none"
+	  SigSpecEnsureSampleTimeMsg "warning"
+	  CheckMatrixSingularityMsg "none"
+	  IntegerOverflowMsg	  "warning"
+	  Int32ToFloatConvMsg	  "warning"
+	  ParameterDowncastMsg	  "error"
+	  ParameterOverflowMsg	  "error"
+	  ParameterUnderflowMsg	  "none"
+	  ParameterPrecisionLossMsg "warning"
+	  ParameterTunabilityLossMsg "warning"
+	  FixptConstUnderflowMsg  "none"
+	  FixptConstOverflowMsg	  "none"
+	  FixptConstPrecisionLossMsg "none"
+	  UnderSpecifiedDataTypeMsg "none"
+	  UnnecessaryDatatypeConvMsg "none"
+	  VectorMatrixConversionMsg "none"
+	  InvalidFcnCallConnMsg	  "error"
+	  FcnCallInpInsideContextMsg "error"
+	  SignalLabelMismatchMsg  "none"
+	  UnconnectedInputMsg	  "warning"
+	  UnconnectedOutputMsg	  "warning"
+	  UnconnectedLineMsg	  "warning"
+	  UseOnlyExistingSharedCode "error"
+	  SFcnCompatibilityMsg	  "none"
+	  FrameProcessingCompatibilityMsg "error"
+	  UniqueDataStoreMsg	  "none"
+	  BusObjectLabelMismatch  "warning"
+	  RootOutportRequireBusObject "warning"
+	  AssertControl		  "UseLocalSettings"
+	  AllowSymbolicDim	  on
+	  RowMajorDimensionSupport off
+	  ModelReferenceIOMsg	  "none"
+	  ModelReferenceMultiInstanceNormalModeStructChecksumCheck "error"
+	  ModelReferenceVersionMismatchMessage "none"
+	  ModelReferenceIOMismatchMessage "none"
+	  UnknownTsInhSupMsg	  "warning"
+	  ModelReferenceDataLoggingMessage "warning"
+	  ModelReferenceSymbolNameMessage "warning"
+	  ModelReferenceExtraNoncontSigs "error"
+	  StateNameClashWarn	  "none"
+	  SimStateInterfaceChecksumMismatchMsg "warning"
+	  SimStateOlderReleaseMsg "error"
+	  ChecksumConsistencyForSSReuse	"none"
+	  LibraryContextMissingDiagnostic "none"
+	  InitInArrayFormatMsg	  "warning"
+	  StrictBusMsg		  "ErrorLevel1"
+	  BusNameAdapt		  "WarnAndRepair"
+	  NonBusSignalsTreatedAsBus "none"
+	  SymbolicDimMinMaxWarning "warning"
+	  LossOfSymbolicDimsSimulationWarning "warning"
+	  LossOfSymbolicDimsCodeGenerationWarning "error"
+	  SymbolicDimsDataTypeCodeGenerationDiagnostic "error"
+	  BlockIODiagnostic	  "none"
+	  SFUnusedDataAndEventsDiag "warning"
+	  SFUnexpectedBacktrackingDiag "error"
+	  SFInvalidInputDataAccessInChartInitDiag "warning"
+	  SFNoUnconditionalDefaultTransitionDiag "error"
+	  SFTransitionOutsideNaturalParentDiag "warning"
+	  SFUnreachableExecutionPathDiag "warning"
+	  SFUndirectedBroadcastEventsDiag "warning"
+	  SFTransitionActionBeforeConditionDiag	"warning"
+	  SFOutputUsedAsStateInMooreChartDiag "error"
+	  SFTemporalDelaySmallerThanSampleTimeDiag "warning"
+	  SFSelfTransitionDiag	  "warning"
+	  SFExecutionAtInitializationDiag "warning"
+	  SFMachineParentedDataDiag "warning"
+	  IntegerSaturationMsg	  "warning"
+	  AllowedUnitSystems	  "all"
+	  UnitsInconsistencyMsg	  "warning"
+	  AllowAutomaticUnitConversions	on
+	  RCSCRenamedMsg	  "warning"
+	  RCSCObservableMsg	  "warning"
+	  ForceCombineOutputUpdateInSim	off
+	  UnitDatabase		  ""
+	}
+	Simulink.HardwareCC {
+	  $ObjectID		  13
+	  Version		  "1.18.0"
+	  DisabledProps		  []
+	  Description		  ""
+	  ProdBitPerChar	  8
+	  ProdBitPerShort	  16
+	  ProdBitPerInt		  32
+	  ProdBitPerLong	  32
+	  ProdBitPerLongLong	  64
+	  ProdBitPerFloat	  32
+	  ProdBitPerDouble	  64
+	  ProdBitPerPointer	  32
+	  ProdBitPerSizeT	  32
+	  ProdBitPerPtrDiffT	  32
+	  ProdLargestAtomicInteger "Char"
+	  ProdLargestAtomicFloat  "None"
+	  ProdIntDivRoundTo	  "Undefined"
+	  ProdEndianess		  "Unspecified"
+	  ProdWordSize		  32
+	  ProdShiftRightIntArith  on
+	  ProdLongLongMode	  off
+	  ProdHWDeviceType	  "32-bit Generic"
+	  TargetBitPerChar	  8
+	  TargetBitPerShort	  16
+	  TargetBitPerInt	  32
+	  TargetBitPerLong	  32
+	  TargetBitPerLongLong	  64
+	  TargetBitPerFloat	  32
+	  TargetBitPerDouble	  64
+	  TargetBitPerPointer	  32
+	  TargetBitPerSizeT	  32
+	  TargetBitPerPtrDiffT	  32
+	  TargetLargestAtomicInteger "Char"
+	  TargetLargestAtomicFloat "None"
+	  TargetShiftRightIntArith on
+	  TargetLongLongMode	  off
+	  TargetIntDivRoundTo	  "Undefined"
+	  TargetEndianess	  "Unspecified"
+	  TargetWordSize	  32
+	  TargetPreprocMaxBitsSint 32
+	  TargetPreprocMaxBitsUint 32
+	  TargetHWDeviceType	  "Specified"
+	  TargetUnknown		  on
+	  ProdEqTarget		  on
+	  UseEmbeddedCoderFeatures on
+	  UseSimulinkCoderFeatures on
+	}
+	Simulink.ModelReferenceCC {
+	  $ObjectID		  14
+	  Version		  "1.18.0"
+	  DisabledProps		  []
+	  Description		  ""
+	  UpdateModelReferenceTargets "IfOutOfDateOrStructuralChange"
+	  EnableRefExpFcnMdlSchedulingChecks on
+	  CheckModelReferenceTargetMessage "error"
+	  EnableParallelModelReferenceBuilds off
+	  ParallelModelReferenceErrorOnInvalidPool on
+	  ParallelModelReferenceMATLABWorkerInit "None"
+	  ModelReferenceNumInstancesAllowed "Multi"
+	  PropagateVarSize	  "Infer from blocks in model"
+	  ModelDependencies	  ""
+	  ModelReferencePassRootInputsByReference on
+	  ModelReferenceMinAlgLoopOccurrences off
+	  PropagateSignalLabelsOutOfModel off
+	  SupportModelReferenceSimTargetCustomCode off
+	}
+	Simulink.SFSimCC {
+	  $ObjectID		  15
+	  Version		  "1.18.0"
+	  DisabledProps		  []
+	  Description		  ""
+	  SimCustomSourceCode	  ""
+	  SimCustomHeaderCode	  ""
+	  SimCustomInitializer	  ""
+	  SimCustomTerminator	  ""
+	  SimReservedNameArray	  []
+	  SimUserSources	  ""
+	  SimUserIncludeDirs	  ""
+	  SimUserLibraries	  ""
+	  SimUserDefines	  ""
+	  SimCustomCompilerFlags  ""
+	  SimCustomLinkerFlags	  ""
+	  SFSimEcho		  on
+	  SimCtrlC		  on
+	  SimIntegrity		  on
+	  SimUseLocalCustomCode	  off
+	  SimParseCustomCode	  on
+	  SimBuildMode		  "sf_incremental_build"
+	  SimGenImportedTypeDefs  off
+	  ModelFunctionsGlobalVisibility "on"
+	  CompileTimeRecursionLimit 50
+	  EnableRuntimeRecursion  on
+	  MATLABDynamicMemAlloc	  on
+	  MATLABDynamicMemAllocThreshold 65536
+	}
+	Simulink.RTWCC {
+	  $BackupClass		  "Simulink.RTWCC"
+	  $ObjectID		  16
+	  Version		  "1.18.0"
+	  Array {
+	    Type		    "Cell"
+	    Dimension		    16
+	    Cell		    "IncludeHyperlinkInReport"
+	    Cell		    "GenerateTraceInfo"
+	    Cell		    "GenerateTraceReport"
+	    Cell		    "GenerateTraceReportSl"
+	    Cell		    "GenerateTraceReportSf"
+	    Cell		    "GenerateTraceReportEml"
+	    Cell		    "PortableWordSizes"
+	    Cell		    "GenerateWebview"
+	    Cell		    "GenerateCodeMetricsReport"
+	    Cell		    "GenerateCodeReplacementReport"
+	    Cell		    "GenerateMissedCodeReplacementReport"
+	    Cell		    "GenerateErtSFunction"
+	    Cell		    "CreateSILPILBlock"
+	    Cell		    "CodeExecutionProfiling"
+	    Cell		    "CodeProfilingSaveOptions"
+	    Cell		    "CodeProfilingInstrumentation"
+	    PropName		    "DisabledProps"
+	  }
+	  SystemTargetFile	  "grt.tlc"
+	  HardwareBoard		  "None"
+	  TLCOptions		  ""
+	  GenCodeOnly		  off
+	  MakeCommand		  "make_rtw"
+	  GenerateMakefile	  on
+	  PackageGeneratedCodeAndArtifacts off
+	  PackageName		  ""
+	  TemplateMakefile	  "grt_default_tmf"
+	  PostCodeGenCommand	  ""
+	  Description		  ""
+	  GenerateReport	  off
+	  SaveLog		  off
+	  RTWVerbose		  on
+	  RetainRTWFile		  off
+	  RTWBuildHooks		  []
+	  ProfileTLC		  off
+	  TLCDebug		  off
+	  TLCCoverage		  off
+	  TLCAssert		  off
+	  RTWUseLocalCustomCode	  off
+	  RTWUseSimCustomCode	  off
+	  CustomSourceCode	  ""
+	  CustomHeaderCode	  ""
+	  CustomInclude		  ""
+	  CustomSource		  ""
+	  CustomLibrary		  ""
+	  CustomDefine		  ""
+	  CustomLAPACKCallback	  ""
+	  CustomFFTCallback	  ""
+	  CustomInitializer	  ""
+	  CustomTerminator	  ""
+	  Toolchain		  "Automatically locate an installed toolchain"
+	  BuildConfiguration	  "Faster Builds"
+	  CustomToolchainOptions  []
+	  IncludeHyperlinkInReport off
+	  LaunchReport		  off
+	  PortableWordSizes	  off
+	  CreateSILPILBlock	  "None"
+	  CodeExecutionProfiling  off
+	  CodeExecutionProfileVariable "executionProfile"
+	  CodeProfilingSaveOptions "SummaryOnly"
+	  CodeProfilingInstrumentation off
+	  SILDebugging		  off
+	  TargetLang		  "C"
+	  IncludeBusHierarchyInRTWFileBlockHierarchyMap	off
+	  GenerateTraceInfo	  off
+	  GenerateTraceReport	  off
+	  GenerateTraceReportSl	  off
+	  GenerateTraceReportSf	  off
+	  GenerateTraceReportEml  off
+	  GenerateWebview	  off
+	  GenerateCodeMetricsReport off
+	  GenerateCodeReplacementReport	off
+	  GenerateMissedCodeReplacementReport off
+	  RTWCompilerOptimization "off"
+	  ObjectivePriorities	  []
+	  RTWCustomCompilerOptimizations ""
+	  CheckMdlBeforeBuild	  "Off"
+	  SharedConstantsCachingThreshold 1024
+	  Array {
+	    Type		    "Handle"
+	    Dimension		    2
+	    Simulink.CodeAppCC {
+	      $ObjectID		      17
+	      Version		      "1.18.0"
+	      Array {
+		Type			"Cell"
+		Dimension		28
+		Cell			"IgnoreCustomStorageClasses"
+		Cell			"IgnoreTestpoints"
+		Cell			"InsertBlockDesc"
+		Cell			"InsertPolySpaceComments"
+		Cell			"SFDataObjDesc"
+		Cell			"MATLABFcnDesc"
+		Cell			"SimulinkDataObjDesc"
+		Cell			"DefineNamingRule"
+		Cell			"SignalNamingRule"
+		Cell			"ParamNamingRule"
+		Cell			"InternalIdentifier"
+		Cell			"InlinedPrmAccess"
+		Cell			"CustomSymbolStr"
+		Cell			"CustomSymbolStrGlobalVar"
+		Cell			"CustomSymbolStrType"
+		Cell			"CustomSymbolStrField"
+		Cell			"CustomSymbolStrFcn"
+		Cell			"CustomSymbolStrModelFcn"
+		Cell			"CustomSymbolStrFcnArg"
+		Cell			"CustomSymbolStrBlkIO"
+		Cell			"CustomSymbolStrTmpVar"
+		Cell			"CustomSymbolStrMacro"
+		Cell			"CustomSymbolStrUtil"
+		Cell			"CustomSymbolStrEmxType"
+		Cell			"CustomSymbolStrEmxFcn"
+		Cell			"CustomUserTokenString"
+		Cell			"ReqsInCode"
+		Cell			"BlockCommentType"
+		PropName		"DisabledProps"
+	      }
+	      Description	      ""
+	      Comment		      ""
+	      ForceParamTrailComments off
+	      GenerateComments	      on
+	      CommentStyle	      "Auto"
+	      IgnoreCustomStorageClasses on
+	      IgnoreTestpoints	      off
+	      MaxIdLength	      31
+	      PreserveName	      off
+	      PreserveNameWithParent  off
+	      ShowEliminatedStatement off
+	      OperatorAnnotations     off
+	      SimulinkDataObjDesc     off
+	      SFDataObjDesc	      off
+	      MATLABFcnDesc	      off
+	      MangleLength	      1
+	      SharedChecksumLength    8
+	      CustomSymbolStrGlobalVar "$R$N$M"
+	      CustomSymbolStrType     "$N$R$M_T"
+	      CustomSymbolStrField    "$N$M"
+	      CustomSymbolStrFcn      "$R$N$M$F"
+	      CustomSymbolStrModelFcn "$R$N"
+	      CustomSymbolStrFcnArg   "rt$I$N$M"
+	      CustomSymbolStrBlkIO    "rtb_$N$M"
+	      CustomSymbolStrTmpVar   "$N$M"
+	      CustomSymbolStrMacro    "$R$N$M"
+	      CustomSymbolStrUtil     "$N$C"
+	      CustomSymbolStrEmxType  "emxArray_$M$N"
+	      CustomSymbolStrEmxFcn   "emx$M$N"
+	      CustomUserTokenString   ""
+	      CustomCommentsFcn	      ""
+	      DefineNamingRule	      "None"
+	      DefineNamingFcn	      ""
+	      ParamNamingRule	      "None"
+	      ParamNamingFcn	      ""
+	      SignalNamingRule	      "None"
+	      SignalNamingFcn	      ""
+	      InsertBlockDesc	      off
+	      InsertPolySpaceComments off
+	      SimulinkBlockComments   on
+	      BlockCommentType	      "BlockPathComment"
+	      StateflowObjectComments off
+	      MATLABSourceComments    off
+	      EnableCustomComments    off
+	      InternalIdentifierFile  ""
+	      InternalIdentifier      "Shortened"
+	      InlinedPrmAccess	      "Literals"
+	      ReqsInCode	      off
+	      UseSimReservedNames     off
+	      ReservedNameArray	      []
+	    }
+	    Simulink.GRTTargetCC {
+	      $BackupClass	      "Simulink.TargetCC"
+	      $ObjectID		      18
+	      Version		      "1.18.0"
+	      Array {
+		Type			"Cell"
+		Dimension		15
+		Cell			"IncludeMdlTerminateFcn"
+		Cell			"RemoveResetFunc"
+		Cell			"SuppressErrorStatus"
+		Cell			"ERTCustomFileBanners"
+		Cell			"GenerateSampleERTMain"
+		Cell			"ExistingSharedCode"
+		Cell			"GenerateTestInterfaces"
+		Cell			"ModelStepFunctionPrototypeControlCompliant"
+		Cell			"GenerateAllocFcn"
+		Cell			"PurelyIntegerCode"
+		Cell			"SupportComplex"
+		Cell			"SupportAbsoluteTime"
+		Cell			"SupportContinuousTime"
+		Cell			"SupportNonInlinedSFcns"
+		Cell			"RemoveDisableFunc"
+		PropName		"DisabledProps"
+	      }
+	      Description	      ""
+	      TargetFcnLib	      "ansi_tfl_table_tmw.mat"
+	      TargetLibSuffix	      ""
+	      TargetPreCompLibLocation ""
+	      GenFloatMathFcnCalls    "NOT IN USE"
+	      TargetLangStandard      "C89/C90 (ANSI)"
+	      CodeReplacementLibrary  "None"
+	      UtilityFuncGeneration   "Auto"
+	      MultiwordTypeDef	      "System defined"
+	      MultiwordLength	      2048
+	      DynamicStringBufferSize 256
+	      GenerateFullHeader      on
+	      InferredTypesCompatibility off
+	      ExistingSharedCode      ""
+	      GenerateSampleERTMain   off
+	      GenerateTestInterfaces  off
+	      ModelReferenceCompliant on
+	      ParMdlRefBuildCompliant on
+	      CompOptLevelCompliant   on
+	      ConcurrentExecutionCompliant on
+	      IncludeMdlTerminateFcn  on
+	      GeneratePreprocessorConditionals "Use local settings"
+	      CombineOutputUpdateFcns off
+	      CombineSignalStateStructs	off
+	      SuppressErrorStatus     off
+	      IncludeFileDelimiter    "Auto"
+	      ERTCustomFileBanners    off
+	      SupportAbsoluteTime     on
+	      LogVarNameModifier      "rt_"
+	      MatFileLogging	      on
+	      MultiInstanceERTCode    off
+	      CodeInterfacePackaging  "Nonreusable function"
+	      SupportNonFinite	      on
+	      SupportComplex	      on
+	      PurelyIntegerCode	      off
+	      SupportContinuousTime   on
+	      SupportNonInlinedSFcns  on
+	      RemoveDisableFunc	      off
+	      RemoveResetFunc	      off
+	      SupportVariableSizeSignals off
+	      ParenthesesLevel	      "Nominal"
+	      CastingMode	      "Nominal"
+	      MATLABClassNameForMDSCustomization "Simulink.SoftwareTarget.GRTCustomization"
+	      ModelStepFunctionPrototypeControlCompliant off
+	      CPPClassGenCompliant    on
+	      AutosarCompliant	      off
+	      MDXCompliant	      off
+	      GRTInterface	      on
+	      GenerateAllocFcn	      off
+	      UseToolchainInfoCompliant	on
+	      GenerateSharedConstants on
+	      CoderGroups	      []
+	      AccessMethods	      []
+	      LookupTableObjectStructAxisOrder "1,2,3,4,..."
+	      LUTObjectStructOrderExplicitValues "Size,Breakpoints,Table"
+	      LUTObjectStructOrderEvenSpacing "Size,Breakpoints,Table"
+	      ArrayLayout	      "Column-major"
+	      ERTHeaderFileRootName   "$R$E"
+	      ERTSourceFileRootName   "$R$E"
+	      ERTDataFileRootName     "$R_data"
+	      UseMalloc		      off
+	      ExtMode		      off
+	      ExtModeStaticAlloc      off
+	      ExtModeTesting	      off
+	      ExtModeStaticAllocSize  1000000
+	      ExtModeTransport	      0
+	      ExtModeMexFile	      "ext_comm"
+	      ExtModeMexArgs	      ""
+	      ExtModeIntrfLevel	      "Level1"
+	      RTWCAPISignals	      off
+	      RTWCAPIParams	      off
+	      RTWCAPIStates	      off
+	      RTWCAPIRootIO	      off
+	      GenerateASAP2	      off
+	      MultiInstanceErrorCode  "Error"
+	    }
+	    PropName		    "Components"
+	  }
+	}
+	SlCovCC.ConfigComp {
+	  $ObjectID		  19
+	  Version		  "1.18.0"
+	  DisabledProps		  []
+	  Description		  "Simulink Coverage Configuration Component"
+	  Name			  "Simulink Coverage"
+	  CovEnable		  off
+	  CovScope		  "EntireSystem"
+	  CovIncludeTopModel	  on
+	  RecordCoverage	  off
+	  CovPath		  "/"
+	  CovSaveName		  "covdata"
+	  CovCompData		  ""
+	  CovMetricSettings	  "dw"
+	  CovFilter		  ""
+	  CovHTMLOptions	  ""
+	  CovNameIncrementing	  off
+	  CovHtmlReporting	  on
+	  CovForceBlockReductionOff on
+	  CovEnableCumulative	  on
+	  CovSaveCumulativeToWorkspaceVar on
+	  CovSaveSingleToWorkspaceVar on
+	  CovCumulativeVarName	  "covCumulativeData"
+	  CovCumulativeReport	  off
+	  CovSaveOutputData	  on
+	  CovOutputDir		  "slcov_output/$ModelName$"
+	  CovDataFileName	  "$ModelName$_cvdata"
+	  CovShowResultsExplorer  on
+	  CovReportOnPause	  on
+	  CovModelRefEnable	  "off"
+	  CovModelRefExcluded	  ""
+	  CovExternalEMLEnable	  off
+	  CovSFcnEnable		  on
+	  CovBoundaryAbsTol	  1e-05
+	  CovBoundaryRelTol	  0.01
+	  CovUseTimeInterval	  off
+	  CovStartTime		  0
+	  CovStopTime		  0
+	  CovMcdcMode		  "Masking"
+	}
+	PropName		"Components"
+      }
+      Name		      "Configuration"
+      ExtraOptions	      "-aEnforceIntegerDowncast=1 -aGenerateReport=0 -aPrefixModelToSubsysFcnNames=1 "
+      CurrentDlgPage	      "Solver"
+      ConfigPrmDlgPosition    [ 308, 112, 1228, 752 ]
+    }
+    PropName		    "ConfigurationSets"
+  }
+  Simulink.ConfigSet {
+    $PropName		    "ActiveConfigurationSet"
+    $ObjectID		    8
+  }
+  Object {
+    $PropName		    "DataTransfer"
+    $ObjectID		    20
+    $ClassName		    "Simulink.GlobalDataTransfer"
+    DefaultTransitionBetweenSyncTasks "Ensure deterministic transfer (maximum delay)"
+    DefaultTransitionBetweenAsyncTasks "Ensure data integrity only"
+    DefaultTransitionBetweenContTasks "Ensure deterministic transfer (minimum delay)"
+    DefaultExtrapolationMethodBetweenContTasks "None"
+    AutoInsertRateTranBlk   [0]
+  }
+  ExplicitPartitioning	  off
+  BlockDefaults {
+    ForegroundColor	    "black"
+    BackgroundColor	    "white"
+    DropShadow		    off
+    NamePlacement	    "normal"
+    FontName		    "Helvetica"
+    FontSize		    10
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+    ShowName		    on
+    HideAutomaticName	    on
+    BlockRotation	    0
+    BlockMirror		    off
+  }
+  AnnotationDefaults {
+    HorizontalAlignment	    "center"
+    VerticalAlignment	    "middle"
+    ForegroundColor	    "black"
+    BackgroundColor	    "white"
+    DropShadow		    off
+    FontName		    "Helvetica"
+    FontSize		    10
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+    MarkupType		    "model"
+    UseDisplayTextAsClickCallback off
+    AnnotationType	    "note_annotation"
+    FixedHeight		    off
+    FixedWidth		    off
+    Interpreter		    "off"
+  }
+  LineDefaults {
+    FontName		    "Helvetica"
+    FontSize		    9
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+  }
+  MaskDefaults {
+    SelfModifiable	    "off"
+    IconFrame		    "on"
+    IconOpaque		    "opaque"
+    RunInitForIconRedraw    "analyze"
+    IconRotate		    "none"
+    PortRotate		    "default"
+    IconUnits		    "autoscale"
+  }
+  MaskParameterDefaults {
+    Evaluate		    "on"
+    Tunable		    "on"
+    NeverSave		    "off"
+    Internal		    "off"
+    ReadOnly		    "off"
+    Enabled		    "on"
+    Visible		    "on"
+    ToolTip		    "on"
+  }
+  BlockParameterDefaults {
+    Block {
+      BlockType		      Abs
+      ZeroCross		      on
+      SampleTime	      "-1"
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Same as input"
+      LockScale		      off
+      RndMeth		      "Floor"
+      SaturateOnIntegerOverflow	on
+    }
+    Block {
+      BlockType		      Constant
+      Value		      "1"
+      VectorParams1D	      on
+      SamplingMode	      "Sample based"
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Inherit from 'Constant value'"
+      LockScale		      off
+      SampleTime	      "inf"
+      FramePeriod	      "inf"
+      PreserveConstantTs      off
+    }
+    Block {
+      BlockType		      Demux
+      Outputs		      "4"
+      DisplayOption	      "none"
+      BusSelectionMode	      off
+    }
+    Block {
+      BlockType		      Fcn
+      Expr		      "sin(u[1])"
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Gain
+      Gain		      "1"
+      Multiplication	      "Element-wise(K.*u)"
+      ParamMin		      "[]"
+      ParamMax		      "[]"
+      ParamDataTypeStr	      "Inherit: Same as input"
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Same as input"
+      LockScale		      off
+      RndMeth		      "Floor"
+      SaturateOnIntegerOverflow	on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Inport
+      Port		      "1"
+      OutputFunctionCall      off
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: auto"
+      LockScale		      off
+      BusOutputAsStruct	      off
+      Unit		      "inherit"
+      PortDimensions	      "-1"
+      VarSizeSig	      "Inherit"
+      SampleTime	      "-1"
+      SignalType	      "auto"
+      SamplingMode	      "auto"
+      LatchByDelayingOutsideSignal off
+      LatchInputForFeedbackSignals off
+      Interpolate	      on
+    }
+    Block {
+      BlockType		      Integrator
+      ExternalReset	      "none"
+      InitialConditionSource  "internal"
+      InitialCondition	      "0"
+      LimitOutput	      off
+      UpperSaturationLimit    "inf"
+      LowerSaturationLimit    "-inf"
+      WrapState		      off
+      WrappedStateUpperValue  "pi"
+      WrappedStateLowerValue  "-pi"
+      ShowSaturationPort      off
+      ShowStatePort	      off
+      AbsoluteTolerance	      "auto"
+      IgnoreLimit	      off
+      ZeroCross		      on
+      ContinuousStateAttributes	"''"
+    }
+    Block {
+      BlockType		      Mux
+      Inputs		      "4"
+      DisplayOption	      "none"
+      UseBusObject	      off
+      BusObject		      "BusObject"
+      NonVirtualBus	      off
+    }
+    Block {
+      BlockType		      Outport
+      Port		      "1"
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: auto"
+      LockScale		      off
+      BusOutputAsStruct	      off
+      Unit		      "inherit"
+      PortDimensions	      "-1"
+      VarSizeSig	      "Inherit"
+      SampleTime	      "-1"
+      SignalType	      "auto"
+      SamplingMode	      "auto"
+      EnsureOutportIsVirtual  off
+      SourceOfInitialOutputValue "Dialog"
+      OutputWhenDisabled      "held"
+      InitialOutput	      "[]"
+      MustResolveToSignalObject	off
+      OutputWhenUnConnected   off
+      OutputWhenUnconnectedValue "0"
+      VectorParamsAs1DForOutWhenUnconnected off
+    }
+    Block {
+      BlockType		      Product
+      Inputs		      "2"
+      Multiplication	      "Element-wise(.*)"
+      CollapseMode	      "All dimensions"
+      CollapseDim	      "1"
+      InputSameDT	      on
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Same as first input"
+      LockScale		      off
+      RndMeth		      "Zero"
+      SaturateOnIntegerOverflow	on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Saturate
+      UpperLimitSource	      "Dialog"
+      UpperLimit	      "0.5"
+      LowerLimitSource	      "Dialog"
+      LowerLimit	      "-0.5"
+      LinearizeAsGain	      on
+      ZeroCross		      on
+      SampleTime	      "-1"
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Same as input"
+      LockScale		      off
+      RndMeth		      "Floor"
+    }
+    Block {
+      BlockType		      Scope
+      DefaultConfigurationName "Simulink.scopes.TimeScopeBlockCfg"
+    }
+    Block {
+      BlockType		      Selector
+      NumberOfDimensions      "1"
+      IndexMode		      "One-based"
+      InputPortWidth	      "-1"
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Signum
+      ZeroCross		      on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Stop
+    }
+    Block {
+      BlockType		      SubSystem
+      ShowPortLabels	      "FromPortIcon"
+      Permissions	      "ReadWrite"
+      PermitHierarchicalResolution "All"
+      TreatAsAtomicUnit	      off
+      MinAlgLoopOccurrences   off
+      PropExecContextOutsideSubsystem off
+      SystemSampleTime	      "-1"
+      RTWSystemCode	      "Auto"
+      RTWFcnNameOpts	      "Auto"
+      RTWFileNameOpts	      "Auto"
+      FunctionInterfaceSpec   "void_void"
+      FunctionWithSeparateData off
+      RTWMemSecFuncInitTerm   "Inherit from model"
+      RTWMemSecFuncExecute    "Inherit from model"
+      RTWMemSecDataConstants  "Inherit from model"
+      RTWMemSecDataInternal   "Inherit from model"
+      RTWMemSecDataParameters "Inherit from model"
+      SimViewingDevice	      off
+      DataTypeOverride	      "UseLocalSettings"
+      DataTypeOverrideAppliesTo	"AllNumericTypes"
+      MinMaxOverflowLogging   "UseLocalSettings"
+      Opaque		      off
+      MaskHideContents	      off
+      SFBlockType	      "NONE"
+      Variant		      off
+      GeneratePreprocessorConditionals off
+      AllowZeroVariantControls off
+      PropagateVariantConditions off
+      TreatAsGroupedWhenPropagatingVariantConditions on
+      ContentPreviewEnabled   off
+      IsWebBlock	      off
+      IsObserver	      off
+    }
+    Block {
+      BlockType		      Sum
+      IconShape		      "rectangular"
+      Inputs		      "++"
+      CollapseMode	      "All dimensions"
+      CollapseDim	      "1"
+      InputSameDT	      on
+      AccumDataTypeStr	      "Inherit: Inherit via internal rule"
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Same as first input"
+      LockScale		      off
+      RndMeth		      "Floor"
+      SaturateOnIntegerOverflow	on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Switch
+      Criteria		      "u2 >= Threshold"
+      Threshold		      "0"
+      InputSameDT	      on
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Inherit via internal rule"
+      LockScale		      off
+      RndMeth		      "Floor"
+      SaturateOnIntegerOverflow	on
+      ZeroCross		      on
+      SampleTime	      "-1"
+      AllowDiffInputSizes     off
+    }
+    Block {
+      BlockType		      ToWorkspace
+      VariableName	      "simulink_output"
+      MaxDataPoints	      "1000"
+      Decimation	      "1"
+      SaveFormat	      "Array"
+      Save2DSignal	      "Inherit from input (this choice will be removed - see release notes)"
+      FixptAsFi		      off
+      NumInputs		      "1"
+      SampleTime	      "0"
+    }
+    Block {
+      BlockType		      TransferFcn
+      Numerator		      "[1]"
+      Denominator	      "[1 2 1]"
+      AbsoluteTolerance	      "auto"
+      ContinuousStateAttributes	"''"
+      Realization	      "auto"
+    }
+    Block {
+      BlockType		      Trigonometry
+      Operator		      "sin"
+      ApproximationMethod     "None"
+      NumberOfIterations      "11"
+      OutputSignalType	      "auto"
+      SampleTime	      "-1"
+    }
+  }
+  System {
+    Name		    "System_dd"
+    Location		    [450, 71, 1335, 789]
+    Open		    on
+    PortBlocksUseCompactNotation off
+    SetDomainSpec	    off
+    DomainSpecType	    "Deduce"
+    ModelBrowserVisibility  off
+    ModelBrowserWidth	    200
+    ScreenColor		    "white"
+    PaperOrientation	    "landscape"
+    PaperPositionMode	    "auto"
+    PaperType		    "A4"
+    PaperUnits		    "centimeters"
+    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+    TiledPageScale	    1
+    ShowPageBoundaries	    off
+    ZoomFactor		    "100"
+    ReportName		    "simulink-default.rpt"
+    SIDHighWatermark	    "300"
+    Block {
+      BlockType		      SubSystem
+      Name		      "导弹6DOF模型"
+      SID		      "1"
+      Ports		      [0, 1]
+      Position		      [210, 113, 330, 337]
+      ZOrder		      -1
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		21
+	$ClassName		"Simulink.Mask"
+	Display			"disp('导弹6DOF')"
+	Object {
+	  $PropName		  "Parameters"
+	  $ObjectID		  22
+	  $ClassName		  "Simulink.MaskParameter"
+	  Type			  "edit"
+	  Name			  "g"
+	  Prompt		  "重力常数"
+	  Value			  "9.81"
+	}
+      }
+      System {
+	Name			"导弹6DOF模型"
+	Location		[48, 14, 933, 732]
+	Open			off
+	PortBlocksUseCompactNotation off
+	SetDomainSpec		off
+	DomainSpecType		"Deduce"
+	ModelBrowserVisibility	off
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"A4"
+	PaperUnits		"centimeters"
+	TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+	Block {
+	  BlockType		  Scope
+	  Name			  "Scope"
+	  SID			  "2"
+	  Ports			  [1]
+	  Position		  [265, 389, 295, 421]
+	  ZOrder		  -1
+	  ScopeSpecificationString "Simulink.scopes.TimeScopeBlockCfg('CurrentConfiguration', extmgr.ConfigurationSet(extmgr."
+	  "Configuration('Core','General UI',true),extmgr.Configuration('Core','Source UI',true),extmgr.Configuration('Sources"
+	  "','WiredSimulink',true,'DataLoggingVariableName','ScopeData1','DataLoggingSaveFormat','StructureWithTime','DataLogg"
+	  "ingLimitDataPoints',true,'DataLoggingDecimation','1','DataLoggingDecimateData',true),extmgr.Configuration('Visuals'"
+	  ",'Time Domain',true,'SerializedDisplays',{struct('MinYLimReal','-0.14298','MaxYLimReal','1.28686','YLabelReal','','"
+	  "MinYLimMag','0.00000','MaxYLimMag','1.28686','LegendVisibility','On','XGrid',true,'YGrid',true,'PlotMagPhase',false"
+	  ",'AxesColor',[0 0 0],'AxesTickColor',[0.686274509803922 0.686274509803922 0.686274509803922],'ColorOrder',[1 1 0.06"
+	  "66666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.8313"
+	  "72549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0."
+	  "650980392156863],'Title','%<SignalLabel>','LinePropertiesCache',{{}},'UserDefinedChannelNames',{{}},'NumLines',2,'L"
+	  "ineNames',{{'导弹模型/4:1','导弹模型/4:2'}},'ShowContent',true,'Placement',1)},'DisplayPropertyDefaults',struct('Mi"
+	  "nYLimReal','-0.14298','MaxYLimReal','1.28686','YLabelReal','','MinYLimMag','0.00000','MaxYLimMag','1.28686','Legend"
+	  "Visibility','On','XGrid',true,'YGrid',true,'PlotMagPhase',false,'AxesColor',[0 0 0],'AxesTickColor',[0.686274509803"
+	  "922 0.686274509803922 0.686274509803922],'ColorOrder',[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 "
+	  "1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.2"
+	  "74509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],'Title','%<SignalLabel>','LinePrope"
+	  "rtiesCache',{{}},'UserDefinedChannelNames',{{}},'NumLines',0,'LineNames',{{[]}},'ShowContent',true,'Placement',1)),"
+	  "extmgr.Configuration('Tools','Plot Navigation',true),extmgr.Configuration('Tools','Measurements',true,'Version','20"
+	  "18a')),'Version','2018a','Location',[98 151 796 676])"
+	  NumInputPorts		  "1"
+	  Floating		  off
+	}
+	Block {
+	  BlockType		  Scope
+	  Name			  "Scope1"
+	  SID			  "3"
+	  Ports			  [1]
+	  Position		  [565, 49, 595, 81]
+	  ZOrder		  -2
+	  ScopeSpecificationString "C++SS(StrPVP('Location','[121, 154, 844, 680]'),StrPVP('Open','off'),MxPVP('AxesTitles',5"
+	  "3,'struct(''axes1'',''%<SignalLabel>'')'),StrPVP('SaveName','ScopeData2'),StrPVP('DataFormat','StructureWithTime'),"
+	  "StrPVP('LimitDataPoints','on'),StrPVP('Decimation','1'),StrPVP('BlockParamSampleInput','off'))"
+	  NumInputPorts		  "1"
+	  Floating		  off
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "导引头测量模型"
+	  SID			  "187"
+	  Ports			  [3, 3]
+	  Position		  [225, 66, 325, 294]
+	  ZOrder		  -5
+	  RequestExecContextInheritance	off
+	  System {
+	    Name		    "导引头测量模型"
+	    Location		    [48, 14, 933, 732]
+	    Open		    off
+	    PortBlocksUseCompactNotation off
+	    SetDomainSpec	    off
+	    DomainSpecType	    "Deduce"
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "100"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "t_xyz&v"
+	      SID		      "188"
+	      Position		      [95, 163, 125, 177]
+	      ZOrder		      -1
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "m_xyz&v"
+	      SID		      "189"
+	      Position		      [95, 348, 125, 362]
+	      ZOrder		      -2
+	      Port		      "2"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "theta&faic"
+	      SID		      "190"
+	      Position		      [405, 308, 435, 322]
+	      ZOrder		      -3
+	      Port		      "3"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Demux
+	      Name		      "Demux2"
+	      SID		      "191"
+	      Ports		      [1, 2]
+	      Position		      [470, 277, 475, 348]
+	      ZOrder		      -4
+	      BackgroundColor	      "black"
+	      ShowName		      off
+	      Outputs		      "2"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux"
+	      SID		      "192"
+	      Ports		      [2, 1]
+	      Position		      [175, 75, 180, 450]
+	      ZOrder		      -5
+	      ShowName		      off
+	      Inputs		      "2"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux1"
+	      SID		      "193"
+	      Ports		      [6, 1]
+	      Position		      [355, 74, 360, 446]
+	      ZOrder		      -6
+	      ShowName		      off
+	      Inputs		      "6"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux2"
+	      SID		      "194"
+	      Ports		      [5, 1]
+	      Position		      [520, 166, 525, 354]
+	      ZOrder		      -7
+	      ShowName		      off
+	      Inputs		      "5"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux3"
+	      SID		      "195"
+	      Ports		      [3, 1]
+	      Position		      [655, 238, 660, 382]
+	      ZOrder		      -8
+	      ShowName		      off
+	      Inputs		      "3"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Omx"
+	      SID		      "196"
+	      Position		      [415, 180, 475, 200]
+	      ZOrder		      -9
+	      Expr		      "(u[2]*u[6]-u[3]*u[5])/(u[1]^2+u[2]^2+u[3]^2)"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Omy"
+	      SID		      "197"
+	      Position		      [415, 215, 475, 235]
+	      ZOrder		      -10
+	      Expr		      "(u[3]*u[4]-u[1]*u[6])/(u[1]^2+u[2]^2+u[3]^2)"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Omz"
+	      SID		      "198"
+	      Position		      [415, 250, 475, 270]
+	      ZOrder		      -11
+	      Expr		      "(u[1]*u[5]-u[2]*u[4])/(u[1]^2+u[2]^2+u[3]^2)"
+	    }
+	    Block {
+	      BlockType		      Stop
+	      Name		      "Stop Simulation"
+	      SID		      "199"
+	      Position		      [725, 382, 760, 418]
+	      ZOrder		      -12
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "To Workspace"
+	      SID		      "200"
+	      Ports		      [1]
+	      Position		      [535, 411, 585, 429]
+	      ZOrder		      -13
+	      VariableName	      "r1"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "cond"
+	      SID		      "201"
+	      Position		      [625, 390, 685, 410]
+	      ZOrder		      -14
+	      Expr		      "u[1]>0"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "dr"
+	      SID		      "202"
+	      Position		      [540, 350, 600, 370]
+	      ZOrder		      -15
+	      Expr		      "(u[1]*u[4]+u[2]*u[5]+u[3]*u[6])/sqrt(u[1]^2+u[2]^2+u[3]^2)"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "rs"
+	      SID		      "203"
+	      Position		      [420, 410, 480, 430]
+	      ZOrder		      -16
+	      Expr		      "sqrt(u[1]^2+u[2]^2+u[3]^2)"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "sigemaAZ"
+	      SID		      "204"
+	      Position		      [565, 300, 625, 320]
+	      ZOrder		      -17
+	      Expr		      "sin(u[5])*u[1]+cos(u[5])*u[3]"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "sigemaCE"
+	      SID		      "205"
+	      Position		      [565, 250, 625, 270]
+	      ZOrder		      -18
+	      Expr		      "-sin(u[4])*cos(u[5])*u[1]+cos(u[4])*u[2]+sin(u[4])*sin(u[5])*u[3]"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "vrx"
+	      SID		      "206"
+	      Position		      [260, 280, 320, 300]
+	      ZOrder		      -19
+	      Expr		      "u[4]-u[10]"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "vry"
+	      SID		      "207"
+	      Position		      [260, 340, 320, 360]
+	      ZOrder		      -20
+	      Expr		      "u[5]-u[11]"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "vrz"
+	      SID		      "208"
+	      Position		      [260, 400, 320, 420]
+	      ZOrder		      -21
+	      Expr		      "u[6]-u[12]"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "xr"
+	      SID		      "209"
+	      Position		      [260, 100, 320, 120]
+	      ZOrder		      -22
+	      Expr		      "u[1]-u[7]"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "yr"
+	      SID		      "210"
+	      Position		      [260, 160, 320, 180]
+	      ZOrder		      -23
+	      Expr		      "u[2]-u[8]"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "zr"
+	      SID		      "211"
+	      Position		      [260, 220, 320, 240]
+	      ZOrder		      -24
+	      Expr		      "u[3]-u[9]"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "sigCE&AZ&dr"
+	      SID		      "212"
+	      Position		      [705, 303, 735, 317]
+	      ZOrder		      -25
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "theta"
+	      SID		      "213"
+	      Position		      [560, 113, 590, 127]
+	      ZOrder		      -26
+	      Port		      "2"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "r"
+	      SID		      "214"
+	      Position		      [530, 453, 560, 467]
+	      ZOrder		      -27
+	      Port		      "3"
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "Mux"
+	      SrcPort		      1
+	      Points		      [30, 0]
+	      Branch {
+		ZOrder			2
+		Points			[0, -35]
+		Branch {
+		  ZOrder		  3
+		  Points		  [0, -60]
+		  Branch {
+		    ZOrder		    4
+		    Points		    [0, -60]
+		    DstBlock		    "xr"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    5
+		    DstBlock		    "yr"
+		    DstPort		    1
+		  }
+		}
+		Branch {
+		  ZOrder		  6
+		  DstBlock		  "zr"
+		  DstPort		  1
+		}
+	      }
+	      Branch {
+		ZOrder			7
+		Points			[0, 25]
+		Branch {
+		  ZOrder		  8
+		  DstBlock		  "vrx"
+		  DstPort		  1
+		}
+		Branch {
+		  ZOrder		  9
+		  Points		  [0, 60]
+		  Branch {
+		    ZOrder		    10
+		    Points		    [0, 60]
+		    DstBlock		    "vrz"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    11
+		    DstBlock		    "vry"
+		    DstPort		    1
+		  }
+		}
+	      }
+	    }
+	    Line {
+	      ZOrder		      12
+	      SrcBlock		      "zr"
+	      SrcPort		      1
+	      DstBlock		      "Mux1"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      13
+	      SrcBlock		      "vrx"
+	      SrcPort		      1
+	      DstBlock		      "Mux1"
+	      DstPort		      4
+	    }
+	    Line {
+	      ZOrder		      14
+	      SrcBlock		      "yr"
+	      SrcPort		      1
+	      DstBlock		      "Mux1"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      15
+	      SrcBlock		      "xr"
+	      SrcPort		      1
+	      DstBlock		      "Mux1"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      16
+	      SrcBlock		      "vry"
+	      SrcPort		      1
+	      DstBlock		      "Mux1"
+	      DstPort		      5
+	    }
+	    Line {
+	      ZOrder		      17
+	      SrcBlock		      "vrz"
+	      SrcPort		      1
+	      DstBlock		      "Mux1"
+	      DstPort		      6
+	    }
+	    Line {
+	      ZOrder		      18
+	      SrcBlock		      "Mux1"
+	      SrcPort		      1
+	      Points		      [20, 0]
+	      Branch {
+		ZOrder			19
+		DstBlock		"Omz"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			20
+		Points			[0, -35]
+		Branch {
+		  ZOrder		  21
+		  Points		  [0, -35]
+		  DstBlock		  "Omx"
+		  DstPort		  1
+		}
+		Branch {
+		  ZOrder		  22
+		  DstBlock		  "Omy"
+		  DstPort		  1
+		}
+	      }
+	      Branch {
+		ZOrder			23
+		Points			[0, 100]
+		Branch {
+		  ZOrder		  24
+		  DstBlock		  "dr"
+		  DstPort		  1
+		}
+		Branch {
+		  ZOrder		  25
+		  Points		  [0, 60]
+		  DstBlock		  "rs"
+		  DstPort		  1
+		}
+	      }
+	    }
+	    Line {
+	      ZOrder		      26
+	      SrcBlock		      "rs"
+	      SrcPort		      1
+	      Points		      [10, 0]
+	      Branch {
+		ZOrder			27
+		DstBlock		"To Workspace"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			28
+		Points			[0, 40]
+		DstBlock		"r"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      29
+	      SrcBlock		      "cond"
+	      SrcPort		      1
+	      DstBlock		      "Stop Simulation"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      30
+	      SrcBlock		      "Demux2"
+	      SrcPort		      1
+	      Points		      [10, 0]
+	      Branch {
+		ZOrder			31
+		DstBlock		"Mux2"
+		DstPort			4
+	      }
+	      Branch {
+		ZOrder			32
+		Points			[0, -175]
+		DstBlock		"theta"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      33
+	      SrcBlock		      "Demux2"
+	      SrcPort		      2
+	      DstBlock		      "Mux2"
+	      DstPort		      5
+	    }
+	    Line {
+	      ZOrder		      34
+	      SrcBlock		      "theta&faic"
+	      SrcPort		      1
+	      DstBlock		      "Demux2"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      35
+	      SrcBlock		      "Mux2"
+	      SrcPort		      1
+	      Points		      [10, 0]
+	      Branch {
+		ZOrder			36
+		DstBlock		"sigemaCE"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			37
+		Points			[0, 50]
+		DstBlock		"sigemaAZ"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      38
+	      SrcBlock		      "sigemaCE"
+	      SrcPort		      1
+	      DstBlock		      "Mux3"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      39
+	      SrcBlock		      "sigemaAZ"
+	      SrcPort		      1
+	      DstBlock		      "Mux3"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      40
+	      SrcBlock		      "dr"
+	      SrcPort		      1
+	      Points		      [5, 0]
+	      Branch {
+		ZOrder			41
+		DstBlock		"Mux3"
+		DstPort			3
+	      }
+	      Branch {
+		ZOrder			42
+		DstBlock		"cond"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      43
+	      SrcBlock		      "Mux3"
+	      SrcPort		      1
+	      DstBlock		      "sigCE&AZ&dr"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      44
+	      SrcBlock		      "t_xyz&v"
+	      SrcPort		      1
+	      DstBlock		      "Mux"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      45
+	      SrcBlock		      "m_xyz&v"
+	      SrcPort		      1
+	      DstBlock		      "Mux"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      46
+	      SrcBlock		      "Omz"
+	      SrcPort		      1
+	      DstBlock		      "Mux2"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      47
+	      SrcBlock		      "Omy"
+	      SrcPort		      1
+	      DstBlock		      "Mux2"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      48
+	      SrcBlock		      "Omx"
+	      SrcPort		      1
+	      DstBlock		      "Mux2"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "导引规律模型"
+	  SID			  "140"
+	  Ports			  [3, 1]
+	  Position		  [380, 151, 515, 229]
+	  ZOrder		  -4
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    23
+	    $ClassName		    "Simulink.Mask"
+	    Array {
+	      Type		      "Simulink.MaskParameter"
+	      Dimension		      2
+	      Object {
+		$ObjectID		24
+		Type			"edit"
+		Name			"K"
+		Prompt			"导引比  K"
+		Value			"4"
+	      }
+	      Object {
+		$ObjectID		25
+		Type			"edit"
+		Name			"Tg"
+		Prompt			"时间常数  Tg"
+		Value			"0.4"
+	      }
+	      PropName		      "Parameters"
+	    }
+	  }
+	  System {
+	    Name		    "导引规律模型"
+	    Location		    [16, 52, 1092, 886]
+	    Open		    off
+	    PortBlocksUseCompactNotation off
+	    SetDomainSpec	    off
+	    DomainSpecType	    "Deduce"
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "135"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "sigELV&AZ&dr"
+	      SID		      "141"
+	      Position		      [25, 118, 55, 132]
+	      ZOrder		      -1
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "gamma&alpha"
+	      SID		      "142"
+	      Position		      [35, 368, 65, 382]
+	      ZOrder		      -2
+	      Port		      "2"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "theta"
+	      SID		      "143"
+	      Position		      [185, 53, 215, 67]
+	      ZOrder		      -3
+	      Port		      "3"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "57.3"
+	      SID		      "144"
+	      Position		      [270, 300, 300, 330]
+	      ZOrder		      -4
+	      Gain		      "57.3"
+	    }
+	    Block {
+	      BlockType		      Abs
+	      Name		      "Abs"
+	      SID		      "145"
+	      Position		      [120, 135, 150, 165]
+	      ZOrder		      -5
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "Constant"
+	      SID		      "146"
+	      Position		      [395, 356, 420, 374]
+	      ZOrder		      -6
+	      Value		      "-1"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "Constant1"
+	      SID		      "147"
+	      Position		      [280, 391, 305, 409]
+	      ZOrder		      -7
+	      Value		      "0"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "Constant2"
+	      SID		      "148"
+	      Position		      [280, 416, 305, 434]
+	      ZOrder		      -8
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "Constant3"
+	      SID		      "149"
+	      Position		      [280, 441, 305, 459]
+	      ZOrder		      -9
+	      Value		      "2"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "Constant5"
+	      SID		      "150"
+	      Position		      [455, 321, 480, 339]
+	      ZOrder		      -10
+	      Value		      "-2"
+	    }
+	    Block {
+	      BlockType		      Demux
+	      Name		      "Demux"
+	      SID		      "151"
+	      Ports		      [1, 3]
+	      Position		      [80, 84, 85, 166]
+	      ZOrder		      -11
+	      BackgroundColor	      "black"
+	      ShowName		      off
+	      Outputs		      "3"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Fcn"
+	      SID		      "152"
+	      Position		      [210, 80, 270, 110]
+	      ZOrder		      -12
+	      Expr		      "K*u[3]*u[2]/g"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Fcn1"
+	      SID		      "153"
+	      Position		      [210, 150, 270, 180]
+	      ZOrder		      -13
+	      Expr		      "-K*u[3]*u[1]/g"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Fcn2"
+	      SID		      "154"
+	      Position		      [135, 254, 190, 276]
+	      ZOrder		      -14
+	      Expr		      "sqrt(u[1]^2+u[2]^2)"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Fcn3"
+	      SID		      "155"
+	      Position		      [135, 304, 190, 326]
+	      ZOrder		      -15
+	      Expr		      "atan(u[2]/(u[1]+eps))"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux"
+	      SID		      "156"
+	      Ports		      [3, 1]
+	      Position		      [170, 84, 175, 166]
+	      ZOrder		      -16
+	      ShowName		      off
+	      Inputs		      "3"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux1"
+	      SID		      "157"
+	      Ports		      [2, 1]
+	      Position		      [100, 218, 105, 362]
+	      ZOrder		      -17
+	      ShowName		      off
+	      Inputs		      "2"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux2"
+	      SID		      "158"
+	      Ports		      [2, 1]
+	      Position		      [585, 240, 590, 340]
+	      ZOrder		      -18
+	      ShowName		      off
+	      Inputs		      "2"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Product
+	      Name		      "Product"
+	      SID		      "159"
+	      Ports		      [2, 1]
+	      Position		      [275, 249, 315, 271]
+	      ZOrder		      -19
+	      InputSameDT	      off
+	      RndMeth		      "Floor"
+	    }
+	    Block {
+	      BlockType		      Product
+	      Name		      "Product1"
+	      SID		      "160"
+	      Ports		      [2, 1]
+	      Position		      [510, 159, 555, 201]
+	      ZOrder		      -20
+	      InputSameDT	      off
+	      RndMeth		      "Floor"
+	    }
+	    Block {
+	      BlockType		      Selector
+	      Name		      "Selector"
+	      SID		      "161"
+	      Ports		      [1, 1]
+	      Position		      [120, 356, 160, 394]
+	      ZOrder		      -21
+	      InputPortWidth	      "2"
+	      IndexOptions	      "Index vector (dialog)"
+	      Indices		      "[1]"
+	      OutputSizes	      "1"
+	    }
+	    Block {
+	      BlockType		      Signum
+	      Name		      "Sign"
+	      SID		      "162"
+	      Position		      [585, 165, 615, 195]
+	      ZOrder		      -22
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum"
+	      SID		      "163"
+	      Ports		      [2, 1]
+	      Position		      [370, 50, 390, 70]
+	      ZOrder		      -23
+	      ShowName		      off
+	      IconShape		      "round"
+	      Inputs		      "|++"
+	      InputSameDT	      off
+	      OutDataTypeStr	      "Inherit: Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum1"
+	      SID		      "164"
+	      Ports		      [2, 1]
+	      Position		      [345, 304, 365, 346]
+	      ZOrder		      -24
+	      ShowName		      off
+	      InputSameDT	      off
+	      OutDataTypeStr	      "Inherit: Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum2"
+	      SID		      "165"
+	      Ports		      [2, 1]
+	      Position		      [195, 365, 215, 385]
+	      ZOrder		      -25
+	      ShowName		      off
+	      IconShape		      "round"
+	      Inputs		      "+-|"
+	      InputSameDT	      off
+	      OutDataTypeStr	      "Inherit: Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Switch
+	      Name		      "Switch"
+	      SID		      "166"
+	      Position		      [470, 360, 500, 390]
+	      ZOrder		      -26
+	      Criteria		      "u2 > Threshold"
+	      Threshold		      "pi/2"
+	      InputSameDT	      off
+	    }
+	    Block {
+	      BlockType		      Switch
+	      Name		      "Switch1"
+	      SID		      "167"
+	      Position		      [420, 395, 450, 425]
+	      ZOrder		      -27
+	      Criteria		      "u2 > Threshold"
+	      Threshold		      "-pi/2"
+	      InputSameDT	      off
+	    }
+	    Block {
+	      BlockType		      Switch
+	      Name		      "Switch2"
+	      SID		      "168"
+	      Position		      [355, 420, 385, 450]
+	      ZOrder		      -28
+	      Criteria		      "u2 > Threshold"
+	      Threshold		      "-3*pi/2"
+	      InputSameDT	      off
+	    }
+	    Block {
+	      BlockType		      Switch
+	      Name		      "Switch3"
+	      SID		      "169"
+	      Position		      [535, 350, 565, 380]
+	      ZOrder		      -29
+	      Criteria		      "u2 > Threshold"
+	      Threshold		      "3*pi/2"
+	      InputSameDT	      off
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "T0"
+	      SID		      "170"
+	      Ports		      [1]
+	      Position		      [495, 235, 530, 255]
+	      ZOrder		      -30
+	      VariableName	      "nyc"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "T1"
+	      SID		      "171"
+	      Ports		      [1]
+	      Position		      [485, 290, 520, 310]
+	      ZOrder		      -31
+	      VariableName	      "gammacc"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      TransferFcn
+	      Name		      "Transfer Fcn"
+	      SID		      "172"
+	      Position		      [285, 77, 345, 113]
+	      ZOrder		      -32
+	      Denominator	      "[Tg 1]"
+	    }
+	    Block {
+	      BlockType		      TransferFcn
+	      Name		      "Transfer Fcn1"
+	      SID		      "173"
+	      Position		      [290, 147, 350, 183]
+	      ZOrder		      -33
+	      Denominator	      "[Tg 1]"
+	    }
+	    Block {
+	      BlockType		      Trigonometry
+	      Name		      "Trigonometric\nFunction"
+	      SID		      "174"
+	      Ports		      [1, 1]
+	      Position		      [455, 175, 485, 205]
+	      ZOrder		      -34
+	      Operator		      "cos"
+	    }
+	    Block {
+	      BlockType		      Trigonometry
+	      Name		      "cos"
+	      SID		      "175"
+	      Ports		      [1, 1]
+	      Position		      [245, 45, 275, 75]
+	      ZOrder		      -35
+	      Operator		      "cos"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "pi"
+	      SID		      "176"
+	      Position		      [595, 350, 625, 380]
+	      ZOrder		      -36
+	      Gain		      "pi"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "n_yc&gamacc"
+	      SID		      "177"
+	      Position		      [615, 283, 645, 297]
+	      ZOrder		      -37
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "sigELV&AZ&dr"
+	      SrcPort		      1
+	      DstBlock		      "Demux"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "Demux"
+	      SrcPort		      1
+	      DstBlock		      "Mux"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "Demux"
+	      SrcPort		      3
+	      DstBlock		      "Abs"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "Demux"
+	      SrcPort		      2
+	      DstBlock		      "Mux"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      5
+	      SrcBlock		      "Abs"
+	      SrcPort		      1
+	      DstBlock		      "Mux"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      6
+	      SrcBlock		      "Mux"
+	      SrcPort		      1
+	      Points		      [5, 0]
+	      Branch {
+		ZOrder			7
+		Points			[0, -30]
+		DstBlock		"Fcn"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			8
+		Points			[0, 40]
+		DstBlock		"Fcn1"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      9
+	      SrcBlock		      "Fcn1"
+	      SrcPort		      1
+	      DstBlock		      "Transfer Fcn1"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      10
+	      SrcBlock		      "Fcn"
+	      SrcPort		      1
+	      DstBlock		      "Transfer Fcn"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      11
+	      SrcBlock		      "Mux1"
+	      SrcPort		      1
+	      Points		      [0, 0; 5, 0]
+	      Branch {
+		ZOrder			12
+		Points			[0, -25]
+		DstBlock		"Fcn2"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			13
+		Points			[0, 25]
+		DstBlock		"Fcn3"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      14
+	      SrcBlock		      "Fcn3"
+	      SrcPort		      1
+	      Points		      [10, 0]
+	      Branch {
+		ZOrder			15
+		DstBlock		"Sum2"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			16
+		DstBlock		"57.3"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      17
+	      SrcBlock		      "Mux2"
+	      SrcPort		      1
+	      DstBlock		      "n_yc&gamacc"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      18
+	      SrcBlock		      "Transfer Fcn"
+	      SrcPort		      1
+	      Points		      [30, 0]
+	      DstBlock		      "Sum"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      19
+	      SrcBlock		      "Transfer Fcn1"
+	      SrcPort		      1
+	      Points		      [30, 0; 0, 35; -355, 0; 0, 125]
+	      DstBlock		      "Mux1"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      20
+	      SrcBlock		      "Trigonometric\nFunction"
+	      SrcPort		      1
+	      DstBlock		      "Product1"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      21
+	      SrcBlock		      "Product1"
+	      SrcPort		      1
+	      DstBlock		      "Sign"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      22
+	      SrcBlock		      "Sign"
+	      SrcPort		      1
+	      Points		      [25, 0; 0, 50; -395, 0; 0, 25]
+	      DstBlock		      "Product"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      23
+	      SrcBlock		      "Fcn2"
+	      SrcPort		      1
+	      DstBlock		      "Product"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      24
+	      SrcBlock		      "Product"
+	      SrcPort		      1
+	      Points		      [150, 0]
+	      Branch {
+		ZOrder			25
+		Points			[100, 0]
+		DstBlock		"Mux2"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			26
+		Points			[0, -15]
+		DstBlock		"T0"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      27
+	      SrcBlock		      "Sum1"
+	      SrcPort		      1
+	      Points		      [0, -10; 70, 0]
+	      Branch {
+		ZOrder			28
+		DstBlock		"Trigonometric\nFunction"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			29
+		Points			[30, 0]
+		Branch {
+		  ZOrder		  30
+		  DstBlock		  "Mux2"
+		  DstPort		  2
+		}
+		Branch {
+		  ZOrder		  31
+		  DstBlock		  "T1"
+		  DstPort		  1
+		}
+	      }
+	    }
+	    Line {
+	      ZOrder		      32
+	      SrcBlock		      "gamma&alpha"
+	      SrcPort		      1
+	      DstBlock		      "Selector"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      33
+	      SrcBlock		      "Selector"
+	      SrcPort		      1
+	      DstBlock		      "Sum2"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      34
+	      SrcBlock		      "57.3"
+	      SrcPort		      1
+	      DstBlock		      "Sum1"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      35
+	      SrcBlock		      "Sum2"
+	      SrcPort		      1
+	      Points		      [5, 0]
+	      Branch {
+		ZOrder			36
+		Points			[0, 35]
+		Branch {
+		  ZOrder		  37
+		  DstBlock		  "Switch1"
+		  DstPort		  2
+		}
+		Branch {
+		  ZOrder		  38
+		  Points		  [0, 25]
+		  DstBlock		  "Switch2"
+		  DstPort		  2
+		}
+	      }
+	      Branch {
+		ZOrder			39
+		Points			[150, 0]
+		Branch {
+		  ZOrder		  40
+		  DstBlock		  "Switch"
+		  DstPort		  2
+		}
+		Branch {
+		  ZOrder		  41
+		  Points		  [0, -20; 130, 0; 0, 10]
+		  DstBlock		  "Switch3"
+		  DstPort		  2
+		}
+	      }
+	    }
+	    Line {
+	      ZOrder		      42
+	      SrcBlock		      "Constant"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      43
+	      SrcBlock		      "Constant1"
+	      SrcPort		      1
+	      Points		      [125, 0]
+	      DstBlock		      "Switch1"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      44
+	      SrcBlock		      "Switch1"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      45
+	      SrcBlock		      "Switch2"
+	      SrcPort		      1
+	      Points		      [10, 0; 0, -15]
+	      DstBlock		      "Switch1"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      46
+	      SrcBlock		      "Constant2"
+	      SrcPort		      1
+	      DstBlock		      "Switch2"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      47
+	      SrcBlock		      "Constant3"
+	      SrcPort		      1
+	      Points		      [0, -5]
+	      DstBlock		      "Switch2"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      48
+	      SrcBlock		      "Switch3"
+	      SrcPort		      1
+	      DstBlock		      "pi"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      49
+	      SrcBlock		      "Switch"
+	      SrcPort		      1
+	      DstBlock		      "Switch3"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      50
+	      SrcBlock		      "Constant5"
+	      SrcPort		      1
+	      Points		      [35, 0]
+	      DstBlock		      "Switch3"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      51
+	      SrcBlock		      "pi"
+	      SrcPort		      1
+	      Points		      [15, 0; 0, -20; -340, 0; 0, -10]
+	      DstBlock		      "Sum1"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      52
+	      SrcBlock		      "theta"
+	      SrcPort		      1
+	      DstBlock		      "cos"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      53
+	      SrcBlock		      "cos"
+	      SrcPort		      1
+	      DstBlock		      "Sum"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      54
+	      SrcBlock		      "Sum"
+	      SrcPort		      1
+	      Points		      [20, 0; 0, 110]
+	      Branch {
+		ZOrder			55
+		DstBlock		"Product1"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			56
+		Points			[0, 45; -355, 0; 0, 40]
+		DstBlock		"Mux1"
+		DstPort			1
+	      }
+	    }
+	    Annotation {
+	      SID		      "178"
+	      Name		      "sigELV"
+	      Position		      [109, 84, 141, 98]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -1
+	    }
+	    Annotation {
+	      SID		      "179"
+	      Name		      "sigAZ"
+	      Position		      [113, 110, 140, 124]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -2
+	    }
+	    Annotation {
+	      SID		      "180"
+	      Name		      "dr"
+	      Position		      [97, 137, 108, 151]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -3
+	    }
+	    Annotation {
+	      SID		      "181"
+	      Name		      "nyct"
+	      Position		      [65, 231, 85, 245]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -4
+	    }
+	    Annotation {
+	      SID		      "182"
+	      Name		      "nzct"
+	      Position		      [64, 311, 84, 325]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -5
+	    }
+	    Annotation {
+	      SID		      "183"
+	      Name		      "nyc"
+	      Position		      [210, 251, 227, 265]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -6
+	    }
+	    Annotation {
+	      SID		      "184"
+	      Name		      "gamacc"
+	      Position		      [528, 291, 564, 305]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -7
+	    }
+	    Annotation {
+	      SID		      "185"
+	      Name		      "nyct"
+	      Position		      [360, 76, 380, 90]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -8
+	    }
+	    Annotation {
+	      SID		      "186"
+	      Name		      "nzct"
+	      Position		      [359, 146, 379, 160]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -9
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "导弹模型"
+	  SID			  "4"
+	  Ports			  [1, 5]
+	  Position		  [65, 174, 165, 346]
+	  ZOrder		  -3
+	  RequestExecContextInheritance	off
+	  System {
+	    Name		    "导弹模型"
+	    Location		    [48, 14, 933, 732]
+	    Open		    off
+	    PortBlocksUseCompactNotation off
+	    SetDomainSpec	    off
+	    DomainSpecType	    "Deduce"
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "80"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "delta_xyz"
+	      SID		      "5"
+	      Position		      [25, 208, 55, 222]
+	      ZOrder		      -1
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "Constant"
+	      SID		      "6"
+	      Position		      [95, 65, 125, 95]
+	      ZOrder		      -2
+	      Value		      "0"
+	    }
+	    Block {
+	      BlockType		      Demux
+	      Name		      "Demux"
+	      SID		      "7"
+	      Ports		      [1, 3]
+	      Position		      [95, 168, 100, 262]
+	      ZOrder		      -3
+	      BackgroundColor	      "black"
+	      ShowName		      off
+	      Outputs		      "3"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux"
+	      SID		      "8"
+	      Ports		      [6, 1]
+	      Position		      [600, 268, 605, 392]
+	      ZOrder		      -4
+	      ShowName		      off
+	      Inputs		      "6"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux1"
+	      SID		      "9"
+	      Ports		      [2, 1]
+	      Position		      [440, 396, 445, 454]
+	      ZOrder		      -5
+	      ShowName		      off
+	      Inputs		      "2"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux2"
+	      SID		      "10"
+	      Ports		      [2, 1]
+	      Position		      [415, 321, 420, 374]
+	      ZOrder		      -6
+	      ShowName		      off
+	      Inputs		      "2"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux3"
+	      SID		      "11"
+	      Ports		      [3, 1]
+	      Position		      [495, 27, 500, 63]
+	      ZOrder		      -7
+	      ShowName		      off
+	      Inputs		      "3"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux4"
+	      SID		      "12"
+	      Ports		      [2, 1]
+	      Position		      [730, 31, 735, 84]
+	      ZOrder		      -8
+	      ShowName		      off
+	      Inputs		      "2"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Scope
+	      Name		      "Scope"
+	      SID		      "13"
+	      Ports		      [3]
+	      Position		      [775, 269, 805, 301]
+	      ZOrder		      -9
+	      ScopeSpecificationString "Simulink.scopes.TimeScopeBlockCfg('CurrentConfiguration', extmgr.ConfigurationSet(ext"
+	      "mgr.Configuration('Core','General UI',true),extmgr.Configuration('Core','Source UI',true),extmgr.Configuration("
+	      "'Sources','WiredSimulink',true,'DataLoggingVariableName','ScopeData3','DataLoggingSaveFormat','StructureWithTim"
+	      "e','DataLoggingLimitDataPoints',true,'DataLoggingDecimation','1','DataLoggingDecimateData',true),extmgr.Configu"
+	      "ration('Visuals','Time Domain',true,'SerializedDisplays',{struct('MinYLimReal','-5','MaxYLimReal','5','YLabelRe"
+	      "al','','MinYLimMag','0','MaxYLimMag','10','LegendVisibility','On','XGrid',true,'YGrid',true,'PlotMagPhase',fals"
+	      "e,'AxesColor',[0 0 0],'AxesTickColor',[0.686274509803922 0.686274509803922 0.686274509803922],'ColorOrder',[1 1"
+	      " 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.3921568627450"
+	      "98 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.074509"
+	      "8039215686 0.650980392156863],'Title','%<SignalLabel>','LinePropertiesCache',{{}},'UserDefinedChannelNames',{{}"
+	      "},'NumLines',1,'LineNames',{{'几何关系模型/1'}},'ShowContent',true,'Placement',1),struct('MinYLimReal','-5','Ma"
+	      "xYLimReal','5','YLabelReal','','MinYLimMag','0','MaxYLimMag','10','LegendVisibility','On','XGrid',true,'YGrid',"
+	      "true,'PlotMagPhase',false,'AxesColor',[0 0 0],'AxesTickColor',[0.686274509803922 0.686274509803922 0.6862745098"
+	      "03922],'ColorOrder',[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.160784"
+	      "31372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235"
+	      "294117647 1 1;1 0.0745098039215686 0.650980392156863],'Title','%<SignalLabel>','LinePropertiesCache',{{}},'User"
+	      "DefinedChannelNames',{{}},'NumLines',1,'LineNames',{{'几何关系模型/2'}},'ShowContent',true,'Placement',2),struc"
+	      "t('MinYLimReal','-5','MaxYLimReal','5','YLabelReal','','MinYLimMag','0','MaxYLimMag','10','LegendVisibility','O"
+	      "n','XGrid',true,'YGrid',true,'PlotMagPhase',false,'AxesColor',[0 0 0],'AxesTickColor',[0.686274509803922 0.6862"
+	      "74509803922 0.686274509803922],'ColorOrder',[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0."
+	      "411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274"
+	      "509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],'Title','%<SignalLabel>','LinePro"
+	      "pertiesCache',{{}},'UserDefinedChannelNames',{{}},'NumLines',1,'LineNames',{{'姿态运动学模型/3'}},'ShowContent'"
+	      ",true,'Placement',3)},'DisplayPropertyDefaults',struct('MinYLimReal','-5','MaxYLimReal','5','YLabelReal','','Mi"
+	      "nYLimMag','0','MaxYLimMag','10','XGrid',true,'YGrid',true,'PlotMagPhase',false,'AxesColor',[0 0 0],'AxesTickCol"
+	      "or',[0.686274509803922 0.686274509803922 0.686274509803922],'ColorOrder',[1 1 0.0666666666666667;0.074509803921"
+	      "5686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.07450980392"
+	      "15686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],'Tit"
+	      "le','%<SignalLabel>','LinePropertiesCache',{{}},'UserDefinedChannelNames',{{}},'NumLines',0,'LineNames',{{[]}},"
+	      "'ShowContent',true,'Placement',1),'DisplayLayoutDimensions',[3 1]),extmgr.Configuration('Tools','Plot Navigatio"
+	      "n',true,'OnceAtStop',false),extmgr.Configuration('Tools','Measurements',true,'Version','2018a')),'Version','201"
+	      "8a','Location',[132 86 924 684])"
+	      NumInputPorts	      "3"
+	      Floating		      off
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "T1"
+	      SID		      "14"
+	      Ports		      [1]
+	      Position		      [555, 264, 590, 276]
+	      ZOrder		      -10
+	      VariableName	      "xm"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "T10"
+	      SID		      "15"
+	      Ports		      [1]
+	      Position		      [555, 359, 590, 371]
+	      ZOrder		      -11
+	      VariableName	      "vym"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "T2"
+	      SID		      "16"
+	      Ports		      [1]
+	      Position		      [550, 288, 580, 302]
+	      ZOrder		      -12
+	      VariableName	      "ym"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "T3"
+	      SID		      "17"
+	      Ports		      [1]
+	      Position		      [550, 323, 580, 337]
+	      ZOrder		      -13
+	      VariableName	      "zm"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "T4"
+	      SID		      "18"
+	      Ports		      [1]
+	      Position		      [385, 384, 420, 396]
+	      ZOrder		      -14
+	      VariableName	      "ny"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "T5\n"
+	      SID		      "19"
+	      Ports		      [1]
+	      Position		      [385, 419, 420, 431]
+	      ZOrder		      -15
+	      VariableName	      "nz"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "T6"
+	      SID		      "20"
+	      Ports		      [1]
+	      Position		      [725, 159, 760, 171]
+	      ZOrder		      -16
+	      VariableName	      "beta"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "T7"
+	      SID		      "21"
+	      Ports		      [1]
+	      Position		      [735, 84, 770, 96]
+	      ZOrder		      -17
+	      VariableName	      "alpha"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "T8"
+	      SID		      "22"
+	      Ports		      [1]
+	      Position		      [555, 344, 590, 356]
+	      ZOrder		      -18
+	      VariableName	      "vxm"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "T9"
+	      SID		      "23"
+	      Ports		      [1]
+	      Position		      [555, 389, 590, 401]
+	      ZOrder		      -19
+	      VariableName	      "vzm"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      SubSystem
+	      Name		      "几何关系模型"
+	      SID		      "49"
+	      Ports		      [5, 3]
+	      Position		      [630, 58, 705, 322]
+	      ZOrder		      -21
+	      RequestExecContextInheritance off
+	      System {
+		Name			"几何关系模型"
+		Location		[16, 52, 1092, 886]
+		Open			off
+		PortBlocksUseCompactNotation off
+		SetDomainSpec		off
+		DomainSpecType		"Deduce"
+		ModelBrowserVisibility	off
+		ModelBrowserWidth	200
+		ScreenColor		"white"
+		PaperOrientation	"landscape"
+		PaperPositionMode	"auto"
+		PaperType		"A4"
+		PaperUnits		"centimeters"
+		TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+		TiledPageScale		1
+		ShowPageBoundaries	off
+		ZoomFactor		"219"
+		Block {
+		  BlockType		  Inport
+		  Name			  "kesai"
+		  SID			  "50"
+		  Position		  [35, 53, 65, 67]
+		  ZOrder		  -1
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "bosai"
+		  SID			  "51"
+		  Position		  [35, 88, 65, 102]
+		  ZOrder		  -2
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "gamma"
+		  SID			  "52"
+		  Position		  [35, 123, 65, 137]
+		  ZOrder		  -3
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "theta"
+		  SID			  "53"
+		  Position		  [35, 158, 65, 172]
+		  ZOrder		  -4
+		  Port			  "4"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "faic"
+		  SID			  "54"
+		  Position		  [35, 193, 65, 207]
+		  ZOrder		  -5
+		  Port			  "5"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn"
+		  SID			  "55"
+		  Position		  [185, 65, 245, 95]
+		  ZOrder		  -6
+		  Expr			  "(cos(u[1])*cos(u[4])*cos(u[2]-u[5])+sin(u[1])*sin(u[4]))/cos(u[6])"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn1"
+		  SID			  "56"
+		  Position		  [185, 135, 245, 165]
+		  ZOrder		  -7
+		  Expr			  "cos(u[4])*(cos(u[3])*sin(u[2]-u[5])+sin(u[1])*sin(u[3])*cos(u[2]-u[5]))-sin(u[4])*cos(u[1])*sin(u[3])"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn2"
+		  SID			  "57"
+		  Position		  [185, 205, 245, 235]
+		  ZOrder		  -8
+		  Expr			  "(cos(u[3])*cos(u[2]-u[5])-sin(u[1])*sin(u[3])*sin(u[2]-u[5]))/cos(u[6])"
+		}
+		Block {
+		  BlockType		  Mux
+		  Name			  "Mux"
+		  SID			  "58"
+		  Ports			  [6, 1]
+		  Position		  [110, 34, 115, 261]
+		  ZOrder		  -9
+		  ShowName		  off
+		  Inputs		  "6"
+		  DisplayOption		  "bar"
+		}
+		Block {
+		  BlockType		  Trigonometry
+		  Name			  "Trigonometric\nFunction"
+		  SID			  "59"
+		  Ports			  [1, 1]
+		  Position		  [305, 65, 335, 95]
+		  ZOrder		  -10
+		  Operator		  "acos"
+		}
+		Block {
+		  BlockType		  Trigonometry
+		  Name			  "Trigonometric\nFunction1"
+		  SID			  "60"
+		  Ports			  [1, 1]
+		  Position		  [305, 135, 335, 165]
+		  ZOrder		  -11
+		  Operator		  "asin"
+		}
+		Block {
+		  BlockType		  Trigonometry
+		  Name			  "Trigonometric\nFunction2"
+		  SID			  "61"
+		  Ports			  [1, 1]
+		  Position		  [310, 205, 340, 235]
+		  ZOrder		  -12
+		  Operator		  "acos"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "alpha"
+		  SID			  "62"
+		  Position		  [395, 73, 425, 87]
+		  ZOrder		  -13
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "beta"
+		  SID			  "63"
+		  Position		  [405, 143, 435, 157]
+		  ZOrder		  -14
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "gammac"
+		  SID			  "64"
+		  Position		  [410, 213, 440, 227]
+		  ZOrder		  -15
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Line {
+		  ZOrder		  1
+		  SrcBlock		  "Trigonometric\nFunction2"
+		  SrcPort		  1
+		  DstBlock		  "gammac"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  2
+		  SrcBlock		  "Fcn2"
+		  SrcPort		  1
+		  DstBlock		  "Trigonometric\nFunction2"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  3
+		  SrcBlock		  "Trigonometric\nFunction"
+		  SrcPort		  1
+		  DstBlock		  "alpha"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  4
+		  SrcBlock		  "Fcn"
+		  SrcPort		  1
+		  DstBlock		  "Trigonometric\nFunction"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  5
+		  SrcBlock		  "Trigonometric\nFunction1"
+		  SrcPort		  1
+		  Points		  [35, 0]
+		  Branch {
+		    ZOrder		    6
+		    Points		    [0, 115; -300, 0; 0, -30]
+		    DstBlock		    "Mux"
+		    DstPort		    6
+		  }
+		  Branch {
+		    ZOrder		    7
+		    DstBlock		    "beta"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  8
+		  SrcBlock		  "Fcn1"
+		  SrcPort		  1
+		  DstBlock		  "Trigonometric\nFunction1"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  9
+		  SrcBlock		  "Mux"
+		  SrcPort		  1
+		  Points		  [30, 0]
+		  Branch {
+		    ZOrder		    10
+		    Points		    [0, 70]
+		    DstBlock		    "Fcn2"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    11
+		    Points		    [0, -70]
+		    DstBlock		    "Fcn"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    12
+		    DstBlock		    "Fcn1"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  13
+		  SrcBlock		  "faic"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  5
+		}
+		Line {
+		  ZOrder		  14
+		  SrcBlock		  "theta"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  4
+		}
+		Line {
+		  ZOrder		  15
+		  SrcBlock		  "gamma"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  3
+		}
+		Line {
+		  ZOrder		  16
+		  SrcBlock		  "bosai"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  2
+		}
+		Line {
+		  ZOrder		  17
+		  SrcBlock		  "kesai"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  1
+		}
+	      }
+	    }
+	    Block {
+	      BlockType		      SubSystem
+	      Name		      "力和力矩模型"
+	      SID		      "65"
+	      Ports		      [10, 6]
+	      Position		      [150, 58, 235, 372]
+	      ZOrder		      -22
+	      RequestExecContextInheritance off
+	      Object {
+		$PropName		"MaskObject"
+		$ObjectID		26
+		$ClassName		"Simulink.Mask"
+		Array {
+		  Type			  "Simulink.MaskParameter"
+		  Dimension		  17
+		  Object {
+		    $ObjectID		    27
+		    Type		    "edit"
+		    Name		    "Cya"
+		    Prompt		    "升力系数（Cya）"
+		    Value		    "0.6"
+		  }
+		  Object {
+		    $ObjectID		    28
+		    Type		    "edit"
+		    Name		    "Cydeltaz"
+		    Prompt		    "升力系数（Cydz）"
+		    Value		    "0.045"
+		  }
+		  Object {
+		    $ObjectID		    29
+		    Type		    "edit"
+		    Name		    "Cx0"
+		    Prompt		    "阻力系数（Cx0）"
+		    Value		    "0.25023"
+		  }
+		  Object {
+		    $ObjectID		    30
+		    Type		    "edit"
+		    Name		    "Czb"
+		    Prompt		    "侧向力系数（Czb）"
+		    Value		    "-0.1358"
+		  }
+		  Object {
+		    $ObjectID		    31
+		    Type		    "edit"
+		    Name		    "Czdeltay"
+		    Prompt		    "侧向力系数（Czdy）"
+		    Value		    "-0.0257"
+		  }
+		  Object {
+		    $ObjectID		    32
+		    Type		    "edit"
+		    Name		    "mza"
+		    Prompt		    "俯仰力矩系数（mza）"
+		    Value		    "-0.18"
+		  }
+		  Object {
+		    $ObjectID		    33
+		    Type		    "edit"
+		    Name		    "mzwz"
+		    Prompt		    "俯仰力矩系数（mzwz）"
+		    Value		    "-128"
+		  }
+		  Object {
+		    $ObjectID		    34
+		    Type		    "edit"
+		    Name		    "mzdeltaz"
+		    Prompt		    "俯仰力矩系数（mzdz）"
+		    Value		    "-0.28"
+		  }
+		  Object {
+		    $ObjectID		    35
+		    Type		    "edit"
+		    Name		    "mybeta"
+		    Prompt		    "偏航力矩系数（myb）"
+		    Value		    "-0.365"
+		  }
+		  Object {
+		    $ObjectID		    36
+		    Type		    "edit"
+		    Name		    "mywy"
+		    Prompt		    "偏航力矩系数（mywy）"
+		    Value		    "-204.15"
+		  }
+		  Object {
+		    $ObjectID		    37
+		    Type		    "edit"
+		    Name		    "mydeltay"
+		    Prompt		    "偏航力矩系数（mydy）"
+		    Value		    "-0.14"
+		  }
+		  Object {
+		    $ObjectID		    38
+		    Type		    "edit"
+		    Name		    "mxdeltax"
+		    Prompt		    "滚转力矩系数（mxdx）"
+		    Value		    "-0.0303"
+		  }
+		  Object {
+		    $ObjectID		    39
+		    Type		    "edit"
+		    Name		    "mxwx"
+		    Prompt		    "滚转力矩系数（mxwx）"
+		    Value		    "-15.42"
+		  }
+		  Object {
+		    $ObjectID		    40
+		    Type		    "edit"
+		    Name		    "s"
+		    Prompt		    "导弹参考面积（s）"
+		    Value		    "0.2552"
+		  }
+		  Object {
+		    $ObjectID		    41
+		    Type		    "edit"
+		    Name		    "L"
+		    Prompt		    "气动弦长（L）"
+		    Value		    "0.57"
+		  }
+		  Object {
+		    $ObjectID		    42
+		    Type		    "edit"
+		    Name		    "q"
+		    Prompt		    "弹头动压（q）"
+		    Value		    "97568"
+		  }
+		  Object {
+		    $ObjectID		    43
+		    Type		    "edit"
+		    Name		    "v"
+		    Prompt		    "导弹速度v"
+		    Value		    "400"
+		  }
+		  PropName		  "Parameters"
+		}
+	      }
+	      System {
+		Name			"力和力矩模型"
+		Location		[16, 52, 1092, 886]
+		Open			off
+		PortBlocksUseCompactNotation off
+		SetDomainSpec		off
+		DomainSpecType		"Deduce"
+		ModelBrowserVisibility	off
+		ModelBrowserWidth	200
+		ScreenColor		"white"
+		PaperOrientation	"landscape"
+		PaperPositionMode	"auto"
+		PaperType		"A4"
+		PaperUnits		"centimeters"
+		TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+		TiledPageScale		1
+		ShowPageBoundaries	off
+		ZoomFactor		"174"
+		Block {
+		  BlockType		  Inport
+		  Name			  "dalpha"
+		  SID			  "66"
+		  Position		  [65, 23, 95, 37]
+		  ZOrder		  -1
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "dbeta"
+		  SID			  "67"
+		  Position		  [65, 58, 95, 72]
+		  ZOrder		  -2
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "alpha"
+		  SID			  "68"
+		  Position		  [65, 93, 95, 107]
+		  ZOrder		  -3
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "beta"
+		  SID			  "69"
+		  Position		  [65, 128, 95, 142]
+		  ZOrder		  -4
+		  Port			  "4"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "deltax"
+		  SID			  "70"
+		  Position		  [65, 163, 95, 177]
+		  ZOrder		  -5
+		  Port			  "5"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "deltay"
+		  SID			  "71"
+		  Position		  [65, 198, 95, 212]
+		  ZOrder		  -6
+		  Port			  "6"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "deltaz"
+		  SID			  "72"
+		  Position		  [65, 233, 95, 247]
+		  ZOrder		  -7
+		  Port			  "7"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "wx"
+		  SID			  "73"
+		  Position		  [60, 268, 90, 282]
+		  ZOrder		  -8
+		  Port			  "8"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "wy"
+		  SID			  "74"
+		  Position		  [65, 303, 95, 317]
+		  ZOrder		  -9
+		  Port			  "9"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "wz"
+		  SID			  "75"
+		  Position		  [65, 338, 95, 352]
+		  ZOrder		  -10
+		  Port			  "10"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Mux
+		  Name			  "Mux"
+		  SID			  "76"
+		  Ports			  [10, 1]
+		  Position		  [140, 16, 145, 359]
+		  ZOrder		  -11
+		  ShowName		  off
+		  Inputs		  "10"
+		  DisplayOption		  "bar"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "fx"
+		  SID			  "77"
+		  Position		  [220, 320, 280, 350]
+		  ZOrder		  -12
+		  Expr			  "Cx0*q*s"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "fy"
+		  SID			  "78"
+		  Position		  [220, 210, 280, 240]
+		  ZOrder		  -13
+		  Expr			  "(57.3*Cya*u[3]+57.3*Cydeltaz*u[7])*q*s"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "fz"
+		  SID			  "79"
+		  Position		  [220, 265, 280, 295]
+		  ZOrder		  -14
+		  Expr			  "(57.3*Czb*u[4]+57.3*Czdeltay*u[6])*q*s"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "mx"
+		  SID			  "80"
+		  Position		  [220, 30, 280, 60]
+		  ZOrder		  -15
+		  Expr			  "(57.3*mxdeltax*u[5]+mxwx*L*u[8]/v)*q*s*L"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "my"
+		  SID			  "81"
+		  Position		  [220, 90, 280, 120]
+		  ZOrder		  -16
+		  Expr			  "(57.3*mybeta*u[4]+mywy*L*u[9]/v+57.3*mydeltay*u[6])*q*s*L"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "mz"
+		  SID			  "82"
+		  Position		  [220, 150, 280, 180]
+		  ZOrder		  -17
+		  Expr			  "(57.3*mza*u[3]+mzwz*L*u[10]/v+57.3*mzdeltaz*u[7])*q*s*L"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "Mx"
+		  SID			  "83"
+		  Position		  [365, 38, 395, 52]
+		  ZOrder		  -18
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "My"
+		  SID			  "84"
+		  Position		  [365, 98, 395, 112]
+		  ZOrder		  -19
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "Mz"
+		  SID			  "85"
+		  Position		  [365, 158, 395, 172]
+		  ZOrder		  -20
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "Fy"
+		  SID			  "86"
+		  Position		  [365, 218, 395, 232]
+		  ZOrder		  -21
+		  Port			  "4"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "Fz"
+		  SID			  "87"
+		  Position		  [365, 273, 395, 287]
+		  ZOrder		  -22
+		  Port			  "5"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "Fx"
+		  SID			  "88"
+		  Position		  [365, 328, 395, 342]
+		  ZOrder		  -23
+		  Port			  "6"
+		  IconDisplay		  "Port number"
+		}
+		Line {
+		  ZOrder		  1
+		  SrcBlock		  "dbeta"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  2
+		}
+		Line {
+		  ZOrder		  2
+		  SrcBlock		  "alpha"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  3
+		}
+		Line {
+		  ZOrder		  3
+		  SrcBlock		  "fx"
+		  SrcPort		  1
+		  DstBlock		  "Fx"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  4
+		  SrcBlock		  "fz"
+		  SrcPort		  1
+		  DstBlock		  "Fz"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  5
+		  SrcBlock		  "fy"
+		  SrcPort		  1
+		  DstBlock		  "Fy"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  6
+		  SrcBlock		  "mz"
+		  SrcPort		  1
+		  DstBlock		  "Mz"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  7
+		  SrcBlock		  "my"
+		  SrcPort		  1
+		  DstBlock		  "My"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  8
+		  SrcBlock		  "mx"
+		  SrcPort		  1
+		  DstBlock		  "Mx"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  9
+		  SrcBlock		  "Mux"
+		  SrcPort		  1
+		  Points		  [30, 0]
+		  Branch {
+		    ZOrder		    10
+		    Points		    [0, 35]
+		    Branch {
+		    ZOrder		    11
+		    Points		    [0, 55]
+		    Branch {
+		    ZOrder		    12
+		    DstBlock		    "fz"
+		    DstPort		    1
+		    }
+		    Branch {
+		    ZOrder		    13
+		    Points		    [0, 55]
+		    DstBlock		    "fx"
+		    DstPort		    1
+		    }
+		    }
+		    Branch {
+		    ZOrder		    14
+		    DstBlock		    "fy"
+		    DstPort		    1
+		    }
+		  }
+		  Branch {
+		    ZOrder		    15
+		    Points		    [0, -25]
+		    Branch {
+		    ZOrder		    16
+		    DstBlock		    "mz"
+		    DstPort		    1
+		    }
+		    Branch {
+		    ZOrder		    17
+		    Points		    [0, -60]
+		    Branch {
+		    ZOrder		    18
+		    DstBlock		    "my"
+		    DstPort		    1
+		    }
+		    Branch {
+		    ZOrder		    19
+		    Points		    [0, -60]
+		    DstBlock		    "mx"
+		    DstPort		    1
+		    }
+		    }
+		  }
+		}
+		Line {
+		  ZOrder		  20
+		  SrcBlock		  "wz"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  10
+		}
+		Line {
+		  ZOrder		  21
+		  SrcBlock		  "wy"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  9
+		}
+		Line {
+		  ZOrder		  22
+		  SrcBlock		  "wx"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  8
+		}
+		Line {
+		  ZOrder		  23
+		  SrcBlock		  "deltaz"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  7
+		}
+		Line {
+		  ZOrder		  24
+		  SrcBlock		  "deltay"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  6
+		}
+		Line {
+		  ZOrder		  25
+		  SrcBlock		  "deltax"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  5
+		}
+		Line {
+		  ZOrder		  26
+		  SrcBlock		  "beta"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  4
+		}
+		Line {
+		  ZOrder		  27
+		  SrcBlock		  "dalpha"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  1
+		}
+	      }
+	    }
+	    Block {
+	      BlockType		      SubSystem
+	      Name		      "姿态动力学模型"
+	      SID		      "106"
+	      Ports		      [3, 3]
+	      Position		      [300, 66, 385, 214]
+	      ZOrder		      -24
+	      RequestExecContextInheritance off
+	      Object {
+		$PropName		"MaskObject"
+		$ObjectID		44
+		$ClassName		"Simulink.Mask"
+		Array {
+		  Type			  "Simulink.MaskParameter"
+		  Dimension		  3
+		  Object {
+		    $ObjectID		    45
+		    Type		    "edit"
+		    Name		    "Jx"
+		    Prompt		    "转动惯量 Jx"
+		    Value		    "56.7"
+		  }
+		  Object {
+		    $ObjectID		    46
+		    Type		    "edit"
+		    Name		    "Jy"
+		    Prompt		    "转动惯量 Jy"
+		    Value		    "3996"
+		  }
+		  Object {
+		    $ObjectID		    47
+		    Type		    "edit"
+		    Name		    "Jz"
+		    Prompt		    "转动惯量 Jz"
+		    Value		    "3983"
+		  }
+		  PropName		  "Parameters"
+		}
+	      }
+	      System {
+		Name			"姿态动力学模型"
+		Location		[16, 52, 1092, 886]
+		Open			off
+		PortBlocksUseCompactNotation off
+		SetDomainSpec		off
+		DomainSpecType		"Deduce"
+		ModelBrowserVisibility	off
+		ModelBrowserWidth	200
+		ScreenColor		"white"
+		PaperOrientation	"landscape"
+		PaperPositionMode	"auto"
+		PaperType		"A4"
+		PaperUnits		"centimeters"
+		TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+		TiledPageScale		1
+		ShowPageBoundaries	off
+		ZoomFactor		"218"
+		Block {
+		  BlockType		  Inport
+		  Name			  "Mx"
+		  SID			  "107"
+		  Position		  [70, 38, 100, 52]
+		  ZOrder		  -1
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "My"
+		  SID			  "108"
+		  Position		  [70, 78, 100, 92]
+		  ZOrder		  -2
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "Mz"
+		  SID			  "109"
+		  Position		  [70, 118, 100, 132]
+		  ZOrder		  -3
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn"
+		  SID			  "110"
+		  Position		  [205, 65, 265, 95]
+		  ZOrder		  -4
+		  Expr			  "(u(1)-(Jz-Jy)*u(5)*u(6))/Jx"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn1"
+		  SID			  "111"
+		  Position		  [200, 130, 260, 160]
+		  ZOrder		  -5
+		  Expr			  "(u(2)-(Jx-Jz)*u(6)*u(4))/Jy"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn2"
+		  SID			  "112"
+		  Position		  [205, 190, 265, 220]
+		  ZOrder		  -6
+		  Expr			  "(u(3)-(Jy-Jx)*u(4)*u(5))/Jz"
+		}
+		Block {
+		  BlockType		  Integrator
+		  Name			  "Integrator"
+		  SID			  "113"
+		  Ports			  [1, 1]
+		  Position		  [315, 65, 345, 95]
+		  ZOrder		  -7
+		}
+		Block {
+		  BlockType		  Integrator
+		  Name			  "Integrator1"
+		  SID			  "114"
+		  Ports			  [1, 1]
+		  Position		  [315, 130, 345, 160]
+		  ZOrder		  -8
+		}
+		Block {
+		  BlockType		  Integrator
+		  Name			  "Integrator2"
+		  SID			  "115"
+		  Ports			  [1, 1]
+		  Position		  [315, 190, 345, 220]
+		  ZOrder		  -9
+		}
+		Block {
+		  BlockType		  Mux
+		  Name			  "Mux"
+		  SID			  "116"
+		  Ports			  [6, 1]
+		  Position		  [140, 29, 145, 261]
+		  ZOrder		  -10
+		  ShowName		  off
+		  Inputs		  "6"
+		  DisplayOption		  "bar"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "wx"
+		  SID			  "117"
+		  Position		  [410, 73, 440, 87]
+		  ZOrder		  -11
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "wy"
+		  SID			  "118"
+		  Position		  [415, 138, 445, 152]
+		  ZOrder		  -12
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "wz"
+		  SID			  "119"
+		  Position		  [415, 198, 445, 212]
+		  ZOrder		  -13
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Line {
+		  ZOrder		  1
+		  SrcBlock		  "Integrator2"
+		  SrcPort		  1
+		  Points		  [15, 0]
+		  Branch {
+		    ZOrder		    2
+		    Points		    [0, 65; -255, 0; 0, -25]
+		    DstBlock		    "Mux"
+		    DstPort		    6
+		  }
+		  Branch {
+		    ZOrder		    3
+		    DstBlock		    "wz"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  4
+		  SrcBlock		  "Integrator1"
+		  SrcPort		  1
+		  Points		  [25, 0]
+		  Branch {
+		    ZOrder		    5
+		    Points		    [0, 135; -295, 0; 0, -75]
+		    DstBlock		    "Mux"
+		    DstPort		    5
+		  }
+		  Branch {
+		    ZOrder		    6
+		    DstBlock		    "wy"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  7
+		  SrcBlock		  "Integrator"
+		  SrcPort		  1
+		  Points		  [35, 0]
+		  Branch {
+		    ZOrder		    8
+		    Points		    [0, 210; -335, 0; 0, -125]
+		    DstBlock		    "Mux"
+		    DstPort		    4
+		  }
+		  Branch {
+		    ZOrder		    9
+		    DstBlock		    "wx"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  10
+		  SrcBlock		  "Fcn2"
+		  SrcPort		  1
+		  DstBlock		  "Integrator2"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  11
+		  SrcBlock		  "Fcn"
+		  SrcPort		  1
+		  DstBlock		  "Integrator"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  12
+		  SrcBlock		  "Fcn1"
+		  SrcPort		  1
+		  DstBlock		  "Integrator1"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  13
+		  SrcBlock		  "Mux"
+		  SrcPort		  1
+		  Points		  [0, 0; 20, 0]
+		  Branch {
+		    ZOrder		    14
+		    Points		    [0, 60]
+		    DstBlock		    "Fcn2"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    15
+		    Points		    [0, -65]
+		    DstBlock		    "Fcn"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    16
+		    DstBlock		    "Fcn1"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  17
+		  SrcBlock		  "Mz"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  3
+		}
+		Line {
+		  ZOrder		  18
+		  SrcBlock		  "My"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  2
+		}
+		Line {
+		  ZOrder		  19
+		  SrcBlock		  "Mx"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  1
+		}
+	      }
+	    }
+	    Block {
+	      BlockType		      SubSystem
+	      Name		      "姿态运动学模型"
+	      SID		      "120"
+	      Ports		      [3, 3]
+	      Position		      [480, 64, 560, 216]
+	      ZOrder		      -25
+	      RequestExecContextInheritance off
+	      System {
+		Name			"姿态运动学模型"
+		Location		[16, 52, 1092, 886]
+		Open			off
+		PortBlocksUseCompactNotation off
+		SetDomainSpec		off
+		DomainSpecType		"Deduce"
+		ModelBrowserVisibility	off
+		ModelBrowserWidth	200
+		ScreenColor		"white"
+		PaperOrientation	"landscape"
+		PaperPositionMode	"auto"
+		PaperType		"A4"
+		PaperUnits		"centimeters"
+		TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+		TiledPageScale		1
+		ShowPageBoundaries	off
+		ZoomFactor		"211"
+		Block {
+		  BlockType		  Inport
+		  Name			  "wx"
+		  SID			  "121"
+		  Position		  [55, 53, 85, 67]
+		  ZOrder		  -1
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "wy"
+		  SID			  "122"
+		  Position		  [55, 98, 85, 112]
+		  ZOrder		  -2
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "wz"
+		  SID			  "123"
+		  Position		  [55, 143, 85, 157]
+		  ZOrder		  -3
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn"
+		  SID			  "124"
+		  Position		  [210, 75, 270, 105]
+		  ZOrder		  -4
+		  Expr			  "u(2)*sin(u(5))+u(3)*cos(u(5))"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn1"
+		  SID			  "125"
+		  Position		  [205, 135, 265, 165]
+		  ZOrder		  -5
+		  Expr			  "(u(2)*cos(u(5))-u(3)*sin(u(5)))/cos(u(4))"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn2"
+		  SID			  "126"
+		  Position		  [210, 210, 270, 240]
+		  ZOrder		  -6
+		  Expr			  "u(1)-tan(u(4))*(u(2)*cos(u(4))-u(3)*sin(u(5)))"
+		}
+		Block {
+		  BlockType		  Integrator
+		  Name			  "Integrator"
+		  SID			  "127"
+		  Ports			  [1, 1]
+		  Position		  [320, 75, 350, 105]
+		  ZOrder		  -7
+		}
+		Block {
+		  BlockType		  Integrator
+		  Name			  "Integrator1"
+		  SID			  "128"
+		  Ports			  [1, 1]
+		  Position		  [320, 135, 350, 165]
+		  ZOrder		  -8
+		}
+		Block {
+		  BlockType		  Integrator
+		  Name			  "Integrator2"
+		  SID			  "129"
+		  Ports			  [1, 1]
+		  Position		  [320, 210, 350, 240]
+		  ZOrder		  -9
+		}
+		Block {
+		  BlockType		  Mux
+		  Name			  "Mux"
+		  SID			  "130"
+		  Ports			  [5, 1]
+		  Position		  [140, 42, 145, 258]
+		  ZOrder		  -10
+		  ShowName		  off
+		  Inputs		  "5"
+		  DisplayOption		  "bar"
+		}
+		Block {
+		  BlockType		  ToWorkspace
+		  Name			  "To Workspace"
+		  SID			  "131"
+		  Ports			  [1]
+		  Position		  [400, 247, 450, 273]
+		  ZOrder		  -11
+		  VariableName		  "gamma"
+		  MaxDataPoints		  "inf"
+		  SampleTime		  "-1"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "kesai"
+		  SID			  "132"
+		  Position		  [400, 83, 430, 97]
+		  ZOrder		  -12
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "bosai"
+		  SID			  "133"
+		  Position		  [400, 143, 430, 157]
+		  ZOrder		  -13
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "gamma"
+		  SID			  "134"
+		  Position		  [405, 218, 435, 232]
+		  ZOrder		  -14
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Line {
+		  ZOrder		  1
+		  SrcBlock		  "wz"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  3
+		}
+		Line {
+		  ZOrder		  2
+		  SrcBlock		  "wy"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  2
+		}
+		Line {
+		  ZOrder		  3
+		  SrcBlock		  "wx"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  4
+		  SrcBlock		  "Integrator2"
+		  SrcPort		  1
+		  Points		  [10, 0]
+		  Branch {
+		    ZOrder		    5
+		    Points		    [0, 50; -260, 0; 0, -35]
+		    DstBlock		    "Mux"
+		    DstPort		    5
+		  }
+		  Branch {
+		    ZOrder		    6
+		    Points		    [20, 0]
+		    Branch {
+		    ZOrder		    7
+		    DstBlock		    "gamma"
+		    DstPort		    1
+		    }
+		    Branch {
+		    ZOrder		    8
+		    DstBlock		    "To Workspace"
+		    DstPort		    1
+		    }
+		  }
+		}
+		Line {
+		  ZOrder		  9
+		  SrcBlock		  "Fcn2"
+		  SrcPort		  1
+		  DstBlock		  "Integrator2"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  10
+		  SrcBlock		  "Integrator"
+		  SrcPort		  1
+		  Points		  [20, 0]
+		  Branch {
+		    ZOrder		    11
+		    Points		    [0, 195; -290, 0; 0, -90]
+		    DstBlock		    "Mux"
+		    DstPort		    4
+		  }
+		  Branch {
+		    ZOrder		    12
+		    DstBlock		    "kesai"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  13
+		  SrcBlock		  "Fcn"
+		  SrcPort		  1
+		  DstBlock		  "Integrator"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  14
+		  SrcBlock		  "Integrator1"
+		  SrcPort		  1
+		  DstBlock		  "bosai"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  15
+		  SrcBlock		  "Fcn1"
+		  SrcPort		  1
+		  DstBlock		  "Integrator1"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  16
+		  SrcBlock		  "Mux"
+		  SrcPort		  1
+		  Points		  [20, 0]
+		  Branch {
+		    ZOrder		    17
+		    Points		    [0, 75]
+		    DstBlock		    "Fcn2"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    18
+		    Points		    [0, -60]
+		    DstBlock		    "Fcn"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    19
+		    DstBlock		    "Fcn1"
+		    DstPort		    1
+		  }
+		}
+	      }
+	    }
+	    Block {
+	      BlockType		      SubSystem
+	      Name		      "质心运动学模型"
+	      SID		      "89"
+	      Ports		      [3, 6]
+	      Position		      [465, 263, 525, 397]
+	      ZOrder		      -23
+	      RequestExecContextInheritance off
+	      Object {
+		$PropName		"MaskObject"
+		$ObjectID		48
+		$ClassName		"Simulink.Mask"
+		Array {
+		  Type			  "Simulink.MaskParameter"
+		  Dimension		  3
+		  Object {
+		    $ObjectID		    49
+		    Type		    "edit"
+		    Name		    "x0"
+		    Prompt		    "x0"
+		    Value		    "0"
+		  }
+		  Object {
+		    $ObjectID		    50
+		    Type		    "edit"
+		    Name		    "y0"
+		    Prompt		    "y0"
+		    Value		    "1000"
+		  }
+		  Object {
+		    $ObjectID		    51
+		    Type		    "edit"
+		    Name		    "z0"
+		    Prompt		    "z0"
+		    Value		    "0"
+		  }
+		  PropName		  "Parameters"
+		}
+	      }
+	      System {
+		Name			"质心运动学模型"
+		Location		[-7, -7, 1543, 831]
+		Open			off
+		PortBlocksUseCompactNotation off
+		SetDomainSpec		off
+		DomainSpecType		"Deduce"
+		ModelBrowserVisibility	off
+		ModelBrowserWidth	200
+		ScreenColor		"white"
+		PaperOrientation	"landscape"
+		PaperPositionMode	"auto"
+		PaperType		"A4"
+		PaperUnits		"centimeters"
+		TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+		TiledPageScale		1
+		ShowPageBoundaries	off
+		ZoomFactor		"220"
+		Block {
+		  BlockType		  Inport
+		  Name			  "v"
+		  SID			  "90"
+		  Position		  [25, 103, 55, 117]
+		  ZOrder		  -1
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "theta"
+		  SID			  "91"
+		  Position		  [25, 153, 55, 167]
+		  ZOrder		  -2
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "faic"
+		  SID			  "92"
+		  Position		  [25, 203, 55, 217]
+		  ZOrder		  -3
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn"
+		  SID			  "93"
+		  Position		  [150, 95, 210, 125]
+		  ZOrder		  -4
+		  Expr			  "u(1)*cos(u(2))*cos(u(3))"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn1"
+		  SID			  "94"
+		  Position		  [150, 145, 210, 175]
+		  ZOrder		  -5
+		  Expr			  "u(1)*sin(u(2))"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn2"
+		  SID			  "95"
+		  Position		  [150, 195, 210, 225]
+		  ZOrder		  -6
+		  Expr			  "-u(1)*cos(u(2))*sin(u(3))"
+		}
+		Block {
+		  BlockType		  Integrator
+		  Name			  "Integrator"
+		  SID			  "96"
+		  Ports			  [1, 1]
+		  Position		  [330, 95, 360, 125]
+		  ZOrder		  -7
+		  InitialCondition	  "x0"
+		}
+		Block {
+		  BlockType		  Integrator
+		  Name			  "Integrator1"
+		  SID			  "97"
+		  Ports			  [1, 1]
+		  Position		  [330, 145, 360, 175]
+		  ZOrder		  -8
+		  InitialCondition	  "y0"
+		}
+		Block {
+		  BlockType		  Integrator
+		  Name			  "Integrator2"
+		  SID			  "98"
+		  Ports			  [1, 1]
+		  Position		  [330, 195, 360, 225]
+		  ZOrder		  -9
+		  InitialCondition	  "z0"
+		}
+		Block {
+		  BlockType		  Mux
+		  Name			  "Mux"
+		  SID			  "99"
+		  Ports			  [3, 1]
+		  Position		  [85, 86, 90, 234]
+		  ZOrder		  -10
+		  ShowName		  off
+		  Inputs		  "3"
+		  DisplayOption		  "bar"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "x"
+		  SID			  "100"
+		  Position		  [390, 103, 420, 117]
+		  ZOrder		  -11
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "y"
+		  SID			  "101"
+		  Position		  [395, 153, 425, 167]
+		  ZOrder		  -12
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "z"
+		  SID			  "102"
+		  Position		  [400, 203, 430, 217]
+		  ZOrder		  -13
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "dx"
+		  SID			  "103"
+		  Position		  [265, 63, 295, 77]
+		  ZOrder		  -14
+		  Port			  "4"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "dy"
+		  SID			  "104"
+		  Position		  [270, 123, 300, 137]
+		  ZOrder		  -15
+		  Port			  "5"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "dz"
+		  SID			  "105"
+		  Position		  [275, 173, 305, 187]
+		  ZOrder		  -16
+		  Port			  "6"
+		  IconDisplay		  "Port number"
+		}
+		Line {
+		  ZOrder		  1
+		  SrcBlock		  "Integrator2"
+		  SrcPort		  1
+		  DstBlock		  "z"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  2
+		  SrcBlock		  "Integrator1"
+		  SrcPort		  1
+		  DstBlock		  "y"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  3
+		  SrcBlock		  "Integrator"
+		  SrcPort		  1
+		  DstBlock		  "x"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  4
+		  SrcBlock		  "Fcn2"
+		  SrcPort		  1
+		  Points		  [15, 0]
+		  Branch {
+		    ZOrder		    5
+		    Points		    [0, -30]
+		    DstBlock		    "dz"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    6
+		    DstBlock		    "Integrator2"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  7
+		  SrcBlock		  "Fcn1"
+		  SrcPort		  1
+		  Points		  [15, 0]
+		  Branch {
+		    ZOrder		    8
+		    Points		    [0, -30]
+		    DstBlock		    "dy"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    9
+		    DstBlock		    "Integrator1"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  10
+		  SrcBlock		  "Fcn"
+		  SrcPort		  1
+		  Points		  [15, 0]
+		  Branch {
+		    ZOrder		    11
+		    Points		    [0, -40]
+		    DstBlock		    "dx"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    12
+		    DstBlock		    "Integrator"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  13
+		  SrcBlock		  "Mux"
+		  SrcPort		  1
+		  Points		  [20, 0]
+		  Branch {
+		    ZOrder		    14
+		    Points		    [0, 50]
+		    DstBlock		    "Fcn2"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    15
+		    Points		    [0, -50]
+		    DstBlock		    "Fcn"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    16
+		    DstBlock		    "Fcn1"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  17
+		  SrcBlock		  "faic"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  3
+		}
+		Line {
+		  ZOrder		  18
+		  SrcBlock		  "theta"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  2
+		}
+		Line {
+		  ZOrder		  19
+		  SrcBlock		  "v"
+		  SrcPort		  1
+		  DstBlock		  "Mux"
+		  DstPort		  1
+		}
+	      }
+	    }
+	    Block {
+	      BlockType		      SubSystem
+	      Name		      "运动模型"
+	      SID		      "24"
+	      Ports		      [6, 5]
+	      Position		      [290, 270, 355, 440]
+	      ZOrder		      -20
+	      RequestExecContextInheritance off
+	      Object {
+		$PropName		"MaskObject"
+		$ObjectID		52
+		$ClassName		"Simulink.Mask"
+		Array {
+		  Type			  "Simulink.MaskParameter"
+		  Dimension		  2
+		  Object {
+		    $ObjectID		    53
+		    Type		    "edit"
+		    Name		    "m"
+		    Prompt		    "导弹质量"
+		    Value		    "1030"
+		  }
+		  Object {
+		    $ObjectID		    54
+		    Type		    "edit"
+		    Name		    "P"
+		    Prompt		    "推力"
+		    Value		    "6350"
+		  }
+		  PropName		  "Parameters"
+		}
+	      }
+	      System {
+		Name			"运动模型"
+		Location		[16, 52, 1092, 886]
+		Open			off
+		PortBlocksUseCompactNotation off
+		SetDomainSpec		off
+		DomainSpecType		"Deduce"
+		ModelBrowserVisibility	off
+		ModelBrowserWidth	200
+		ScreenColor		"white"
+		PaperOrientation	"landscape"
+		PaperPositionMode	"auto"
+		PaperType		"A4"
+		PaperUnits		"centimeters"
+		TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+		TiledPageScale		1
+		ShowPageBoundaries	off
+		ZoomFactor		"125"
+		Block {
+		  BlockType		  Inport
+		  Name			  "Fy"
+		  SID			  "25"
+		  Position		  [130, 128, 160, 142]
+		  ZOrder		  -1
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "Fz"
+		  SID			  "26"
+		  Position		  [135, 168, 165, 182]
+		  ZOrder		  -2
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "Fx"
+		  SID			  "27"
+		  Position		  [135, 208, 165, 222]
+		  ZOrder		  -3
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "alpha"
+		  SID			  "28"
+		  Position		  [135, 248, 165, 262]
+		  ZOrder		  -4
+		  Port			  "4"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "beta"
+		  SID			  "29"
+		  Position		  [140, 288, 170, 302]
+		  ZOrder		  -5
+		  Port			  "5"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "gammac"
+		  SID			  "30"
+		  Position		  [140, 328, 170, 342]
+		  ZOrder		  -6
+		  Port			  "6"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn"
+		  SID			  "31"
+		  Position		  [660, 200, 720, 230]
+		  ZOrder		  -7
+		  Expr			  "u[1]*u[2]/g+cos(u[3])"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn2"
+		  SID			  "32"
+		  Position		  [665, 320, 725, 350]
+		  ZOrder		  -8
+		  Expr			  "-u[1]*cos(u[2])*u[3]/g"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn3"
+		  SID			  "33"
+		  Position		  [290, 155, 350, 185]
+		  ZOrder		  -9
+		  Expr			  "(u[2]*cos(u[6])*cos(u[7])-u[5]-u[1]*g*sin(u[9]))/u[1]"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn4"
+		  SID			  "34"
+		  Position		  [290, 245, 350, 275]
+		  ZOrder		  -10
+		  Expr			  "((u[2]*sin(u[6])+u[3])*cos(u[8])-(-u[2]*cos(u[6])*sin(u[7])+u[4])*sin(u[8])-u[1]*g*cos(u[9]))/(u[1]*u[10"
+		  "])"
+		}
+		Block {
+		  BlockType		  Fcn
+		  Name			  "Fcn5"
+		  SID			  "35"
+		  Position		  [290, 335, 350, 365]
+		  ZOrder		  -11
+		  Expr			  "-((u[2]*sin(u[6])+u[3])*sin(u[8])+(-u[2]*cos(u[6])*sin(u[7])+u[4])*cos(8))/(u[1]*u[10]*cos(u[9]))"
+		}
+		Block {
+		  BlockType		  Integrator
+		  Name			  "Integrator"
+		  SID			  "36"
+		  Ports			  [1, 1]
+		  Position		  [385, 155, 415, 185]
+		  ZOrder		  -12
+		  InitialCondition	  "400"
+		}
+		Block {
+		  BlockType		  Integrator
+		  Name			  "Integrator1"
+		  SID			  "37"
+		  Ports			  [1, 1]
+		  Position		  [390, 245, 420, 275]
+		  ZOrder		  -13
+		}
+		Block {
+		  BlockType		  Integrator
+		  Name			  "Integrator2"
+		  SID			  "38"
+		  Ports			  [1, 1]
+		  Position		  [390, 335, 420, 365]
+		  ZOrder		  -14
+		}
+		Block {
+		  BlockType		  Mux
+		  Name			  "Mux"
+		  SID			  "39"
+		  Ports			  [3, 1]
+		  Position		  [635, 181, 640, 249]
+		  ZOrder		  -15
+		  ShowName		  off
+		  Inputs		  "3"
+		  DisplayOption		  "bar"
+		}
+		Block {
+		  BlockType		  Mux
+		  Name			  "Mux1"
+		  SID			  "40"
+		  Ports			  [10, 1]
+		  Position		  [225, 22, 230, 448]
+		  ZOrder		  -16
+		  ShowName		  off
+		  Inputs		  "10"
+		  DisplayOption		  "bar"
+		}
+		Block {
+		  BlockType		  Mux
+		  Name			  "Mux2"
+		  SID			  "41"
+		  Ports			  [3, 1]
+		  Position		  [640, 301, 645, 369]
+		  ZOrder		  -17
+		  ShowName		  off
+		  Inputs		  "3"
+		  DisplayOption		  "bar"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "P"
+		  SID			  "42"
+		  Position		  [135, 80, 165, 110]
+		  ZOrder		  -18
+		  Value			  "P"
+		}
+		Block {
+		  BlockType		  Constant
+		  Name			  "m"
+		  SID			  "43"
+		  Position		  [130, 40, 160, 70]
+		  ZOrder		  -19
+		  Value			  "m"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "v"
+		  SID			  "44"
+		  Position		  [560, 163, 590, 177]
+		  ZOrder		  -20
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "theta"
+		  SID			  "45"
+		  Position		  [565, 253, 595, 267]
+		  ZOrder		  -21
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "faic"
+		  SID			  "46"
+		  Position		  [440, 343, 470, 357]
+		  ZOrder		  -22
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "ny"
+		  SID			  "47"
+		  Position		  [750, 208, 780, 222]
+		  ZOrder		  -23
+		  Port			  "4"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "nz"
+		  SID			  "48"
+		  Position		  [750, 328, 780, 342]
+		  ZOrder		  -24
+		  Port			  "5"
+		  IconDisplay		  "Port number"
+		}
+		Line {
+		  ZOrder		  1
+		  SrcBlock		  "Fcn2"
+		  SrcPort		  1
+		  DstBlock		  "nz"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  2
+		  SrcBlock		  "Mux2"
+		  SrcPort		  1
+		  DstBlock		  "Fcn2"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  3
+		  SrcBlock		  "Fcn"
+		  SrcPort		  1
+		  DstBlock		  "ny"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  4
+		  SrcBlock		  "Mux"
+		  SrcPort		  1
+		  DstBlock		  "Fcn"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  5
+		  SrcBlock		  "m"
+		  SrcPort		  1
+		  DstBlock		  "Mux1"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  6
+		  SrcBlock		  "Integrator1"
+		  SrcPort		  1
+		  Points		  [105, 0; 0, 0]
+		  Branch {
+		    ZOrder		    7
+		    Points		    [0, 75]
+		    Branch {
+		    ZOrder		    8
+		    DstBlock		    "Mux2"
+		    DstPort		    2
+		    }
+		    Branch {
+		    ZOrder		    9
+		    Points		    [0, 130; -330, 0; 0, -90]
+		    DstBlock		    "Mux1"
+		    DstPort		    9
+		    }
+		  }
+		  Branch {
+		    ZOrder		    10
+		    Points		    [0, -25]
+		    DstBlock		    "Mux"
+		    DstPort		    3
+		  }
+		  Branch {
+		    ZOrder		    11
+		    DstBlock		    "theta"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  12
+		  SrcBlock		  "Fcn4"
+		  SrcPort		  1
+		  Points		  [0, 0; 5, 0]
+		  Branch {
+		    ZOrder		    13
+		    Points		    [0, -65]
+		    DstBlock		    "Mux"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    14
+		    DstBlock		    "Integrator1"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  15
+		  SrcBlock		  "Mux1"
+		  SrcPort		  1
+		  Points		  [0, 25; 20, 0]
+		  Branch {
+		    ZOrder		    16
+		    DstBlock		    "Fcn4"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    17
+		    Points		    [0, -90]
+		    DstBlock		    "Fcn3"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    18
+		    Points		    [0, 90]
+		    DstBlock		    "Fcn5"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  19
+		  SrcBlock		  "Fcn5"
+		  SrcPort		  1
+		  Points		  [0, 0; 10, 0]
+		  Branch {
+		    ZOrder		    20
+		    Points		    [0, -35]
+		    DstBlock		    "Mux2"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    21
+		    DstBlock		    "Integrator2"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  22
+		  SrcBlock		  "Fcn3"
+		  SrcPort		  1
+		  DstBlock		  "Integrator"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  23
+		  SrcBlock		  "Integrator"
+		  SrcPort		  1
+		  Points		  [0, 0; 55, 0]
+		  Branch {
+		    ZOrder		    24
+		    Points		    [0, 45]
+		    Branch {
+		    ZOrder		    25
+		    Points		    [0, 140]
+		    Branch {
+		    ZOrder		    26
+		    DstBlock		    "Mux2"
+		    DstPort		    3
+		    }
+		    Branch {
+		    ZOrder		    27
+		    Points		    [0, 95; -265, 0]
+		    DstBlock		    "Mux1"
+		    DstPort		    10
+		    }
+		    }
+		    Branch {
+		    ZOrder		    28
+		    DstBlock		    "Mux"
+		    DstPort		    2
+		    }
+		  }
+		  Branch {
+		    ZOrder		    29
+		    DstBlock		    "v"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  30
+		  SrcBlock		  "P"
+		  SrcPort		  1
+		  DstBlock		  "Mux1"
+		  DstPort		  2
+		}
+		Line {
+		  ZOrder		  31
+		  SrcBlock		  "Fy"
+		  SrcPort		  1
+		  DstBlock		  "Mux1"
+		  DstPort		  3
+		}
+		Line {
+		  ZOrder		  32
+		  SrcBlock		  "Fz"
+		  SrcPort		  1
+		  DstBlock		  "Mux1"
+		  DstPort		  4
+		}
+		Line {
+		  ZOrder		  33
+		  SrcBlock		  "Fx"
+		  SrcPort		  1
+		  DstBlock		  "Mux1"
+		  DstPort		  5
+		}
+		Line {
+		  ZOrder		  34
+		  SrcBlock		  "alpha"
+		  SrcPort		  1
+		  DstBlock		  "Mux1"
+		  DstPort		  6
+		}
+		Line {
+		  ZOrder		  35
+		  SrcBlock		  "beta"
+		  SrcPort		  1
+		  DstBlock		  "Mux1"
+		  DstPort		  7
+		}
+		Line {
+		  ZOrder		  36
+		  SrcBlock		  "Integrator2"
+		  SrcPort		  1
+		  DstBlock		  "faic"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  37
+		  SrcBlock		  "gammac"
+		  SrcPort		  1
+		  DstBlock		  "Mux1"
+		  DstPort		  8
+		}
+	      }
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "w_xyz"
+	      SID		      "135"
+	      Position		      [545, 38, 575, 52]
+	      ZOrder		      -26
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "m_xyz&v"
+	      SID		      "136"
+	      Position		      [620, 323, 650, 337]
+	      ZOrder		      -27
+	      Port		      "2"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "theta&faic"
+	      SID		      "137"
+	      Position		      [435, 343, 465, 357]
+	      ZOrder		      -28
+	      Port		      "3"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "n_yz"
+	      SID		      "138"
+	      Position		      [465, 418, 495, 432]
+	      ZOrder		      -29
+	      Port		      "4"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "gamma&alpha"
+	      SID		      "139"
+	      Position		      [750, 53, 780, 67]
+	      ZOrder		      -30
+	      Port		      "5"
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "Mux1"
+	      SrcPort		      1
+	      DstBlock		      "n_yz"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "Mux3"
+	      SrcPort		      1
+	      DstBlock		      "w_xyz"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "Mux2"
+	      SrcPort		      1
+	      DstBlock		      "theta&faic"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "运动模型"
+	      SrcPort		      5
+	      Points		      [5, 0]
+	      Branch {
+		ZOrder			5
+		Points			[0, 15]
+		DstBlock		"Mux1"
+		DstPort			2
+	      }
+	      Branch {
+		ZOrder			6
+		DstBlock		"T5\n"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      7
+	      SrcBlock		      "Mux"
+	      SrcPort		      1
+	      DstBlock		      "m_xyz&v"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      8
+	      SrcBlock		      "质心运动学模型"
+	      SrcPort		      6
+	      Points		      [0, 0]
+	      Branch {
+		ZOrder			9
+		DstBlock		"Mux"
+		DstPort			6
+	      }
+	      Branch {
+		ZOrder			10
+		Points			[0, 15]
+		DstBlock		"T9"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      11
+	      SrcBlock		      "质心运动学模型"
+	      SrcPort		      5
+	      Points		      [0, 0]
+	      Branch {
+		ZOrder			12
+		DstBlock		"Mux"
+		DstPort			5
+	      }
+	      Branch {
+		ZOrder			13
+		Points			[0, 5]
+		DstBlock		"T10"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      14
+	      SrcBlock		      "质心运动学模型"
+	      SrcPort		      4
+	      Points		      [0, 0]
+	      Branch {
+		ZOrder			15
+		DstBlock		"Mux"
+		DstPort			4
+	      }
+	      Branch {
+		ZOrder			16
+		Points			[0, 10]
+		DstBlock		"T8"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      17
+	      SrcBlock		      "质心运动学模型"
+	      SrcPort		      3
+	      Points		      [0, 0]
+	      Branch {
+		ZOrder			18
+		Points			[0, 10]
+		DstBlock		"T3"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			19
+		DstBlock		"Mux"
+		DstPort			3
+	      }
+	    }
+	    Line {
+	      ZOrder		      20
+	      SrcBlock		      "质心运动学模型"
+	      SrcPort		      2
+	      Points		      [0, 0]
+	      Branch {
+		ZOrder			21
+		Points			[0, -5]
+		DstBlock		"T2"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			22
+		DstBlock		"Mux"
+		DstPort			2
+	      }
+	    }
+	    Line {
+	      ZOrder		      23
+	      SrcBlock		      "质心运动学模型"
+	      SrcPort		      1
+	      Points		      [0, 0]
+	      Branch {
+		ZOrder			24
+		Points			[0, -10]
+		DstBlock		"T1"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			25
+		DstBlock		"Mux"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      26
+	      SrcBlock		      "delta_xyz"
+	      SrcPort		      1
+	      DstBlock		      "Demux"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      27
+	      SrcBlock		      "Demux"
+	      SrcPort		      3
+	      Points		      [30, 0]
+	      DstBlock		      "力和力矩模型"
+	      DstPort		      7
+	    }
+	    Line {
+	      ZOrder		      28
+	      SrcBlock		      "Demux"
+	      SrcPort		      2
+	      Points		      [30, 0]
+	      DstBlock		      "力和力矩模型"
+	      DstPort		      6
+	    }
+	    Line {
+	      ZOrder		      29
+	      SrcBlock		      "Demux"
+	      SrcPort		      1
+	      Points		      [30, 0]
+	      DstBlock		      "力和力矩模型"
+	      DstPort		      5
+	    }
+	    Line {
+	      ZOrder		      30
+	      SrcBlock		      "Constant"
+	      SrcPort		      1
+	      Points		      [0, 0]
+	      Branch {
+		ZOrder			31
+		Points			[0, 30]
+		DstBlock		"力和力矩模型"
+		DstPort			2
+	      }
+	      Branch {
+		ZOrder			32
+		DstBlock		"力和力矩模型"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      33
+	      SrcBlock		      "几何关系模型"
+	      SrcPort		      1
+	      Points		      [5, 0]
+	      Branch {
+		ZOrder			34
+		Points			[0, -10]
+		Branch {
+		  ZOrder		  35
+		  DstBlock		  "T7"
+		  DstPort		  1
+		}
+		Branch {
+		  ZOrder		  36
+		  DstBlock		  "Mux4"
+		  DstPort		  2
+		}
+	      }
+	      Branch {
+		ZOrder			37
+		Points			[45, 0; 0, 175]
+		Branch {
+		  ZOrder		  38
+		  Points		  [0, 200; -515, 0]
+		  Branch {
+		    ZOrder		    39
+		    Points		    [-130, 0; 0, -335]
+		    DstBlock		    "力和力矩模型"
+		    DstPort		    3
+		  }
+		  Branch {
+		    ZOrder		    40
+		    Points		    [0, -105]
+		    DstBlock		    "运动模型"
+		    DstPort		    4
+		  }
+		}
+		Branch {
+		  ZOrder		  41
+		  DstBlock		  "Scope"
+		  DstPort		  1
+		}
+	      }
+	    }
+	    Line {
+	      ZOrder		      42
+	      SrcBlock		      "几何关系模型"
+	      SrcPort		      2
+	      Points		      [0, 0]
+	      Branch {
+		ZOrder			43
+		DstBlock		"T6"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			44
+		Points			[30, 0; 0, 95]
+		Branch {
+		  ZOrder		  45
+		  Points		  [0, 185; -480, 0]
+		  Branch {
+		    ZOrder		    46
+		    Points		    [-135, 0; 0, -300]
+		    DstBlock		    "力和力矩模型"
+		    DstPort		    4
+		  }
+		  Branch {
+		    ZOrder		    47
+		    Points		    [0, -70]
+		    DstBlock		    "运动模型"
+		    DstPort		    5
+		  }
+		}
+		Branch {
+		  ZOrder		  48
+		  DstBlock		  "Scope"
+		  DstPort		  2
+		}
+	      }
+	    }
+	    Line {
+	      ZOrder		      49
+	      SrcBlock		      "几何关系模型"
+	      SrcPort		      3
+	      Points		      [0, 180; -435, 0]
+	      DstBlock		      "运动模型"
+	      DstPort		      6
+	    }
+	    Line {
+	      ZOrder		      50
+	      SrcBlock		      "姿态运动学模型"
+	      SrcPort		      3
+	      Points		      [25, 0]
+	      Branch {
+		ZOrder			51
+		Points			[0, -145]
+		DstBlock		"Mux4"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			52
+		Points			[10, 0]
+		Branch {
+		  ZOrder		  53
+		  DstBlock		  "几何关系模型"
+		  DstPort		  3
+		}
+		Branch {
+		  ZOrder		  54
+		  Points		  [0, 105]
+		  DstBlock		  "Scope"
+		  DstPort		  3
+		}
+	      }
+	    }
+	    Line {
+	      ZOrder		      55
+	      SrcBlock		      "姿态运动学模型"
+	      SrcPort		      2
+	      DstBlock		      "几何关系模型"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      56
+	      SrcBlock		      "姿态运动学模型"
+	      SrcPort		      1
+	      DstBlock		      "几何关系模型"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      57
+	      SrcBlock		      "姿态动力学模型"
+	      SrcPort		      3
+	      Points		      [30, 0]
+	      Branch {
+		ZOrder			58
+		Points			[20, 0]
+		Branch {
+		  ZOrder		  59
+		  Points		  [0, -135]
+		  DstBlock		  "Mux3"
+		  DstPort		  3
+		}
+		Branch {
+		  ZOrder		  60
+		  DstBlock		  "姿态运动学模型"
+		  DstPort		  3
+		}
+	      }
+	      Branch {
+		ZOrder			61
+		Points			[0, -150; -355, 0; 0, 310]
+		DstBlock		"力和力矩模型"
+		DstPort			10
+	      }
+	    }
+	    Line {
+	      ZOrder		      62
+	      SrcBlock		      "姿态动力学模型"
+	      SrcPort		      2
+	      Points		      [20, 0]
+	      Branch {
+		ZOrder			63
+		Points			[20, 0]
+		Branch {
+		  ZOrder		  64
+		  Points		  [0, -95]
+		  DstBlock		  "Mux3"
+		  DstPort		  2
+		}
+		Branch {
+		  ZOrder		  65
+		  DstBlock		  "姿态运动学模型"
+		  DstPort		  2
+		}
+	      }
+	      Branch {
+		ZOrder			66
+		Points			[0, -95; -335, 0; 0, 275]
+		DstBlock		"力和力矩模型"
+		DstPort			9
+	      }
+	    }
+	    Line {
+	      ZOrder		      67
+	      SrcBlock		      "姿态动力学模型"
+	      SrcPort		      1
+	      Points		      [10, 0]
+	      Branch {
+		ZOrder			68
+		Points			[25, 0]
+		Branch {
+		  ZOrder		  69
+		  Points		  [0, -55]
+		  DstBlock		  "Mux3"
+		  DstPort		  1
+		}
+		Branch {
+		  ZOrder		  70
+		  DstBlock		  "姿态运动学模型"
+		  DstPort		  1
+		}
+	      }
+	      Branch {
+		ZOrder			71
+		Points			[0, -40; -315, 0; 0, 240]
+		DstBlock		"力和力矩模型"
+		DstPort			8
+	      }
+	    }
+	    Line {
+	      ZOrder		      72
+	      SrcBlock		      "力和力矩模型"
+	      SrcPort		      6
+	      DstBlock		      "运动模型"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      73
+	      SrcBlock		      "力和力矩模型"
+	      SrcPort		      5
+	      Points		      [15, 0; 0, 20]
+	      DstBlock		      "运动模型"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      74
+	      SrcBlock		      "力和力矩模型"
+	      SrcPort		      4
+	      Points		      [20, 0; 0, 40]
+	      DstBlock		      "运动模型"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      75
+	      SrcBlock		      "力和力矩模型"
+	      SrcPort		      3
+	      DstBlock		      "姿态动力学模型"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      76
+	      SrcBlock		      "力和力矩模型"
+	      SrcPort		      2
+	      DstBlock		      "姿态动力学模型"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      77
+	      SrcBlock		      "力和力矩模型"
+	      SrcPort		      1
+	      DstBlock		      "姿态动力学模型"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      78
+	      SrcBlock		      "Mux4"
+	      SrcPort		      1
+	      DstBlock		      "gamma&alpha"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      79
+	      SrcBlock		      "运动模型"
+	      SrcPort		      4
+	      Points		      [0, 0]
+	      Branch {
+		ZOrder			80
+		DstBlock		"T4"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			81
+		Points			[0, 20]
+		DstBlock		"Mux1"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      82
+	      SrcBlock		      "运动模型"
+	      SrcPort		      3
+	      Points		      [0, 10; 30, 0]
+	      Branch {
+		ZOrder			83
+		Points			[10, 0]
+		DstBlock		"Mux2"
+		DstPort			2
+	      }
+	      Branch {
+		ZOrder			84
+		Points			[0, 10]
+		DstBlock		"质心运动学模型"
+		DstPort			3
+	      }
+	      Branch {
+		ZOrder			85
+		Points			[0, -110; 225, 0]
+		DstBlock		"几何关系模型"
+		DstPort			5
+	      }
+	    }
+	    Line {
+	      ZOrder		      86
+	      SrcBlock		      "运动模型"
+	      SrcPort		      2
+	      Points		      [0, 10; 10, 0]
+	      Branch {
+		ZOrder			87
+		Points			[0, 5]
+		DstBlock		"Mux2"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			88
+		DstBlock		"质心运动学模型"
+		DstPort			2
+	      }
+	      Branch {
+		ZOrder			89
+		Points			[0, -90]
+		DstBlock		"几何关系模型"
+		DstPort			4
+	      }
+	    }
+	    Line {
+	      ZOrder		      90
+	      SrcBlock		      "运动模型"
+	      SrcPort		      1
+	      DstBlock		      "质心运动学模型"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "控制规律模型"
+	  SID			  "224"
+	  Ports			  [4, 1]
+	  Position		  [535, 104, 630, 331]
+	  ZOrder		  -7
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    55
+	    $ClassName		    "Simulink.Mask"
+	    Array {
+	      Type		      "Simulink.MaskParameter"
+	      Dimension		      7
+	      Object {
+		$ObjectID		56
+		Type			"edit"
+		Name			"Kpf"
+		Prompt			"Kpf"
+		Value			"0.1059"
+	      }
+	      Object {
+		$ObjectID		57
+		Type			"edit"
+		Name			"Kdf"
+		Prompt			"Kdf"
+		Value			"2.3012"
+	      }
+	      Object {
+		$ObjectID		58
+		Type			"edit"
+		Name			"Kpp"
+		Prompt			"Kpp"
+		Value			"0.53"
+	      }
+	      Object {
+		$ObjectID		59
+		Type			"edit"
+		Name			"Kdp"
+		Prompt			"Kdp"
+		Value			"0.76"
+	      }
+	      Object {
+		$ObjectID		60
+		Type			"edit"
+		Name			"Kpg"
+		Prompt			"Kpg"
+		Value			"1.1"
+	      }
+	      Object {
+		$ObjectID		61
+		Type			"edit"
+		Name			"Kdg"
+		Prompt			"Kdg"
+		Value			"0.08"
+	      }
+	      Object {
+		$ObjectID		62
+		Type			"edit"
+		Name			"Kxp"
+		Prompt			"Kxp"
+		Value			"0.02"
+	      }
+	      PropName		      "Parameters"
+	    }
+	  }
+	  System {
+	    Name		    "控制规律模型"
+	    Location		    [16, 52, 1092, 886]
+	    Open		    off
+	    PortBlocksUseCompactNotation off
+	    SetDomainSpec	    off
+	    DomainSpecType	    "Deduce"
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "171"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "w_xyz"
+	      SID		      "225"
+	      Position		      [60, 138, 90, 152]
+	      ZOrder		      -1
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "nyc&gamacc"
+	      SID		      "226"
+	      Position		      [60, 248, 90, 262]
+	      ZOrder		      -2
+	      Port		      "2"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "n_yz"
+	      SID		      "227"
+	      Position		      [60, 318, 90, 332]
+	      ZOrder		      -3
+	      Port		      "3"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "gamma&alpha"
+	      SID		      "228"
+	      Position		      [60, 73, 90, 87]
+	      ZOrder		      -4
+	      Port		      "4"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Demux
+	      Name		      "Demux"
+	      SID		      "229"
+	      Ports		      [1, 3]
+	      Position		      [125, 98, 130, 192]
+	      ZOrder		      -5
+	      BackgroundColor	      "black"
+	      ShowName		      off
+	      Outputs		      "3"
+	    }
+	    Block {
+	      BlockType		      Demux
+	      Name		      "Demux1"
+	      SID		      "230"
+	      Ports		      [1, 2]
+	      Position		      [125, 306, 130, 344]
+	      ZOrder		      -6
+	      BackgroundColor	      "black"
+	      ShowName		      off
+	      Outputs		      "2"
+	    }
+	    Block {
+	      BlockType		      Demux
+	      Name		      "Demux2"
+	      SID		      "231"
+	      Ports		      [1, 2]
+	      Position		      [125, 236, 130, 274]
+	      ZOrder		      -7
+	      BackgroundColor	      "black"
+	      ShowName		      off
+	      Outputs		      "2"
+	    }
+	    Block {
+	      BlockType		      Demux
+	      Name		      "Demux3"
+	      SID		      "232"
+	      Ports		      [1, 2]
+	      Position		      [115, 61, 120, 99]
+	      ZOrder		      -8
+	      BackgroundColor	      "black"
+	      ShowName		      off
+	      Outputs		      "2"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Fcn"
+	      SID		      "233"
+	      Position		      [220, 255, 280, 285]
+	      ZOrder		      -9
+	      Expr		      "u[2]-u[4]"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Fcn1"
+	      SID		      "234"
+	      Position		      [220, 300, 280, 330]
+	      ZOrder		      -10
+	      Expr		      "u[1]-u[3]"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Fcn2"
+	      SID		      "235"
+	      Position		      [345, 128, 375, 142]
+	      ZOrder		      -11
+	      Expr		      "-u[2]*tan(u[1])-u[3]"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Gain"
+	      SID		      "236"
+	      Position		      [225, 54, 265, 86]
+	      ZOrder		      -12
+	      Gain		      "-Kpg"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Gain1"
+	      SID		      "237"
+	      Position		      [230, 100, 265, 130]
+	      ZOrder		      -13
+	      Gain		      "Kdg"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Gain2"
+	      SID		      "238"
+	      Position		      [370, 255, 405, 285]
+	      ZOrder		      -14
+	      Gain		      "Kpp"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Gain3"
+	      SID		      "239"
+	      Position		      [375, 300, 405, 330]
+	      ZOrder		      -15
+	      Gain		      "Kpf"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Gain4"
+	      SID		      "240"
+	      Position		      [205, 130, 240, 160]
+	      ZOrder		      -16
+	      Gain		      "Kdp"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Gain5"
+	      SID		      "241"
+	      Position		      [240, 160, 270, 190]
+	      ZOrder		      -17
+	      Gain		      "Kdf"
+	    }
+	    Block {
+	      BlockType		      Gain
+	      Name		      "Gain6"
+	      SID		      "242"
+	      Position		      [395, 123, 410, 147]
+	      ZOrder		      -18
+	      Gain		      "Kxp"
+	    }
+	    Block {
+	      BlockType		      Integrator
+	      Name		      "Integrator"
+	      SID		      "243"
+	      Ports		      [1, 1]
+	      Position		      [310, 255, 340, 285]
+	      ZOrder		      -19
+	    }
+	    Block {
+	      BlockType		      Integrator
+	      Name		      "Integrator1"
+	      SID		      "244"
+	      Ports		      [1, 1]
+	      Position		      [310, 300, 340, 330]
+	      ZOrder		      -20
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux"
+	      SID		      "245"
+	      Ports		      [3, 1]
+	      Position		      [510, 89, 515, 291]
+	      ZOrder		      -21
+	      ShowName		      off
+	      Inputs		      "3"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux1"
+	      SID		      "246"
+	      Ports		      [4, 1]
+	      Position		      [175, 227, 180, 353]
+	      ZOrder		      -22
+	      ShowName		      off
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux2"
+	      SID		      "247"
+	      Ports		      [3, 1]
+	      Position		      [320, 95, 325, 175]
+	      ZOrder		      -23
+	      ShowName		      off
+	      Inputs		      "3"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum"
+	      SID		      "248"
+	      Ports		      [2, 1]
+	      Position		      [355, 60, 375, 80]
+	      ZOrder		      -24
+	      ShowName		      off
+	      IconShape		      "round"
+	      Inputs		      "|+-"
+	      InputSameDT	      off
+	      OutDataTypeStr	      "Inherit: Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum1"
+	      SID		      "249"
+	      Ports		      [3, 1]
+	      Position		      [405, 180, 425, 200]
+	      ZOrder		      -25
+	      ShowName		      off
+	      IconShape		      "round"
+	      Inputs		      "+-+"
+	      InputSameDT	      off
+	      OutDataTypeStr	      "Inherit: Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum2"
+	      SID		      "250"
+	      Ports		      [2, 1]
+	      Position		      [435, 245, 455, 265]
+	      ZOrder		      -26
+	      ShowName		      off
+	      IconShape		      "round"
+	      Inputs		      "|-+"
+	      InputSameDT	      off
+	      OutDataTypeStr	      "Inherit: Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Sum
+	      Name		      "Sum3"
+	      SID		      "251"
+	      Ports		      [2, 1]
+	      Position		      [160, 60, 180, 80]
+	      ZOrder		      -27
+	      ShowName		      off
+	      IconShape		      "round"
+	      Inputs		      "|-+"
+	      InputSameDT	      off
+	      OutDataTypeStr	      "Inherit: Inherit via internal rule"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "nzc"
+	      SID		      "252"
+	      Position		      [90, 276, 115, 294]
+	      ZOrder		      -28
+	      Value		      "0"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "deltac_xyz"
+	      SID		      "253"
+	      Position		      [550, 183, 580, 197]
+	      ZOrder		      -29
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "w_xyz"
+	      SrcPort		      1
+	      DstBlock		      "Demux"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "n_yz"
+	      SrcPort		      1
+	      DstBlock		      "Demux1"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "nyc&gamacc"
+	      SrcPort		      1
+	      DstBlock		      "Demux2"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "Demux"
+	      SrcPort		      1
+	      Points		      [20, 0]
+	      Branch {
+		ZOrder			5
+		DstBlock		"Gain1"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			6
+		Points			[0, 20]
+		DstBlock		"Mux2"
+		DstPort			2
+	      }
+	    }
+	    Line {
+	      ZOrder		      7
+	      SrcBlock		      "Gain"
+	      SrcPort		      1
+	      DstBlock		      "Sum"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      8
+	      SrcBlock		      "Gain1"
+	      SrcPort		      1
+	      Points		      [95, 0]
+	      DstBlock		      "Sum"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      9
+	      SrcBlock		      "Sum"
+	      SrcPort		      1
+	      Points		      [55, 0; 0, 55]
+	      DstBlock		      "Mux"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      10
+	      SrcBlock		      "Demux2"
+	      SrcPort		      1
+	      DstBlock		      "Mux1"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      11
+	      SrcBlock		      "Demux1"
+	      SrcPort		      2
+	      DstBlock		      "Mux1"
+	      DstPort		      4
+	    }
+	    Line {
+	      ZOrder		      12
+	      SrcBlock		      "Demux1"
+	      SrcPort		      1
+	      Points		      [10, 0; 0, -10]
+	      DstBlock		      "Mux1"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      13
+	      SrcBlock		      "Mux1"
+	      SrcPort		      1
+	      Points		      [0, 0; 10, 0]
+	      Branch {
+		ZOrder			14
+		Points			[0, -20]
+		DstBlock		"Fcn"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			15
+		Points			[0, 25]
+		DstBlock		"Fcn1"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      16
+	      SrcBlock		      "Fcn"
+	      SrcPort		      1
+	      DstBlock		      "Integrator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      17
+	      SrcBlock		      "Fcn1"
+	      SrcPort		      1
+	      DstBlock		      "Integrator1"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      18
+	      SrcBlock		      "Integrator"
+	      SrcPort		      1
+	      DstBlock		      "Gain2"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      19
+	      SrcBlock		      "Integrator1"
+	      SrcPort		      1
+	      DstBlock		      "Gain3"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      20
+	      SrcBlock		      "Demux"
+	      SrcPort		      2
+	      Points		      [20, 0]
+	      Branch {
+		ZOrder			21
+		DstBlock		"Gain4"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			22
+		Points			[0, 15]
+		DstBlock		"Mux2"
+		DstPort			3
+	      }
+	    }
+	    Line {
+	      ZOrder		      23
+	      SrcBlock		      "Demux"
+	      SrcPort		      3
+	      Points		      [50, 0; 0, 5; 40, 0]
+	      DstBlock		      "Gain5"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      24
+	      SrcBlock		      "Sum1"
+	      SrcPort		      1
+	      DstBlock		      "Mux"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      25
+	      SrcBlock		      "Sum2"
+	      SrcPort		      1
+	      DstBlock		      "Mux"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      26
+	      SrcBlock		      "Gain3"
+	      SrcPort		      1
+	      Points		      [35, 0]
+	      DstBlock		      "Sum2"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      27
+	      SrcBlock		      "Gain5"
+	      SrcPort		      1
+	      Points		      [15, 0; 0, 55; 130, 0]
+	      DstBlock		      "Sum2"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      28
+	      SrcBlock		      "Mux"
+	      SrcPort		      1
+	      DstBlock		      "deltac_xyz"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      29
+	      SrcBlock		      "Sum3"
+	      SrcPort		      1
+	      DstBlock		      "Gain"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      30
+	      SrcBlock		      "Demux2"
+	      SrcPort		      2
+	      Points		      [20, 0; 0, -85; 15, 0]
+	      DstBlock		      "Sum3"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      31
+	      SrcBlock		      "nzc"
+	      SrcPort		      1
+	      Points		      [20, 0; 0, -10]
+	      DstBlock		      "Mux1"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      32
+	      SrcBlock		      "gamma&alpha"
+	      SrcPort		      1
+	      DstBlock		      "Demux3"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      33
+	      SrcBlock		      "Demux3"
+	      SrcPort		      1
+	      DstBlock		      "Sum3"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      34
+	      SrcBlock		      "Fcn2"
+	      SrcPort		      1
+	      DstBlock		      "Gain6"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      35
+	      SrcBlock		      "Gain4"
+	      SrcPort		      1
+	      Points		      [65, 0; 0, 45]
+	      DstBlock		      "Sum1"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      36
+	      SrcBlock		      "Gain2"
+	      SrcPort		      1
+	      Points		      [5, 0]
+	      DstBlock		      "Sum1"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      37
+	      SrcBlock		      "Gain6"
+	      SrcPort		      1
+	      DstBlock		      "Sum1"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      38
+	      SrcBlock		      "Mux2"
+	      SrcPort		      1
+	      DstBlock		      "Fcn2"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      39
+	      SrcBlock		      "Demux3"
+	      SrcPort		      2
+	      Points		      [15, 0; 0, -40; 165, 0]
+	      DstBlock		      "Mux2"
+	      DstPort		      1
+	    }
+	    Annotation {
+	      SID		      "254"
+	      Name		      "deltaxc"
+	      Position		      [458, 113, 491, 127]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -1
+	    }
+	    Annotation {
+	      SID		      "255"
+	      Name		      "wx"
+	      Position		      [138, 101, 152, 115]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -2
+	    }
+	    Annotation {
+	      SID		      "256"
+	      Name		      "wy"
+	      Position		      [138, 128, 152, 142]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -3
+	    }
+	    Annotation {
+	      SID		      "257"
+	      Name		      "wz"
+	      Position		      [139, 161, 153, 175]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -4
+	    }
+	    Annotation {
+	      SID		      "258"
+	      Name		      "deltayc"
+	      Position		      [454, 174, 487, 188]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -5
+	    }
+	    Annotation {
+	      SID		      "259"
+	      Name		      "deltazc"
+	      Position		      [467, 237, 500, 251]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -6
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "目标模型"
+	  SID			  "260"
+	  Ports			  [0, 1]
+	  Position		  [85, 80, 145, 130]
+	  ZOrder		  -8
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    63
+	    $ClassName		    "Simulink.Mask"
+	    Array {
+	      Type		      "Simulink.MaskParameter"
+	      Dimension		      4
+	      Object {
+		$ObjectID		64
+		Type			"edit"
+		Name			"Vt"
+		Prompt			"目标初始速度"
+		Value			"272"
+	      }
+	      Object {
+		$ObjectID		65
+		Type			"edit"
+		Name			"xt0"
+		Prompt			"目标初始x0"
+		Value			"7000"
+	      }
+	      Object {
+		$ObjectID		66
+		Type			"edit"
+		Name			"yt0"
+		Prompt			"目标初始y0"
+		Value			"0"
+	      }
+	      Object {
+		$ObjectID		67
+		Type			"edit"
+		Name			"zt0"
+		Prompt			"目标初始z0"
+		Value			"0"
+	      }
+	      PropName		      "Parameters"
+	    }
+	  }
+	  System {
+	    Name		    "目标模型"
+	    Location		    [48, 14, 933, 732]
+	    Open		    off
+	    PortBlocksUseCompactNotation off
+	    SetDomainSpec	    off
+	    DomainSpecType	    "Deduce"
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "80"
+	    Block {
+	      BlockType		      Constant
+	      Name		      "Constant"
+	      SID		      "261"
+	      Position		      [80, 285, 110, 315]
+	      ZOrder		      -1
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "Constant1"
+	      SID		      "262"
+	      Position		      [80, 335, 110, 365]
+	      ZOrder		      -2
+	      Value		      "0"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "Constant2"
+	      SID		      "263"
+	      Position		      [205, 110, 235, 140]
+	      ZOrder		      -3
+	      Value		      "Vt"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Fcn"
+	      SID		      "264"
+	      Position		      [245, 175, 305, 205]
+	      ZOrder		      -4
+	      Expr		      "(u(4)-cos(u(2)))*g/u(1)"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Fcn1"
+	      SID		      "265"
+	      Position		      [245, 300, 305, 330]
+	      ZOrder		      -5
+	      Expr		      "-u(5)*g/(u(1)*cos(u(2)))"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Fcn2"
+	      SID		      "266"
+	      Position		      [540, 129, 595, 161]
+	      ZOrder		      -6
+	      Expr		      "u(1)*cos(u(2))*cos(u(3))"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Fcn3"
+	      SID		      "267"
+	      Position		      [545, 215, 605, 245]
+	      ZOrder		      -7
+	      Expr		      "u(1)*sin(u(2))"
+	    }
+	    Block {
+	      BlockType		      Fcn
+	      Name		      "Fcn4"
+	      SID		      "268"
+	      Position		      [550, 310, 610, 340]
+	      ZOrder		      -8
+	      Expr		      "-u(1)*cos(u(2))*sin(u(3))"
+	    }
+	    Block {
+	      BlockType		      Integrator
+	      Name		      "Integrator"
+	      SID		      "269"
+	      Ports		      [1, 1]
+	      Position		      [355, 175, 385, 205]
+	      ZOrder		      -9
+	    }
+	    Block {
+	      BlockType		      Integrator
+	      Name		      "Integrator1"
+	      SID		      "270"
+	      Ports		      [1, 1]
+	      Position		      [365, 300, 395, 330]
+	      ZOrder		      -10
+	    }
+	    Block {
+	      BlockType		      Integrator
+	      Name		      "Integrator2"
+	      SID		      "271"
+	      Ports		      [1, 1]
+	      Position		      [660, 130, 690, 160]
+	      ZOrder		      -11
+	      InitialCondition	      "xt0"
+	      Port {
+		PortNumber		1
+		Name			"xt"
+	      }
+	    }
+	    Block {
+	      BlockType		      Integrator
+	      Name		      "Integrator3"
+	      SID		      "272"
+	      Ports		      [1, 1]
+	      Position		      [660, 215, 690, 245]
+	      ZOrder		      -12
+	      InitialCondition	      "yt0"
+	    }
+	    Block {
+	      BlockType		      Integrator
+	      Name		      "Integrator4"
+	      SID		      "273"
+	      Ports		      [1, 1]
+	      Position		      [660, 310, 690, 340]
+	      ZOrder		      -13
+	      InitialCondition	      "zt0"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux"
+	      SID		      "274"
+	      Ports		      [5, 1]
+	      Position		      [155, 119, 160, 381]
+	      ZOrder		      -14
+	      ShowName		      off
+	      Inputs		      "5"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux1"
+	      SID		      "275"
+	      Ports		      [3, 1]
+	      Position		      [485, 99, 490, 361]
+	      ZOrder		      -15
+	      ShowName		      off
+	      Inputs		      "3"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux2"
+	      SID		      "276"
+	      Ports		      [6, 1]
+	      Position		      [825, 111, 830, 374]
+	      ZOrder		      -16
+	      ShowName		      off
+	      Inputs		      "6"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "To Workspace"
+	      SID		      "277"
+	      Ports		      [1]
+	      Position		      [730, 70, 790, 100]
+	      ZOrder		      -17
+	      VariableName	      "xt"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "To Workspace1"
+	      SID		      "278"
+	      Ports		      [1]
+	      Position		      [755, 135, 815, 165]
+	      ZOrder		      -18
+	      VariableName	      "yt"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "To Workspace2"
+	      SID		      "279"
+	      Ports		      [1]
+	      Position		      [760, 185, 820, 215]
+	      ZOrder		      -19
+	      VariableName	      "zt"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "To Workspace3"
+	      SID		      "280"
+	      Ports		      [1]
+	      Position		      [640, 60, 700, 90]
+	      ZOrder		      -20
+	      VariableName	      "vxt"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "To Workspace4"
+	      SID		      "281"
+	      Ports		      [1]
+	      Position		      [755, 270, 815, 300]
+	      ZOrder		      -21
+	      VariableName	      "vyt"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      ToWorkspace
+	      Name		      "To Workspace5"
+	      SID		      "282"
+	      Ports		      [1]
+	      Position		      [750, 320, 810, 350]
+	      ZOrder		      -22
+	      VariableName	      "vzt"
+	      MaxDataPoints	      "inf"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "t_xyz&v"
+	      SID		      "283"
+	      Position		      [855, 238, 885, 252]
+	      ZOrder		      -23
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "Constant1"
+	      SrcPort		      1
+	      DstBlock		      "Mux"
+	      DstPort		      5
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "Constant"
+	      SrcPort		      1
+	      DstBlock		      "Mux"
+	      DstPort		      4
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "Mux"
+	      SrcPort		      1
+	      Points		      [30, 0]
+	      Branch {
+		ZOrder			4
+		Points			[0, -60]
+		DstBlock		"Fcn"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			5
+		Points			[0, 65]
+		DstBlock		"Fcn1"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      6
+	      SrcBlock		      "Fcn"
+	      SrcPort		      1
+	      DstBlock		      "Integrator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      7
+	      SrcBlock		      "Integrator"
+	      SrcPort		      1
+	      Points		      [20, 0]
+	      Branch {
+		ZOrder			8
+		Points			[0, 40]
+		DstBlock		"Mux1"
+		DstPort			2
+	      }
+	      Branch {
+		ZOrder			9
+		Points			[0, -135; -310, 0; 0, 145]
+		DstBlock		"Mux"
+		DstPort			2
+	      }
+	    }
+	    Line {
+	      ZOrder		      10
+	      SrcBlock		      "Integrator1"
+	      SrcPort		      1
+	      Points		      [35, 0]
+	      Branch {
+		ZOrder			11
+		DstBlock		"Mux1"
+		DstPort			3
+	      }
+	      Branch {
+		ZOrder			12
+		Points			[0, -290; -355, 0; 0, 225]
+		DstBlock		"Mux"
+		DstPort			3
+	      }
+	    }
+	    Line {
+	      ZOrder		      13
+	      SrcBlock		      "Fcn1"
+	      SrcPort		      1
+	      DstBlock		      "Integrator1"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      14
+	      SrcBlock		      "Constant2"
+	      SrcPort		      1
+	      Points		      [25, 0]
+	      Branch {
+		ZOrder			15
+		Points			[85, 0; 0, 20]
+		DstBlock		"Mux1"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			16
+		Points			[0, -45; -140, 0; 0, 70]
+		DstBlock		"Mux"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      17
+	      SrcBlock		      "Mux1"
+	      SrcPort		      1
+	      Points		      [10, 0]
+	      Branch {
+		ZOrder			18
+		Points			[0, -85]
+		DstBlock		"Fcn2"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			19
+		DstBlock		"Fcn3"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			20
+		Points			[0, 95]
+		DstBlock		"Fcn4"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      21
+	      SrcBlock		      "Fcn4"
+	      SrcPort		      1
+	      Points		      [10, 0]
+	      Branch {
+		ZOrder			22
+		DstBlock		"Integrator4"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			23
+		Labels			[2, 0]
+		Points			[0, 40; 95, 0]
+		Branch {
+		  ZOrder		  24
+		  Points		  [90, 0]
+		  DstBlock		  "Mux2"
+		  DstPort		  6
+		}
+		Branch {
+		  ZOrder		  25
+		  Points		  [0, -30]
+		  DstBlock		  "To Workspace5"
+		  DstPort		  1
+		}
+	      }
+	    }
+	    Line {
+	      ZOrder		      26
+	      SrcBlock		      "Fcn3"
+	      SrcPort		      1
+	      Points		      [10, 0]
+	      Branch {
+		ZOrder			27
+		DstBlock		"Integrator3"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			28
+		Points			[0, 55; 120, 0]
+		Branch {
+		  ZOrder		  29
+		  Labels		  [1, 0]
+		  Points		  [0, 25]
+		  DstBlock		  "Mux2"
+		  DstPort		  5
+		}
+		Branch {
+		  ZOrder		  30
+		  DstBlock		  "To Workspace4"
+		  DstPort		  1
+		}
+	      }
+	    }
+	    Line {
+	      ZOrder		      31
+	      SrcBlock		      "Fcn2"
+	      SrcPort		      1
+	      Points		      [20, 0]
+	      Branch {
+		ZOrder			32
+		DstBlock		"Integrator2"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			33
+		Points			[0, 45; 95, 0; 0, 75]
+		DstBlock		"Mux2"
+		DstPort			4
+	      }
+	      Branch {
+		ZOrder			34
+		Points			[0, -70]
+		DstBlock		"To Workspace3"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      Name		      "xt"
+	      ZOrder		      35
+	      SrcBlock		      "Integrator2"
+	      SrcPort		      1
+	      Points		      [10, 0]
+	      Branch {
+		ZOrder			36
+		Labels			[3, 0]
+		Points			[15, 0; 0, -15]
+		DstBlock		"Mux2"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			37
+		Points			[0, -60]
+		DstBlock		"To Workspace"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      38
+	      SrcBlock		      "Integrator3"
+	      SrcPort		      1
+	      Points		      [30, 0; 0, -55; 15, 0]
+	      Branch {
+		ZOrder			39
+		DstBlock		"Mux2"
+		DstPort			2
+	      }
+	      Branch {
+		ZOrder			40
+		DstBlock		"To Workspace1"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      41
+	      SrcBlock		      "Integrator4"
+	      SrcPort		      1
+	      Points		      [40, 0; 0, -105; 10, 0]
+	      Branch {
+		ZOrder			42
+		DstBlock		"Mux2"
+		DstPort			3
+	      }
+	      Branch {
+		ZOrder			43
+		DstBlock		"To Workspace2"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      44
+	      SrcBlock		      "Mux2"
+	      SrcPort		      1
+	      DstBlock		      "t_xyz&v"
+	      DstPort		      1
+	    }
+	    Annotation {
+	      SID		      "284"
+	      Name		      "nym"
+	      Position		      [105, 287, 125, 301]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -1
+	    }
+	    Annotation {
+	      SID		      "285"
+	      Name		      "nzm"
+	      Position		      [110, 332, 130, 346]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -2
+	    }
+	    Annotation {
+	      SID		      "286"
+	      Name		      "V"
+	      Position		      [131, 139, 139, 153]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -3
+	    }
+	    Annotation {
+	      SID		      "287"
+	      Name		      "yt"
+	      Position		      [731, 158, 740, 172]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -4
+	    }
+	    Annotation {
+	      SID		      "288"
+	      Name		      "zt"
+	      Position		      [738, 199, 747, 213]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -5
+	    }
+	    Annotation {
+	      SID		      "289"
+	      Name		      "vxt"
+	      Position		      [736, 249, 750, 263]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -6
+	    }
+	    Annotation {
+	      SID		      "290"
+	      Name		      "vyt"
+	      Position		      [733, 274, 747, 288]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -7
+	    }
+	    Annotation {
+	      SID		      "291"
+	      Name		      "vzt"
+	      Position		      [730, 354, 744, 368]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -8
+	    }
+	    Annotation {
+	      SID		      "293"
+	      Name		      "theta  "
+	      Position		      [116, 182, 145, 196]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -10
+	    }
+	    Annotation {
+	      SID		      "294"
+	      Name		      "bosaic"
+	      Position		      [105, 231, 135, 245]
+	      InternalMargins	      [0, 0, 0, 0]
+	      ZOrder		      -11
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "舵机模型"
+	  SID			  "215"
+	  Ports			  [1, 1]
+	  Position		  [365, 343, 500, 407]
+	  ZOrder		  -6
+	  BlockMirror		  on
+	  RequestExecContextInheritance	off
+	  System {
+	    Name		    "舵机模型"
+	    Location		    [16, 52, 1084, 886]
+	    Open		    off
+	    PortBlocksUseCompactNotation off
+	    SetDomainSpec	    off
+	    DomainSpecType	    "Deduce"
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "220"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "deltac_xyz"
+	      SID		      "216"
+	      Position		      [40, 143, 70, 157]
+	      ZOrder		      -1
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Demux
+	      Name		      "Demux"
+	      SID		      "217"
+	      Ports		      [1, 3]
+	      Position		      [105, 65, 110, 235]
+	      ZOrder		      -2
+	      BackgroundColor	      "black"
+	      ShowName		      off
+	      Outputs		      "3"
+	    }
+	    Block {
+	      BlockType		      Mux
+	      Name		      "Mux"
+	      SID		      "218"
+	      Ports		      [3, 1]
+	      Position		      [325, 64, 330, 236]
+	      ZOrder		      -3
+	      ShowName		      off
+	      Inputs		      "3"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      Saturate
+	      Name		      "Saturation"
+	      SID		      "219"
+	      Ports		      [1, 1]
+	      Position		      [355, 135, 385, 165]
+	      ZOrder		      -4
+	      InputPortMap	      "u0"
+	      UpperLimit	      "20*pi/180"
+	      LowerLimit	      "-20*pi/180"
+	    }
+	    Block {
+	      BlockType		      TransferFcn
+	      Name		      "Transfer Fcn"
+	      SID		      "220"
+	      Position		      [180, 77, 240, 113]
+	      ZOrder		      -5
+	      Numerator		      "[-1]"
+	      Denominator	      "[0.03 1]"
+	    }
+	    Block {
+	      BlockType		      TransferFcn
+	      Name		      "Transfer Fcn1"
+	      SID		      "221"
+	      Position		      [180, 132, 240, 168]
+	      ZOrder		      -6
+	      Numerator		      "[-1]"
+	      Denominator	      "[0.03 1]"
+	    }
+	    Block {
+	      BlockType		      TransferFcn
+	      Name		      "Transfer Fcn2"
+	      SID		      "222"
+	      Position		      [180, 187, 240, 223]
+	      ZOrder		      -7
+	      Numerator		      "[-1]"
+	      Denominator	      "[0.03 1]"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "delta_xyz"
+	      SID		      "223"
+	      Position		      [420, 143, 450, 157]
+	      ZOrder		      -8
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "deltac_xyz"
+	      SrcPort		      1
+	      DstBlock		      "Demux"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "Demux"
+	      SrcPort		      1
+	      DstBlock		      "Transfer Fcn"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "Demux"
+	      SrcPort		      2
+	      DstBlock		      "Transfer Fcn1"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "Demux"
+	      SrcPort		      3
+	      DstBlock		      "Transfer Fcn2"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      5
+	      SrcBlock		      "Transfer Fcn"
+	      SrcPort		      1
+	      DstBlock		      "Mux"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      6
+	      SrcBlock		      "Transfer Fcn1"
+	      SrcPort		      1
+	      DstBlock		      "Mux"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      7
+	      SrcBlock		      "Transfer Fcn2"
+	      SrcPort		      1
+	      DstBlock		      "Mux"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      8
+	      SrcBlock		      "Mux"
+	      SrcPort		      1
+	      DstBlock		      "Saturation"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      9
+	      SrcBlock		      "Saturation"
+	      SrcPort		      1
+	      DstBlock		      "delta_xyz"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "弹目间距离"
+	  SID			  "295"
+	  Position		  [340, 248, 370, 262]
+	  ZOrder		  -9
+	  IconDisplay		  "Port number"
+	}
+	Line {
+	  ZOrder		  1
+	  SrcBlock		  "导引头测量模型"
+	  SrcPort		  1
+	  Points		  [15, 0; 0, 60]
+	  DstBlock		  "导引规律模型"
+	  DstPort		  1
+	}
+	Line {
+	  ZOrder		  2
+	  SrcBlock		  "导引规律模型"
+	  SrcPort		  1
+	  Points		  [0, 0]
+	  Branch {
+	    ZOrder		    3
+	    DstBlock		    "控制规律模型"
+	    DstPort		    2
+	  }
+	  Branch {
+	    ZOrder		    4
+	    Points		    [0, -125]
+	    DstBlock		    "Scope1"
+	    DstPort		    1
+	  }
+	}
+	Line {
+	  ZOrder		  5
+	  SrcBlock		  "控制规律模型"
+	  SrcPort		  1
+	  Points		  [10, 0; 0, 155]
+	  DstBlock		  "舵机模型"
+	  DstPort		  1
+	}
+	Line {
+	  ZOrder		  6
+	  SrcBlock		  "导弹模型"
+	  SrcPort		  3
+	  Points		  [40, 0]
+	  DstBlock		  "导引头测量模型"
+	  DstPort		  3
+	}
+	Line {
+	  ZOrder		  7
+	  SrcBlock		  "导弹模型"
+	  SrcPort		  1
+	  Points		  [5, 0; 0, -130; 325, 0; 0, 75]
+	  DstBlock		  "控制规律模型"
+	  DstPort		  1
+	}
+	Line {
+	  ZOrder		  8
+	  SrcBlock		  "导弹模型"
+	  SrcPort		  2
+	  Points		  [20, 0; 0, -45]
+	  DstBlock		  "导引头测量模型"
+	  DstPort		  2
+	}
+	Line {
+	  ZOrder		  9
+	  SrcBlock		  "导弹模型"
+	  SrcPort		  4
+	  Points		  [15, 0; 0, 15]
+	  Branch {
+	    ZOrder		    10
+	    Points		    [240, 0; 0, -65]
+	    DstBlock		    "控制规律模型"
+	    DstPort		    3
+	  }
+	  Branch {
+	    ZOrder		    11
+	    Points		    [0, 95]
+	    DstBlock		    "Scope"
+	    DstPort		    1
+	  }
+	}
+	Line {
+	  ZOrder		  12
+	  SrcBlock		  "导弹模型"
+	  SrcPort		  5
+	  Points		  [190, 0]
+	  Branch {
+	    ZOrder		    13
+	    Points		    [105, 0; 0, -30]
+	    DstBlock		    "控制规律模型"
+	    DstPort		    4
+	  }
+	  Branch {
+	    ZOrder		    14
+	    Points		    [0, -140]
+	    DstBlock		    "导引规律模型"
+	    DstPort		    2
+	  }
+	}
+	Line {
+	  ZOrder		  15
+	  SrcBlock		  "目标模型"
+	  SrcPort		  1
+	  DstBlock		  "导引头测量模型"
+	  DstPort		  1
+	}
+	Line {
+	  ZOrder		  16
+	  SrcBlock		  "舵机模型"
+	  SrcPort		  1
+	  Points		  [-315, 0; 0, -115]
+	  DstBlock		  "导弹模型"
+	  DstPort		  1
+	}
+	Line {
+	  ZOrder		  17
+	  SrcBlock		  "导引头测量模型"
+	  SrcPort		  2
+	  Points		  [10, 0; 0, 35]
+	  DstBlock		  "导引规律模型"
+	  DstPort		  3
+	}
+	Line {
+	  ZOrder		  18
+	  SrcBlock		  "导引头测量模型"
+	  SrcPort		  3
+	  DstBlock		  "弹目间距离"
+	  DstPort		  1
+	}
+      }
+    }
+    Block {
+      BlockType		      Scope
+      Name		      "弹目间距离"
+      SID		      "296"
+      Ports		      [1]
+      Position		      [415, 158, 510, 292]
+      ZOrder		      -2
+      ScopeSpecificationString "Simulink.scopes.TimeScopeBlockCfg('CurrentConfiguration', extmgr.ConfigurationSet(extm"
+      "gr.Configuration('Core','General UI',true),extmgr.Configuration('Core','Source UI',true),extmgr.Configuration('S"
+      "ources','WiredSimulink',true,'DataLoggingSaveFormat','StructureWithTime','DataLoggingLimitDataPoints',true,'Data"
+      "LoggingDecimation','1','DataLoggingDecimateData',true),extmgr.Configuration('Visuals','Time Domain',true,'Serial"
+      "izedDisplays',{struct('MinYLimReal','-879.22959','MaxYLimReal','7954.43419','YLabelReal','','MinYLimMag',' 0.000"
+      "00','MaxYLimMag','7954.43419','LegendVisibility','off','XGrid',true,'YGrid',true,'PlotMagPhase',false,'AxesColor"
+      "',[0 0 0],'AxesTickColor',[0.686274509803922 0.686274509803922 0.686274509803922],'ColorOrder',[1 1 0.0666666666"
+      "666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549"
+      "019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.65"
+      "0980392156863],'Title','%<SignalLabel>','LinePropertiesCache',{{}},'UserDefinedChannelNames',{{}},'NumLines',1,'"
+      "LineNames',{{'导弹6DOF模型'}},'ShowContent',true,'Placement',1)},'DisplayPropertyDefaults',struct('MinYLimReal',"
+      "'-879.22959','MaxYLimReal','7954.43419','YLabelReal','','MinYLimMag',' 0.00000','MaxYLimMag','7954.43419','Legen"
+      "dVisibility','off','XGrid',true,'YGrid',true,'PlotMagPhase',false,'AxesColor',[0 0 0],'AxesTickColor',[0.6862745"
+      "09803922 0.686274509803922 0.686274509803922],'ColorOrder',[1 1 0.0666666666666667;0.0745098039215686 0.62352941"
+      "1764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.71764705"
+      "8823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],'Title','%<SignalLabe"
+      "l>','LinePropertiesCache',{{}},'UserDefinedChannelNames',{{}},'NumLines',0,'LineNames',{{[]}},'ShowContent',true"
+      ",'Placement',1)),extmgr.Configuration('Tools','Plot Navigation',true),extmgr.Configuration('Tools','Measurements"
+      "',true,'Version','2018a')),'Version','2018a','Location',[119 120 919 633])"
+      NumInputPorts	      "1"
+      Floating		      off
+    }
+    Line {
+      ZOrder		      1
+      SrcBlock		      "导弹6DOF模型"
+      SrcPort		      1
+      DstBlock		      "弹目间距离"
+      DstPort		      1
+    }
+    Annotation {
+      SID		      "300"
+      Name		      "导弹6DOF模型"
+      Position		      [104, 66, 654, 391]
+      InternalMargins	      [0, 0, 0, 0]
+      FixedHeight	      on
+      FixedWidth	      on
+      HorizontalAlignment     "left"
+      VerticalAlignment	      "top"
+      ForegroundColor	      "[0.901961, 0.901961, 1.000000]"
+      BackgroundColor	      "[0.901961, 0.901961, 1.000000]"
+      DropShadow	      on
+      AnnotationType	      "area_annotation"
+      ZOrder		      4
+      FontName		      "Arial"
+      FontSize		      16
+    }
+  }
+}

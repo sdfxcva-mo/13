@@ -1,0 +1,5 @@
+﻿  ert_main.c
+  untitled.c
+  正在生成代码...
+ert_main.obj : error LNK2019: 无法解析的外部符号 PID_Test_step，该符号在函数 main 中被引用
+C:\Users\Administrator\Desktop\new\Fault _library\untitled_ert_rtw\x64\Debug\demo1.exe : fatal error LNK1120: 1 个无法解析的外部命令

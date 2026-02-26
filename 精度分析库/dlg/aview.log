@@ -1,0 +1,37 @@
+! Adams View Adams 2020 (建立 Feb 25 2020)
+! 图像:  OpenGL
+! 输入命令'?'或 'help'。
+model display model=.MODEL_1 view=all
+! >> model display model=.MODEL_1 view=all
+! 验证模型：.MODEL_1
+! 
+!    3 Gruebler 数 (近似自由度)
+!    4 移动部件 (不包括地面)
+!    4 Revolute Joints
+!    1 Motions
+! 
+!    3 自由度关于 .MODEL_1
+! 
+! 无过约束方程。
+! 
+! 
+! 模型验证正确 
+! 错误:  PINPUT/0 is not defined in the data set. Command ignored.
+! 警告:  Integrator HMAX could not be determined. Setting to HINIT.
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+! MODIFY View Rotate
+undo begin
+default coordinate_system default_coordinate_system=.MODEL_1
+view rotate view=.gui.main.front screen=-2.1730415543E-02, -7.5749448994E-03, 8.2306982572E-05
+undo end
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!  SELECT OBJECT
+undo begin
+group modify group=SELECT_LIST objects=.MODEL_1.PART_7, .MODEL_1.outer1, .MODEL_1.body
+undo end
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
